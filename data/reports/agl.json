@@ -1,0 +1,39 @@
+{
+  "id": "agl",
+  "tk": "ASX:AGL",
+  "name": "AGL Energy",
+  "sector": "Utilities · Energy",
+  "date": "Nov 2026",
+  "price": "—",
+  "cur": "AUD",
+  "status": "final",
+  "tier": "Watchlist",
+  "tc": "watch",
+  "core": 51,
+  "apex": 23,
+  "asym": 15,
+  "wma": 0,
+  "slope": "flat",
+  "conf": "MED",
+  "thesis": "A cheap, franked (~8% gross), asset-backed gentailer whose upside is a FY29+ coal-retirement / power-price call, not a compounder. The AGL scorecard is the design template for this site.",
+  "whyCore": [
+    "Cheap, franked, asset-backed — EV/EBITDA ~4.0x vs peers 7–9x.",
+    "But moat FAIL + runway FAIL — ROIC ≈ WACC.",
+    "Integrated Energy is the capital sink; discount judged justified, not mispricing."
+  ],
+  "whyApex": [
+    "APEX 23/40 context only.",
+    "FY27 guidance a down year first."
+  ],
+  "whyAsym": [
+    "200WMA confirmed $8.90, flat — price pinned on the line as overhead resistance.",
+    "−20% reads FAIR not GIFT; Asymmetry Caution (near-term).",
+    "Tested the ClearBridge bull thesis — sound, but a 3-year patience trade."
+  ],
+  "q1": "Moderate — upside is a FY29+ coal/power-price call.",
+  "q2": "FAIR — not a gift; the discount is doing real work.",
+  "knockout": "Forced/accelerated Loy Yang A / Bayswater pulling forward ~$1.45bn unprovisioned rehab.",
+  "payoff": "—",
+  "fv": "—",
+  "one": "Franked value dressed as a compounder — a patience trade on coal retirement."
+}

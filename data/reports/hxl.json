@@ -1,0 +1,39 @@
+{
+  "id": "hxl",
+  "tk": "NYSE:HXL",
+  "name": "Hexcel",
+  "sector": "Aerospace · Composites",
+  "date": "Dec 2026 · DRAFT",
+  "price": "~78",
+  "cur": "USD",
+  "status": "draft",
+  "tier": "Watchlist",
+  "tc": "watch",
+  "core": 63,
+  "apex": 29,
+  "asym": 14,
+  "wma": 8,
+  "slope": "rising",
+  "conf": "EST",
+  "thesis": "The #1 aerospace-composites maker — a quality-franchise-mid-de-rate, same pattern as Xero. Elite sole-source moat but ROIC ≈ WACC and ~33x forward leave no margin of safety.",
+  "whyCore": [
+    "Sole-source / qualification lock-in / vertically integrated moat.",
+    "But ROIC ~8.9% ≈ WACC ~9% — returns-on-capital Munger box FAIL.",
+    "~33x forward EPS: priced for perfection."
+  ],
+  "whyApex": [
+    "APEX 29/40 — strong, but can't lift a sub-65 CORE.",
+    "Franchise quality real; price is the problem."
+  ],
+  "whyAsym": [
+    "~8% above a rising ~$72 200WMA (est); de-rated ~30% from the Jul-2026 $111.74 high.",
+    "−20% reads FAIR (Asymmetry Caution).",
+    "Payoff ~1.8:1; base FV ~$86."
+  ],
+  "q1": "Moderate — base FV ~$86 vs ~$78.",
+  "q2": "FAIR — accumulate toward ~$70 and below.",
+  "knockout": "Structural permanent de-rate if margins never beat cost of capital.",
+  "payoff": "1.8:1",
+  "fv": "~$86",
+  "one": "Elite moat, mediocre returns — a buy only well below the line."
+}

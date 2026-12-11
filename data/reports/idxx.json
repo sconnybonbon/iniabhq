@@ -1,0 +1,40 @@
+{
+  "id": "idxx",
+  "tk": "NASDAQ:IDXX",
+  "name": "IDEXX Laboratories",
+  "sector": "Healthcare",
+  "date": "Nov 2026",
+  "price": "—",
+  "cur": "USD",
+  "status": "final",
+  "tier": "Highest Conviction",
+  "tc": "hi",
+  "core": 86,
+  "apex": 33,
+  "asym": 16,
+  "wma": null,
+  "slope": "rising",
+  "conf": "EST",
+  "thesis": "The project's first genuine compounder — elite vet-diagnostics razor/blade with ~46% ROIC and >80% recurring revenue. The entire tension is price, not quality: fair-not-cheap at ~33x forward after a ~27% de-rate.",
+  "whyCore": [
+    "~46% ROIC, >80% recurring revenue, widening razor/blade moat.",
+    "Fortress 0.5x balance sheet, ~10% organic growth.",
+    "No gates breached — by far the best CORE run in the book."
+  ],
+  "whyApex": [
+    "APEX 33/40 Strong — durable reinvestment and clean capital allocation.",
+    "Quality of the franchise is not in dispute.",
+    "Promotes the CORE to Highest Conviction."
+  ],
+  "whyAsym": [
+    "−20% reads GIFT / Build-to-Weakness on a rising ~$515 200WMA (est).",
+    "But thin margin of safety today (M5 1/3) — Asymmetry Caution.",
+    "Patience toward the $450–510 accumulation band."
+  ],
+  "q1": "Moderate — fair not cheap; re-rate needs a lower entry.",
+  "q2": "GIFT — quality compounder on offer only if it falls to the line.",
+  "knockout": "Multiple de-rating (a price risk, not a business risk).",
+  "payoff": "—",
+  "fv": "$450–510 band",
+  "one": "Wonderful business, patient entry. Buy the dip toward the rising line."
+}

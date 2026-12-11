@@ -1,0 +1,36 @@
+{
+  "id": "maq",
+  "tk": "ASX:MAQ",
+  "name": "Macquarie Technology Group",
+  "sector": "Technology · Data centre",
+  "date": "2026",
+  "price": "—",
+  "cur": "AUD",
+  "status": "final",
+  "tier": "Watchlist",
+  "tc": "watch",
+  "core": 53,
+  "apex": 23,
+  "asym": 14,
+  "wma": null,
+  "slope": null,
+  "conf": "N/A",
+  "thesis": "A data-centre / sovereign-data thesis. Scored Watchlist — the growth optionality is real but not yet earning committee conviction.",
+  "whyCore": [
+    "Sovereign-data / data-centre build-out is the story.",
+    "CORE 53 — the numbers don't yet back the narrative."
+  ],
+  "whyApex": [
+    "APEX 23/40 context only.",
+    "Reinvestment runway is the bull case."
+  ],
+  "whyAsym": [
+    "ASYM 14/25 — payoff thin at the scored price."
+  ],
+  "q1": "Moderate — data-centre capex must convert.",
+  "q2": "Reassess.",
+  "knockout": "Capex cycle outrunning returns.",
+  "payoff": "—",
+  "fv": "—",
+  "one": "Sovereign-data optionality priced ahead of the fundamentals."
+}

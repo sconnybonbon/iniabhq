@@ -1,0 +1,40 @@
+{
+  "id": "dxs",
+  "tk": "ASX:DXS",
+  "name": "Dexus",
+  "sector": "REIT",
+  "date": "Dec 2026 · DRAFT",
+  "price": "~6.1",
+  "cur": "AUD",
+  "status": "draft",
+  "tier": "Watchlist",
+  "tc": "watch",
+  "core": 57,
+  "apex": 19,
+  "asym": 16,
+  "wma": -17,
+  "slope": "falling",
+  "conf": "EST",
+  "thesis": "Australia's largest diversified REIT + real estate funds manager — a cheap, asset-backed value/income re-rating play on the office cap-rate cycle and the APAC litigation outcome. Not a compounder.",
+  "whyCore": [
+    "REIT engine-fit: scored on AFFO / NTA / look-through gearing.",
+    "Returns-on-capital FAIL — levered AFFO RoE ~4.9% ≈ WACC; NTA destroyed $12.16→$8.92.",
+    "Trades ~0.69x NTA with the $36bn funds platform ascribed ~zero."
+  ],
+  "whyApex": [
+    "APEX 19/40 Weak, capped by a governance flag.",
+    "APAC conduct findings, KPMG audit controversy, CFO exit end-2026.",
+    "FY27 a guided down-year; distribution covered only ~96%."
+  ],
+  "whyAsym": [
+    "200WMA est ~$7.40 and falling, price ~17% below (eyeballed, to verify).",
+    "−20% reads FAIR — substance-driven downside (APAC / NTA / distribution).",
+    "Payoff ~2.3:1; base FV ~$7.40."
+  ],
+  "q1": "Moderate — needs cap-rate compression + APAC cleared.",
+  "q2": "FAIR — soft Fragile-to-Weakness; NTA isn't a floor if marks are wrong.",
+  "knockout": "Office cap-rate re-widening making the NTA discount illusory.",
+  "payoff": "2.3:1",
+  "fv": "~$7.40",
+  "one": "Cheap on paper, but the discount is doing real work. Live APAC catalyst."
+}

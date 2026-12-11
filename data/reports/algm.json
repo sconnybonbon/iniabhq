@@ -1,0 +1,40 @@
+{
+  "id": "algm",
+  "tk": "NASDAQ:ALGM",
+  "name": "Allegro MicroSystems",
+  "sector": "Semiconductors",
+  "date": "4 Dec 2026",
+  "price": "30.66",
+  "cur": "USD",
+  "status": "final",
+  "tier": "High Conviction",
+  "tc": "high",
+  "core": 66,
+  "apex": 29,
+  "asym": 18,
+  "wma": -4.9,
+  "slope": "flat",
+  "conf": "HIGH",
+  "thesis": "#1 magnetic-sensing + power-IC analog semi, caught in an auto-cyclical trough (−8.7% the day of the run). Quality franchise at a fair price — own into weakness, not a back-up-the-truck bargain. Upgraded from the draft's Watchlist on verification.",
+  "whyCore": [
+    "Fairly-valued-not-priced-for-perfection on forward/normalized earnings.",
+    "20x FY28E / ~30x EV normalized owner-earnings — in line with ADI/TXN, growing 2–3x faster, net-cash by Mar-27.",
+    "But trough ROIC ~5% << WACC ~12.2%; thin ~1.4% mid-cycle spread."
+  ],
+  "whyApex": [
+    "APEX 29/40 Adequate — gated by Pillar B alignment.",
+    "Entire exec team sold into the May–Jun 2026 spike.",
+    "Sanken ~32% stake now unlocked = latent overhang."
+  ],
+  "whyAsym": [
+    "200WMA verified $32.25 (318 weekly closes), price −4.9%, slope flat-to-falling.",
+    "−20% ($24.53, 52wk low) reads FAIR-leaning-GIFT on the net-cash floor.",
+    "Payoff 2.26:1; base FV ~$33 (bull $48 / bear $23)."
+  ],
+  "q1": "Moderate (upper) — $47.64 consensus is +55%.",
+  "q2": "FAIR→GIFT — net-cash floor caps the downside near the 52wk low.",
+  "knockout": "Auto (62% of sales) rolling over before data-centre / robotics scale.",
+  "payoff": "2.26:1",
+  "fv": "~$33 (bull 48 / bear 23)",
+  "one": "Quality analog franchise at a fair price in an auto trough — nibble the weakness."
+}

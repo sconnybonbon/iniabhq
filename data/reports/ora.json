@@ -1,0 +1,37 @@
+{
+  "id": "ora",
+  "tk": "ASX:ORA",
+  "name": "Orora",
+  "sector": "Materials · Packaging",
+  "date": "2026",
+  "price": "—",
+  "cur": "AUD",
+  "status": "final",
+  "tier": "Watchlist",
+  "tc": "watch",
+  "core": 55,
+  "apex": 22,
+  "asym": 17,
+  "wma": null,
+  "slope": null,
+  "conf": "N/A",
+  "thesis": "A value / special-situation play — cheap, asset-backed, with an activist catalyst — rather than a compounder.",
+  "whyCore": [
+    "Asset-backed packaging franchise trading cheap.",
+    "Returns and growth are the question, not the balance sheet."
+  ],
+  "whyApex": [
+    "APEX 22/40 — context only on a sub-65 CORE.",
+    "Activist pressure is the swing factor on capital allocation."
+  ],
+  "whyAsym": [
+    "ASYM 17/25 — the payoff is the activist/value re-rate.",
+    "Catalyst-dependent."
+  ],
+  "q1": "Moderate — hinges on the activist outcome.",
+  "q2": "Reassess on the trigger.",
+  "knockout": "Value-trap if the activist case stalls.",
+  "payoff": "—",
+  "fv": "—",
+  "one": "Cheap and asset-backed; the catalyst is the thesis."
+}

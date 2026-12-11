@@ -1,0 +1,38 @@
+{
+  "id": "pfg",
+  "tk": "ASX:PFG",
+  "name": "Prime Financial Group",
+  "sector": "Financials · Advice",
+  "date": "2026",
+  "price": "—",
+  "cur": "AUD",
+  "status": "final",
+  "tier": "Screened Out",
+  "tc": "out",
+  "core": 47,
+  "apex": 21,
+  "asym": 10,
+  "wma": null,
+  "slope": null,
+  "conf": "N/A",
+  "thesis": "An advice/accounting/funds roll-up (where I'm an account manager). Screened Out — a cheap value/income trap, not a compounder. FY26 revenue +22% but NPAT −15% / EPS −20%.",
+  "whyCore": [
+    "Only 28% of underlying EBITDA reaches NPAT.",
+    "Dividend ~98% of operating cash on negative tangible equity.",
+    "G2 earnings-quality gate breached — caps the tier."
+  ],
+  "whyApex": [
+    "APEX 21/40 context only — cannot lift a screened-out name.",
+    "Roll-up accounting obscures the economics."
+  ],
+  "whyAsym": [
+    "ASYM 10/25 Weak.",
+    "−20% reads TRAP / Fragile-to-Weakness — do not average down."
+  ],
+  "q1": "Low.",
+  "q2": "TRAP — a fall is the market learning something.",
+  "knockout": "Dividend cut.",
+  "payoff": "—",
+  "fv": "—",
+  "one": "Revenue growth masking a dividend funded on borrowed time."
+}

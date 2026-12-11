@@ -1,0 +1,40 @@
+{
+  "id": "mp1",
+  "tk": "ASX:MP1",
+  "name": "Megaport",
+  "sector": "Technology · NaaS",
+  "date": "9 Dec 2026 · DRAFT",
+  "price": "12.09",
+  "cur": "AUD",
+  "status": "draft",
+  "tier": "Watchlist",
+  "tc": "watch",
+  "core": 58,
+  "apex": 23,
+  "asym": 18,
+  "wma": 10,
+  "slope": null,
+  "conf": "EST",
+  "thesis": "A high-margin Network-as-a-Service business pivoting hard into capital-intensive AI compute (neocloud via Latitude.sh) + SASE (Aryaka). ~A$2.3B take-or-pay AI contracts funded by equity + debt — FY27 capex A$1.78–1.88B is the crux.",
+  "whyCore": [
+    "High-margin NaaS core, but the AI pivot changes the risk profile.",
+    "Earnings-quality flag: adj EBITDA A$77M vs statutory A$43M vs NPAT −A$39M.",
+    "'16–22mo payback' is EBITDA-only — GPU depreciation treadmill."
+  ],
+  "whyApex": [
+    "APEX 23/40 context-only.",
+    "Funding stack: ~A$1.05B equity + A$845M debt.",
+    "Covenant and dilution risk on the facility."
+  ],
+  "whyAsym": [
+    "200WMA est ~A$11; price A$12.09 after a ~14% drop (9 Dec Latitude.sh cyber incident, immaterial).",
+    "Flag shifted Entry-Range-Not-Met → Accumulation Range (watch).",
+    "My plan: patient nibble ~A$10, diagnose the trigger first."
+  ],
+  "q1": "Moderate — the AI contracts must convert to cash.",
+  "q2": "Watch — below ~A$11 gets interesting, but trigger first.",
+  "knockout": "GPU residual/obsolescence + concentrated AI-customer credit + funding dilution.",
+  "payoff": "—",
+  "fv": "—",
+  "one": "A clean NaaS business betting the balance sheet on AI compute. Patience."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "yal",
+  "tk": "ASX:YAL",
+  "name": "Yancoal Australia",
+  "sector": "Energy · Coal",
+  "date": "Dec 2026 · DRAFT",
+  "price": "~5.80",
+  "cur": "AUD",
+  "status": "draft",
+  "tier": "High Conviction",
+  "tc": "high",
+  "core": 66,
+  "apex": 25,
+  "asym": 15,
+  "wma": 0,
+  "slope": "flat",
+  "conf": "EST",
+  "thesis": "Elite low-cost (A$92/t) scarce-asset miner, fortress net cash, ~0.86x NTA — but priced for structural decline. Fair not cheap, not a compounder. Prompted by a Porcupine Capital bull thread I judged directionally right but overreaching.",
+  "whyCore": [
+    "Lowest-quartile cost curve; cornered-resource / permit scarcity widening.",
+    "Fortress net-cash balance sheet, trades ~0.86x NTA.",
+    "But trough ROIC ~3–6% < WACC; 85%-thermal melting ice cube."
+  ],
+  "whyApex": [
+    "APEX 25/40 Adequate — can't promote past the CORE.",
+    "Governance flag: 62% Chinese SOE parent + related-party coal sales.",
+    "Capital returns real but SOE control under-disclosed."
+  ],
+  "whyAsym": [
+    "200WMA ~A$5.80 and flat, price sitting on it — the market's four-year verdict.",
+    "−20% reads FAIR (coal-price drop = repricing, not a gift).",
+    "Payoff ~1.7:1; base FV ~A$6.00–6.50."
+  ],
+  "q1": "Moderate — needs a coal-price or sentiment re-rate.",
+  "q2": "FAIR — a fall is the cycle repricing, not a mispricing.",
+  "knockout": "SOE minority value extraction or accelerated thermal demand destruction.",
+  "payoff": "1.7:1",
+  "fv": "A$6.00–6.50",
+  "one": "Cheap, armed balance sheet, but a decaying asset under SOE control."
+}

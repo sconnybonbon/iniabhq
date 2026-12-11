@@ -1,0 +1,40 @@
+{
+  "id": "xro",
+  "tk": "ASX:XRO",
+  "name": "Xero",
+  "sector": "Software · SaaS",
+  "date": "Nov 2026",
+  "price": "~60",
+  "cur": "AUD",
+  "status": "final",
+  "tier": "Watchlist",
+  "tc": "watch",
+  "core": 63,
+  "apex": 26,
+  "asym": 14,
+  "wma": -50,
+  "slope": "rising",
+  "conf": "EST",
+  "thesis": "The quality franchise of the book caught mid-de-rate around the unproven, dilutive US Melio payments bet. Strong SaaS core, but no margin of safety at ~$60 and a broken 200-week trend.",
+  "whyCore": [
+    "84% gross margin, 1.14% churn, +21% organic — best-in-class SaaS engine.",
+    "But NPAT −27%; adjusted-EBITDA / Rule-of-40 framing flatters the print.",
+    "Melio payments acquisition unproven and dilutive."
+  ],
+  "whyApex": [
+    "APEX 26/40 — can't promote the sub-65 CORE.",
+    "~71% FY26 remuneration protest vote.",
+    "Capital allocation now the swing factor on Melio."
+  ],
+  "whyAsym": [
+    "Price ~50% below a rolling 200WMA — broken-trend entry.",
+    "No margin of safety at ~$60.",
+    "Not yet a compounder at this price."
+  ],
+  "q1": "Low–Moderate — needs Melio to prove out first.",
+  "q2": "Reassess — cheap vs its own history, but the trend is broken.",
+  "knockout": "Melio goodwill impairment.",
+  "payoff": "—",
+  "fv": "—",
+  "one": "Great business, unproven bet, broken chart — watch, don't chase."
+}

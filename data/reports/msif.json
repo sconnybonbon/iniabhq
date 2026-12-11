@@ -1,0 +1,40 @@
+{
+  "id": "msif",
+  "tk": "NYSE:MSIF",
+  "name": "MSC Income Fund",
+  "sector": "Financials · BDC",
+  "date": "2026",
+  "price": "—",
+  "cur": "USD",
+  "status": "final",
+  "tier": "Watchlist",
+  "tc": "watch",
+  "core": 57,
+  "apex": 26,
+  "asym": 15,
+  "wma": null,
+  "slope": null,
+  "conf": "N/A",
+  "thesis": "A Main Street–advised externally-managed BDC — cheap, asset-backed deep-value income carry, not a compounder. The cheapness is only sector-normal; the real clock is a SOFR cliff into 2027.",
+  "whyCore": [
+    "BDC engine-fit: value on price-to-NAV, NII coverage and asset coverage.",
+    "Trades ~0.73x NAV (~27% discount) — but dead on the 47-BDC average 0.72x.",
+    "Fortress-ish: 0.86x D/E, 2.16x coverage, 99% first-lien, BBB-."
+  ],
+  "whyApex": [
+    "APEX 26/40 — insider buying confirmed (Pillar B 10→11).",
+    "Externally managed; fee-waiver tail matters to coverage.",
+    "Income floor firm: ANII covers the regular div ~103%."
+  ],
+  "whyAsym": [
+    "No computable 200WMA (listed Jan 2025, ~97 weeks).",
+    "−20% reads FAIR — carry > re-rate.",
+    "Payoff ~2.3:1; base FV ~$13.50."
+  ],
+  "q1": "Moderate — needs a sector re-rate, no idiosyncratic gap.",
+  "q2": "FAIR — a carry trade, not a re-rating one.",
+  "knockout": "SOFR squeeze cutting NII below the dividend while LMM equity marks reverse.",
+  "payoff": "2.3:1",
+  "fv": "~$13.50",
+  "one": "~12% yield, deep spillover cushion, but only sector-cheap with a rate clock."
+}

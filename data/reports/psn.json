@@ -1,0 +1,38 @@
+{
+  "id": "psn",
+  "tk": "NYSE:PSN",
+  "name": "Parsons Corporation",
+  "sector": "Defence · Infra services",
+  "date": "2026",
+  "price": "—",
+  "cur": "USD",
+  "status": "final",
+  "tier": "Watchlist",
+  "tc": "watch",
+  "core": 52,
+  "apex": 23,
+  "asym": 15,
+  "wma": null,
+  "slope": null,
+  "conf": "N/A",
+  "thesis": "A peer-discounted defence/infra services roll-up with budget tailwinds — but ~WACC returns, heavy adjustment accounting, and broken guidance credibility. Not a compounder.",
+  "whyCore": [
+    "Budget tailwinds and a discount to peers.",
+    "But returns ≈ WACC and heavy adjustment accounting.",
+    "Guidance credibility broken."
+  ],
+  "whyApex": [
+    "APEX 23/40 context only.",
+    "Roll-up execution is the swing factor."
+  ],
+  "whyAsym": [
+    "ASYM 15/25.",
+    "Discount may be deserved until guidance is rebuilt."
+  ],
+  "q1": "Moderate.",
+  "q2": "Reassess — discount could be a trap.",
+  "knockout": "Returns never clearing cost of capital through the roll-up.",
+  "payoff": "—",
+  "fv": "—",
+  "one": "Cheap vs peers for reasons the accounting keeps hiding."
+}
