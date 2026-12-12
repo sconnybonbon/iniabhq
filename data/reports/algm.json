@@ -36,5 +36,12 @@
   "knockout": "Auto (62% of sales) rolling over before data-centre / robotics scale.",
   "payoff": "2.26:1",
   "fv": "~$33 (bull 48 / bear 23)",
-  "one": "Quality analog franchise at a fair price in an auto trough — nibble the weakness."
+  "one": "Quality analog franchise at a fair price in an auto trough — nibble the weakness.",
+  "ref": 30.66,
+  "fvspine": {
+    "bear": 23,
+    "base": 33,
+    "bull": 48
+  },
+  "ts": 20261204
 }

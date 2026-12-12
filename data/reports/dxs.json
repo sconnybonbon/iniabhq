@@ -36,5 +36,10 @@
   "knockout": "Office cap-rate re-widening making the NTA discount illusory.",
   "payoff": "2.3:1",
   "fv": "~$7.40",
-  "one": "Cheap on paper, but the discount is doing real work. Live APAC catalyst."
+  "one": "Cheap on paper, but the discount is doing real work. Live APAC catalyst.",
+  "ref": 6.1,
+  "fvspine": {
+    "base": 7.4
+  },
+  "ts": 20261208
 }

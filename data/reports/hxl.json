@@ -35,5 +35,10 @@
   "knockout": "Structural permanent de-rate if margins never beat cost of capital.",
   "payoff": "1.8:1",
   "fv": "~$86",
-  "one": "Elite moat, mediocre returns — a buy only well below the line."
+  "one": "Elite moat, mediocre returns — a buy only well below the line.",
+  "ref": 78.0,
+  "fvspine": {
+    "base": 86
+  },
+  "ts": 20261206
 }

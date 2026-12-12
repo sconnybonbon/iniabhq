@@ -36,5 +36,8 @@
   "knockout": "Melio goodwill impairment.",
   "payoff": "—",
   "fv": "—",
-  "one": "Great business, unproven bet, broken chart — watch, don't chase."
+  "one": "Great business, unproven bet, broken chart — watch, don't chase.",
+  "ref": 60.0,
+  "fvspine": null,
+  "ts": 20261115
 }

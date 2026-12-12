@@ -36,5 +36,8 @@
   "knockout": "Multiple de-rating (a price risk, not a business risk).",
   "payoff": "—",
   "fv": "$450–510 band",
-  "one": "Wonderful business, patient entry. Buy the dip toward the rising line."
+  "one": "Wonderful business, patient entry. Buy the dip toward the rising line.",
+  "ref": null,
+  "fvspine": null,
+  "ts": 20261123
 }

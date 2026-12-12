@@ -24,5 +24,8 @@
   "knockout": "—",
   "payoff": "—",
   "fv": "—",
-  "one": "On deck — awaiting a full committee run."
+  "one": "On deck — awaiting a full committee run.",
+  "ref": null,
+  "fvspine": null,
+  "ts": 0
 }

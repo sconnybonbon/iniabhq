@@ -36,5 +36,10 @@
   "knockout": "SOE minority value extraction or accelerated thermal demand destruction.",
   "payoff": "1.7:1",
   "fv": "A$6.00–6.50",
-  "one": "Cheap, armed balance sheet, but a decaying asset under SOE control."
+  "one": "Cheap, armed balance sheet, but a decaying asset under SOE control.",
+  "ref": 5.8,
+  "fvspine": {
+    "base": 6.25
+  },
+  "ts": 20261205
 }

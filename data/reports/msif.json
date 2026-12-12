@@ -36,5 +36,10 @@
   "knockout": "SOFR squeeze cutting NII below the dividend while LMM equity marks reverse.",
   "payoff": "2.3:1",
   "fv": "~$13.50",
-  "one": "~12% yield, deep spillover cushion, but only sector-cheap with a rate clock."
+  "one": "~12% yield, deep spillover cushion, but only sector-cheap with a rate clock.",
+  "ref": null,
+  "fvspine": {
+    "base": 13.5
+  },
+  "ts": 20261101
 }

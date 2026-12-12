@@ -34,5 +34,8 @@
   "knockout": "Returns never clearing cost of capital through the roll-up.",
   "payoff": "—",
   "fv": "—",
-  "one": "Cheap vs peers for reasons the accounting keeps hiding."
+  "one": "Cheap vs peers for reasons the accounting keeps hiding.",
+  "ref": null,
+  "fvspine": null,
+  "ts": 20261020
 }

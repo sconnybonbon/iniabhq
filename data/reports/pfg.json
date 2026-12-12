@@ -34,5 +34,8 @@
   "knockout": "Dividend cut.",
   "payoff": "—",
   "fv": "—",
-  "one": "Revenue growth masking a dividend funded on borrowed time."
+  "one": "Revenue growth masking a dividend funded on borrowed time.",
+  "ref": null,
+  "fvspine": null,
+  "ts": 20260915
 }
