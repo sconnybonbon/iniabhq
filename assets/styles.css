@@ -68,23 +68,23 @@ footer.foot p{max-width:72ch;color:#6b7b95}
 /* table */
 .tablewrap{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
 .rtable{width:100%;border-collapse:collapse;font-size:13px}
-.rtable thead th{position:sticky;top:56px;z-index:10;background:#0d1320;text-align:left;
-  font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
-  font-weight:500;padding:11px 14px;border-bottom:1px solid var(--line);cursor:pointer;white-space:nowrap;user-select:none}
-.rtable thead th:hover{color:var(--ink)}
-.rtable thead th.th-active{color:var(--ink)}
+.rtable thead th{position:sticky;top:56px;z-index:10;background:#141d2c;text-align:left;
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.11em;text-transform:uppercase;color:#bac7db;
+  font-weight:600;padding:12px 13px;border-bottom:2px solid #28384e;
+  box-shadow:0 6px 10px -8px rgba(0,0,0,.5);cursor:pointer;white-space:nowrap;user-select:none}
+.rtable thead th:hover{color:var(--ink);background:#18233a}
+.rtable thead th.th-active{color:var(--gold)}
 .th-r{text-align:right}
 .sortind{display:inline-block;margin-left:5px;color:var(--gold);font-size:10px;width:8px}
 .rtable tbody tr{border-bottom:1px solid var(--line);cursor:pointer;transition:background .12s}
 .rtable tbody tr:last-child{border-bottom:0}
 .rtable tbody tr:hover{background:#111a28}
-.rrow.opp td.co{box-shadow:inset 3px 0 0 var(--good)}
-.rtable td{padding:13px 14px;vertical-align:middle}
+.rtable td{padding:12px 13px;vertical-align:middle}
 .num{text-align:right;white-space:nowrap}
 .dash{color:var(--dim)}
 
 /* company cell */
-td.co{display:flex;gap:10px;align-items:flex-start;max-width:420px}
+td.co{display:flex;gap:10px;align-items:flex-start;max-width:360px}
 .star{background:none;border:0;color:var(--dim);font-size:15px;line-height:1;padding:2px 0 0;transition:color .12s}
 .star:hover{color:var(--muted)}
 .star.on{color:var(--gold)}
@@ -111,7 +111,7 @@ td.co{display:flex;gap:10px;align-items:flex-start;max-width:420px}
 /* FV position */
 .fvtd{min-width:128px}
 .fvwrap{display:flex;flex-direction:column;gap:5px}
-.fvbar{position:relative;height:5px;width:108px;border-radius:3px;
+.fvbar{position:relative;height:5px;width:90px;border-radius:3px;
   background:linear-gradient(90deg,var(--bad) 0%,var(--mid) 50%,var(--good) 100%);opacity:.55}
 .fvmark{position:absolute;top:50%;width:9px;height:9px;border-radius:50%;background:var(--ink);
   border:2px solid #0d1320;transform:translate(-50%,-50%);box-shadow:0 0 0 1px #00000055}
@@ -121,6 +121,14 @@ td.co{display:flex;gap:10px;align-items:flex-start;max-width:420px}
 /* 200WMA chip */
 .chip.mono{font-size:11px;padding:4px 8px;border:1px solid var(--line2);border-radius:5px;white-space:nowrap}
 .dimchip{color:var(--dim)}
+
+/* entry — Munger patience read */
+.entrytd{min-width:88px}
+.entrypill{font-family:var(--mono);font-size:10.5px;letter-spacing:.03em;padding:4px 9px;border-radius:5px;border:1px solid;white-space:nowrap;display:inline-block}
+.entrypill.good{color:var(--good);border-color:color-mix(in srgb,var(--good) 42%,transparent);background:color-mix(in srgb,var(--good) 11%,transparent)}
+.entrypill.mid{color:var(--mid);border-color:color-mix(in srgb,var(--mid) 42%,transparent);background:color-mix(in srgb,var(--mid) 11%,transparent)}
+.entrypill.bad{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 42%,transparent);background:color-mix(in srgb,var(--bad) 11%,transparent)}
+.entrypill.dim{color:var(--muted);border-color:var(--line2)}
 
 /* date + arrow */
 .datecell .dt{font-size:12px;color:var(--muted)}
@@ -182,8 +190,7 @@ td.co{display:flex;gap:10px;align-items:flex-start;max-width:420px}
 @media(max-width:860px){
   .tiles{grid-template-columns:repeat(2,1fr)}
   .tablewrap{overflow-x:auto}
-  .rtable{min-width:840px}
-  .rtable thead th{top:0}
+  .rtable{min-width:980px}
 }
 @media(max-width:720px){
   .gauges,.whys,.headline,.fwgrid{grid-template-columns:1fr}

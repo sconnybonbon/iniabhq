@@ -41,5 +41,6 @@
   "fvspine": {
     "base": 6.25
   },
-  "ts": 20261205
+  "ts": 20261205,
+  "entry": "patient"
 }

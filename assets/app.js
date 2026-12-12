@@ -6,6 +6,8 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const bandColor=(v,max)=>{const r=v/max;return r>=.75?'var(--good)':r>=.6?'#7fd36a':r>=.5?'var(--mid)':'var(--bad)';};
 const tierDot={hi:'var(--gold)',high:'var(--good)',watch:'var(--mid)',out:'var(--bad)',pending:'var(--dim)'};
 const tierRank={hi:4,high:3,watch:2,out:1,pending:0};
+const entryMeta={build:{t:'Build',c:'good',note:'Dips are opportunities — accumulate into weakness'},patient:{t:'Patient',c:'mid',note:'Quality, but wait for a better entry'},caution:{t:'Caution',c:'bad',note:'A fall is a warning — do not average down'},watch:{t:'Watch',c:'dim',note:'No entry read yet'}};
+const entryRank={build:3,patient:2,caution:1,watch:0};
 
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v);}catch(e){return d;}},
           set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
@@ -49,6 +51,7 @@ function fvCell(r){
   return `<div class="fvwrap"><div class="fvbar"><span class="fvmark" style="left:${pos}%"></span></div><span class="fvlab mono ${cls}">${label} ${pct}</span></div>`;
 }
 function shortDate(r){return r.date?r.date.replace(' · DRAFT',''):'—';}
+function entryCell(r){const e=entryMeta[r.entry];if(!e)return '<span class="dash mono">—</span>';return `<span class="entrypill ${e.c}" title="${esc(e.note)}">${e.t}</span>`;}
 
 /* ---------- filters / sort ---------- */
 const FILTERS={all:r=>true,hi:r=>r.tc==='hi'||r.tc==='high',below:r=>r.wma!==null&&r.wma<0,
@@ -56,12 +59,13 @@ const FILTERS={all:r=>true,hi:r=>r.tc==='hi'||r.tc==='high',below:r=>r.wma!==nul
 
 const COLS=[{k:'name',label:'Company',a:'l'},{k:'tier',label:'Verdict',a:'l'},
   {k:'core',label:'CORE',a:'r'},{k:'apex',label:'APEX',a:'r'},{k:'asym',label:'ASYM',a:'r'},
-  {k:'ref',label:'Ref',a:'r'},{k:'fv',label:'FV position',a:'l'},{k:'wma',label:'vs 200WMA',a:'r'},{k:'ts',label:'Date',a:'r'}];
+  {k:'ref',label:'Ref',a:'r'},{k:'fv',label:'FV position',a:'l'},{k:'wma',label:'vs 200WMA',a:'r'},{k:'entry',label:'Entry',a:'l'},{k:'ts',label:'Date',a:'r'}];
 
 function sortVal(r,k){
   if(k==='name')return r.name.toLowerCase();
   if(k==='tier')return tierRank[r.tc];
   if(k==='fv')return (r.fvspine&&r.fvspine.base!=null&&r.ref!=null)?(r.fvspine.base-r.ref)/r.ref:null;
+  if(k==='entry')return r.entry?entryRank[r.entry]:null;
   if(k==='ref')return r.ref; if(k==='wma')return r.wma; if(k==='ts')return r.ts;
   return r[k];
 }
@@ -98,8 +102,7 @@ function companyCell(r){
     </div></td>`;
 }
 function row(r){
-  const opp=r.wma!==null&&r.wma<0?' opp':'';
-  return `<tr class="rrow${opp}" data-id="${r.id}">
+  return `<tr class="rrow" data-id="${r.id}">
     ${companyCell(r)}
     <td class="vcell"><span class="tierpill mono" style="--c:${tierDot[r.tc]}">${esc(r.tier)}</span></td>
     <td class="num">${scoreCell(r.core,100)}</td>
@@ -108,6 +111,7 @@ function row(r){
     <td class="num">${refCell(r)}</td>
     <td class="fvtd">${fvCell(r)}</td>
     <td class="num">${wmaChip(r)}</td>
+    <td class="entrytd">${entryCell(r)}</td>
     <td class="num datecell"><span class="dt mono">${esc(shortDate(r))}</span><span class="rowarrow">→</span></td>
   </tr>`;
 }
@@ -152,7 +156,7 @@ function renderLibrary(){
        </div>
      </div>
      <div class="tablewrap ${state.density}">
-       <table class="rtable"><thead>${headerRow()}</thead><tbody>${list.map(row).join('')||'<tr><td colspan="9" class="empty">No reports match these filters.</td></tr>'}</tbody></table>
+       <table class="rtable"><thead>${headerRow()}</thead><tbody>${list.map(row).join('')||'<tr><td colspan="10" class="empty">No reports match these filters.</td></tr>'}</tbody></table>
      </div>
    </section>`;
   bindLibrary();
