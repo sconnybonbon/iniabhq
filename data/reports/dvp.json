@@ -1,0 +1,47 @@
+{
+  "id": "dvp",
+  "tk": "ASX:DVP",
+  "name": "Develop Global",
+  "sector": "Materials · Copper",
+  "date": "Nov 2026",
+  "price": "2.665",
+  "cur": "AUD",
+  "status": "final",
+  "tier": "Watchlist",
+  "tc": "watch",
+  "core": 57,
+  "apex": 30,
+  "asym": 20,
+  "wma": -24,
+  "slope": "rising",
+  "conf": "LOW",
+  "thesis": "A cheap, copper-levered producer with an A-grade mine-builder (Bill Beament) in a deep-value washout — the price, jockey and payoff carry it, not proven business quality.",
+  "whyCore": [
+    "v3 engine scores it cold: ROE ~1.2%, no pricing power, FCF negative through FY28.",
+    "Woodlawn in production; Q1 FY27 missed on low grades.",
+    "CORE 57 Watchlist — a capital-hungry cyclical on trailing numbers."
+  ],
+  "whyApex": [
+    "APEX 30/40 Strong — Beament built Northern Star 1c → multi-billion, owns ~20%, funds with debt not equity.",
+    "Asymmetry 20/25 Strong — Bell Potter SoP A$7.04 base, A$5.01 even at −20% commodity prices.",
+    "By design, neither can promote a sub-65 CORE."
+  ],
+  "whyAsym": [
+    "200WMA ~A$2.66 vs ~A$3.50 → ~24% below a rising line.",
+    "−20% reads FAIR — gift if copper-sentiment, falling knife if a Woodlawn grade crack.",
+    "Payoff 3.9:1; EV +57%; base FV A$4.25."
+  ],
+  "q1": "Moderate (high) — base FV ~A$4.25 implies +60%, copper-dependent.",
+  "q2": "FAIR — gift if copper-sentiment, falling knife if a Woodlawn grade crack.",
+  "knockout": "A copper bear market during the ~A$450m Yitirrti build forces a dilutive raise.",
+  "payoff": "3.9:1",
+  "fv": "A$4.25",
+  "one": "A Watchlist-quality business at a High-Conviction price, run by a Highest-Conviction operator.",
+  "ref": 2.665,
+  "fvspine": {
+    "base": 4.25
+  },
+  "ts": 20261127,
+  "entry": "patient",
+  "entryPrice": "under ~A$2.90"
+}

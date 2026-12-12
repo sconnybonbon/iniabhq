@@ -3,7 +3,7 @@
   "tk": "ASX:ORA",
   "name": "Orora",
   "sector": "Materials · Packaging",
-  "date": "2026",
+  "date": "Oct 2026",
   "price": "—",
   "cur": "AUD",
   "status": "final",
@@ -37,5 +37,6 @@
   "ref": null,
   "fvspine": null,
   "ts": 20261015,
-  "entry": "watch"
+  "entry": "watch",
+  "entryPrice": "— (catalyst-led)"
 }

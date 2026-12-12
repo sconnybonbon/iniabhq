@@ -3,7 +3,7 @@
   "tk": "NYSE:PSN",
   "name": "Parsons Corporation",
   "sector": "Defence · Infra services",
-  "date": "2026",
+  "date": "Oct 2026",
   "price": "—",
   "cur": "USD",
   "status": "final",
@@ -38,5 +38,6 @@
   "ref": null,
   "fvspine": null,
   "ts": 20261020,
-  "entry": "watch"
+  "entry": "watch",
+  "entryPrice": "— (wait)"
 }

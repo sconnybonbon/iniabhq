@@ -1,0 +1,45 @@
+{
+  "id": "agen",
+  "tk": "NASDAQ:AGEN",
+  "name": "Agenus",
+  "sector": "Healthcare · Biotech",
+  "date": "Dec 2026",
+  "price": "7.30",
+  "cur": "USD",
+  "status": "final",
+  "tier": "Screened Out",
+  "tc": "out",
+  "core": 31,
+  "apex": 14,
+  "asym": 13,
+  "wma": -20,
+  "slope": "falling",
+  "conf": "LOW",
+  "thesis": "Clinical-stage immuno-oncology with real scientific signal but no investment quality — 83% of revenue is non-cash royalty the company itself says does not generate cash. A speculative option, not a holding.",
+  "whyCore": [
+    "$82.7M of $99.7M 9-mo revenue is non-cash royalty — real product revenue only $17.0M.",
+    "Normalised income ≈ −$21.8M TTM; burns ~$50M+/yr; shares 14M → 44M+ in 4 years.",
+    "G2 earnings-quality gate fires — caps the tier regardless of score."
+  ],
+  "whyApex": [
+    "APEX 14/40 — single-asset, dilution-financed, binary Phase-3 profile.",
+    "ROBBIN (neoadjuvant, registrational) is the value driver; interim pCR Q4 2027.",
+    "Committed cash only funds to Q3 2027."
+  ],
+  "whyAsym": [
+    "200WMA ~$7.25 vs ~$9 → ~20% below a falling line; extended vs the 200-day.",
+    "−20% reads FAIR, lean cautious — most drops here are dilution/data cracks.",
+    "Payoff ~4:1 but lottery-shaped on a ~20%-odds bull; base FV ~$6–9."
+  ],
+  "q1": "Moderate — vol + 2027 catalysts make it possible, but it's a bull-case move.",
+  "q2": "FAIR, lean cautious — a fall usually prices a dilution or data crack.",
+  "knockout": "A Phase-3 miss in MSS colorectal (a checkpoint graveyard) permanently impairs 70–90% of equity.",
+  "payoff": "~4:1",
+  "fv": "~$6–9",
+  "one": "Real drug signal, speculative equity — the decision is position size, not conviction tier.",
+  "ref": 7.3,
+  "fvspine": null,
+  "ts": 20261203,
+  "entry": "caution",
+  "entryPrice": "— (speculative option)"
+}

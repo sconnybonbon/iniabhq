@@ -133,6 +133,8 @@ td.co{display:flex;gap:10px;align-items:flex-start;max-width:360px}
 .entrypill.mid{color:var(--mid);border-color:color-mix(in srgb,var(--mid) 42%,transparent);background:color-mix(in srgb,var(--mid) 11%,transparent)}
 .entrypill.bad{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 42%,transparent);background:color-mix(in srgb,var(--bad) 11%,transparent)}
 .entrypill.dim{color:var(--muted);border-color:var(--line2)}
+.entrywrap{display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.entrywait{font-size:10px;color:var(--dim);white-space:nowrap}
 
 /* date + arrow */
 .datecell .dt{font-size:12px;color:var(--muted)}

@@ -1,0 +1,47 @@
+{
+  "id": "bti",
+  "tk": "ASX:BTI",
+  "name": "Bailador Technology Investments",
+  "sector": "Financials · LIC",
+  "date": "Dec 2026",
+  "price": "0.855",
+  "cur": "AUD",
+  "status": "final",
+  "tier": "Watchlist",
+  "tc": "watch",
+  "core": 54,
+  "apex": 20,
+  "asym": 16,
+  "wma": -25,
+  "slope": "falling",
+  "conf": "LOW",
+  "thesis": "A growth-tech LIC trading ~45% below NTA — cheap, well-aligned private assets leaking value inside a discount-prone wrapper with an entrenched, catalyst-less structure.",
+  "whyCore": [
+    "LIC engine-fit: valued on NTA, not ROIC/EBITDA. Net cash, no debt.",
+    "~$0.855 vs ~$1.56 post-tax NTA — ~45% discount, 9.5% franked yield.",
+    "82% unlisted, manager-marked book — DASH already raised 23% below carry."
+  ],
+  "whyApex": [
+    "APEX 20/40 Weak — can't promote a sub-65 CORE.",
+    "Strong realisation skill (SiteMinder out +63% above carry) but external fees + self-marks.",
+    "No buyback; a ~15%-of-NTA manager-termination poison pill blocks activists."
+  ],
+  "whyAsym": [
+    "200WMA ~$0.855 vs ~$1.14 → ~25% below, flat→falling (triangulated).",
+    "−20% reads FAIR — gift if SiteMinder/sentiment, caution if a fresh mark-down.",
+    "Payoff ~2.6:1; base FV ~$1.05."
+  ],
+  "q1": "Moderate — easy maths below NTA, but no buyback and a poison pill block the closers.",
+  "q2": "FAIR — a fall more likely signals a write-down than a sentiment wobble.",
+  "knockout": "The private marks prove too high and the book re-bases down 15–40%, collapsing the discount.",
+  "payoff": "2.6:1",
+  "fv": "~$1.05",
+  "one": "Cheap, well-protected assets you can't easily access, behind a fee-leaking, catalyst-less wrapper.",
+  "ref": 0.855,
+  "fvspine": {
+    "base": 1.05
+  },
+  "ts": 20261203,
+  "entry": "patient",
+  "entryPrice": "~$0.85 (below NTA)"
+}

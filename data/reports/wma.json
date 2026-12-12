@@ -1,0 +1,47 @@
+{
+  "id": "wma",
+  "tk": "ASX:WMA",
+  "name": "WAM Alternative Assets",
+  "sector": "Financials · LIC",
+  "date": "Dec 2026",
+  "price": "0.925",
+  "cur": "AUD",
+  "status": "final",
+  "tier": "Watchlist",
+  "tc": "watch",
+  "core": 50,
+  "apex": 20,
+  "asym": 14,
+  "wma": null,
+  "slope": null,
+  "conf": "N/A",
+  "thesis": "An alternatives fund-of-funds ~21% below NTA with a ~6.5% yield — a defensible small income/diversification nibble, not a conviction buy. The discount has never structurally closed.",
+  "whyCore": [
+    "LIC engine-fit: NAV / sum-of-parts with a mark haircut. CORE 50 (floor).",
+    "~21% below pre-tax NTA ~$1.17, but marks are manager-assessed and unverifiable.",
+    "Double-layer fund-of-funds fees eat the 8.9% gross portfolio return."
+  ],
+  "whyApex": [
+    "APEX 20/40 context only.",
+    "FY26 payout ratio 106% — paid partly from reserves; franking cut 100%→60%.",
+    "Discount-closing catalyst gone after the Oct-2025 continuation vote."
+  ],
+  "whyAsym": [
+    "ASYMMETRY 14/25 — Asymmetry Caution.",
+    "−20% (~$0.74) is ~37% below NTA — a gift if marks hold, a warning if a write-down.",
+    "No live catalyst; income carry, not a re-rate."
+  ],
+  "q1": "Low — +30% implies full NTA, never reached under this manager, no catalyst.",
+  "q2": "FAIR — at ~$0.74 a gift if marks hold, a warning if a mark/dividend cut.",
+  "knockout": "Stale private marks written down in a frozen PE exit market erase the apparent discount.",
+  "payoff": "—",
+  "fv": "~$1.17 (NTA)",
+  "one": "A real discount to a pro-run alternatives book, but a managed dividend and unverifiable marks.",
+  "ref": 0.925,
+  "fvspine": {
+    "base": 1.17
+  },
+  "ts": 20261203,
+  "entry": "patient",
+  "entryPrice": "~$0.74 (deep-value rung)"
+}

@@ -33,7 +33,7 @@ function scoreCell(v,max){
 }
 function refCell(r){
   if(r.ref===null||r.ref===undefined)return '<span class="dash mono">—</span>';
-  const sym=r.cur==='USD'?'$':'A$';
+  const sym=r.cur==='USD'?'$':r.cur==='GBP'?'£':'A$';
   const val=typeof r.ref==='number'?r.ref.toFixed(2):r.ref;
   return `<span class="refp mono">${sym}${val}</span>`;
 }
@@ -51,7 +51,7 @@ function fvCell(r){
   return `<div class="fvwrap"><div class="fvbar"><span class="fvmark" style="left:${pos}%"></span></div><span class="fvlab mono ${cls}">${label} ${pct}</span></div>`;
 }
 function shortDate(r){return r.date?r.date.replace(' · DRAFT',''):'—';}
-function entryCell(r){const e=entryMeta[r.entry];if(!e)return '<span class="dash mono">—</span>';return `<span class="entrypill ${e.c}" title="${esc(e.note)}">${e.t}</span>`;}
+function entryCell(r){const e=entryMeta[r.entry];if(!e)return '<span class="dash mono">—</span>';const wait=r.entryPrice?`<div class="entrywait mono">${esc(r.entryPrice)}</div>`:'';return `<div class="entrywrap"><span class="entrypill ${e.c}" title="${esc(e.note)}">${e.t}</span>${wait}</div>`;}
 
 /* ---------- filters / sort ---------- */
 const FILTERS={all:r=>true,hi:r=>r.tc==='hi'||r.tc==='high',below:r=>r.wma!==null&&r.wma<0,
@@ -194,7 +194,7 @@ function whyPanel(title,score,max,bullets,color){
 function renderReport(id){
   const r=REPORTS.find(x=>x.id===id);if(!r){location.hash='library';return;}
   const scored=r.core!==null;
-  const priceStr=(!r.price||r.price==='—')?'—':(/[0-9]/.test(r.price)?(r.cur==='USD'?'$':'A$')+r.price:r.price);
+  const priceStr=(!r.price||r.price==='—')?'—':(/[0-9]/.test(r.price)?(r.cur==='USD'?'$':r.cur==='GBP'?'':'A$')+r.price:r.price);
   $('#app').innerHTML=`
    <article class="rep wrap">
      <a class="back mono" href="#library">← All reports</a>

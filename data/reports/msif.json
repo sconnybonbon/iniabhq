@@ -3,7 +3,7 @@
   "tk": "NYSE:MSIF",
   "name": "MSC Income Fund",
   "sector": "Financials · BDC",
-  "date": "2026",
+  "date": "Dec 2026",
   "price": "—",
   "cur": "USD",
   "status": "final",
@@ -41,6 +41,7 @@
   "fvspine": {
     "base": 13.5
   },
-  "ts": 20261101,
-  "entry": "patient"
+  "ts": 20261203,
+  "entry": "patient",
+  "entryPrice": "— (income carry)"
 }

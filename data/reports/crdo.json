@@ -1,0 +1,47 @@
+{
+  "id": "crdo",
+  "tk": "NASDAQ:CRDO",
+  "name": "Credo Technology",
+  "sector": "Semiconductors",
+  "date": "Dec 2026",
+  "price": "~99",
+  "cur": "USD",
+  "status": "final",
+  "tier": "Highest Conviction",
+  "tc": "hi",
+  "core": 73,
+  "apex": 31,
+  "asym": 13,
+  "wma": 25,
+  "slope": "rising",
+  "conf": "MED",
+  "thesis": "Elite AI-connectivity compounder (active cables, SerDes) with a fortress balance sheet — priced full, and customer concentration is the sword of Damocles.",
+  "whyCore": [
+    "AI-connectivity franchise riding the hyperscaler build-out; fortress balance sheet.",
+    "~40x GAAP, and a market that keeps selling the beat caps the re-rate.",
+    "Munger boxes 3 PASS · 2 PARTIAL — quality real, price full."
+  ],
+  "whyApex": [
+    "APEX 31/40 Strong — mechanically promotes CORE to Highest Conviction.",
+    "But the promote leans on the ≥20%-below-high entry bar.",
+    "−64% off a $308 bubble is not the same as cheap."
+  ],
+  "whyAsym": [
+    "Price sits well above a rising ~$79 200WMA — extended, Entry Range Not Met.",
+    "−20% reads FAIR (~$88 reasonable, not a gift).",
+    "Payoff ~4.6:1 after a ~10% drop; base FV ~$105–125."
+  ],
+  "q1": "Moderate (lower) — momentum huge, but valuation caps it.",
+  "q2": "FAIR — a sentiment dip is opportunity, a concentration crack is a falling knife.",
+  "knockout": "~51% of revenue from one hyperscaler (xAI); a single order cut flatlined growth in 2023.",
+  "payoff": "4.6:1",
+  "fv": "~$105–125",
+  "one": "Wonderful AI-connectivity compounder, full price, concentration is the sword of Damocles.",
+  "ref": 99.0,
+  "fvspine": {
+    "base": 115
+  },
+  "ts": 20261207,
+  "entry": "patient",
+  "entryPrice": "toward ~$80 (200WMA)"
+}

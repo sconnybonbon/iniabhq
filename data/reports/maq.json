@@ -3,7 +3,7 @@
   "tk": "ASX:MAQ",
   "name": "Macquarie Technology Group",
   "sector": "Technology · Data centre",
-  "date": "2026",
+  "date": "Oct 2026",
   "price": "—",
   "cur": "AUD",
   "status": "final",
@@ -35,6 +35,7 @@
   "one": "Sovereign-data optionality priced ahead of the fundamentals.",
   "ref": null,
   "fvspine": null,
-  "ts": 20261010,
-  "entry": "watch"
+  "ts": 20261018,
+  "entry": "watch",
+  "entryPrice": "— (await contract)"
 }

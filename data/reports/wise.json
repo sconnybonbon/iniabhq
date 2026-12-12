@@ -1,0 +1,47 @@
+{
+  "id": "wise",
+  "tk": "LSE:WISE",
+  "name": "Wise",
+  "sector": "Fintech · Payments",
+  "date": "Oct 2026",
+  "price": "822p",
+  "cur": "GBP",
+  "status": "final",
+  "tier": "Highest Conviction",
+  "tc": "hi",
+  "core": 77,
+  "apex": 30,
+  "asym": 16,
+  "wma": -2,
+  "slope": "rising",
+  "conf": "LOW",
+  "thesis": "A wonderful, widening-moat cross-border payments compounder at a fair price — but today's earnings are flattered by interest income on a $39bn float, and management guides margins down.",
+  "whyCore": [
+    "Customers +21% to 19M, volume +31% to $243.5bn, holdings +40% to $39bn.",
+    "Fortress balance sheet (~£1.4bn net cash, ~98% FCF conversion), widening infra moat.",
+    "But net interest income ~$609M ≈ 100% of operating profit — the transfer business ran ~break-even."
+  ],
+  "whyApex": [
+    "APEX 30/40 Strong — mechanically promotes CORE 77 to Highest Conviction.",
+    "Governance flag: CEO regulatory-conduct issue + dual-class voting extension.",
+    "The promote is marginal — quality and payoff verdicts diverge."
+  ],
+  "whyAsym": [
+    "200WMA ~822p vs ~840p → ~2% below a rising line.",
+    "−20% (~658p) is the Munger-patience sweet spot — gift if technical, warning if an NII crack.",
+    "Payoff ~3.0:1; base FV ~920p."
+  ],
+  "q1": "Moderate — base FV ~+12%; +30% needs an EPS re-accel or re-rate vs a falling-rate drag.",
+  "q2": "FAIR — ~658p ≈ 15–17x fwd is a gift if technical, a warning if an NII/elasticity crack.",
+  "knockout": "Rates fall and gut interest income (~100% of operating profit) while price cuts fail to buy volume.",
+  "payoff": "3.0:1",
+  "fv": "~920p",
+  "one": "Wonderful widening-moat compounder, fair price, rate-flattered earnings, founder-controlled.",
+  "ref": 8.22,
+  "fvspine": {
+    "base": 9.2
+  },
+  "ts": 20261024,
+  "entry": "patient",
+  "entryPrice": "~658p (−20% sweet spot)"
+}

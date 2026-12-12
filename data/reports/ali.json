@@ -1,0 +1,47 @@
+{
+  "id": "ali",
+  "tk": "ASX:ALI",
+  "name": "Argo Global Listed Infrastructure",
+  "sector": "Financials · LIC",
+  "date": "Dec 2026",
+  "price": "2.67",
+  "cur": "AUD",
+  "status": "final",
+  "tier": "Watchlist",
+  "tc": "watch",
+  "core": 54,
+  "apex": 23,
+  "asym": 11,
+  "wma": null,
+  "slope": "rising",
+  "conf": "EST",
+  "thesis": "A Cohen & Steers global-infrastructure portfolio in a well-run LIC wrapper — but the historic ~14% NTA discount has closed, so there is no margin of safety at today's price.",
+  "whyCore": [
+    "LIC engine-fit: NTA, not operating metrics. Price $2.67 ≈ pre-tax NTA ~$2.70.",
+    "The discount that was the opportunity has closed — no margin of safety.",
+    "Quality portfolio, beaten its benchmark over 1/3/5/7yr."
+  ],
+  "whyApex": [
+    "APEX 23/40 — disciplined, shareholder-friendly (raises only at/near NTA, no perf fee).",
+    "Pillar A capped: near 52-week high and at NTA → Entry Range Not Met.",
+    "No G4 governance issues."
+  ],
+  "whyAsym": [
+    "ASYMMETRY 11/25 Weak — income-skewed, not asymmetric.",
+    "Risks: discount re-widening, higher-for-longer de-rating utilities, AUD strength on the unhedged book.",
+    "Asymmetry Caution · Entry Range Not Met."
+  ],
+  "q1": "Low–Moderate — priced at NTA with no live catalyst.",
+  "q2": "FAIR — a pullback that re-opens the discount is the opportunity.",
+  "knockout": "Prolonged higher rates de-rate the infrastructure holdings and the NTA itself falls.",
+  "payoff": "—",
+  "fv": "~$2.70 (NTA)",
+  "one": "A quality income vehicle bought at full price — wait for the discount to re-open.",
+  "ref": 2.67,
+  "fvspine": {
+    "base": 2.7
+  },
+  "ts": 20261203,
+  "entry": "patient",
+  "entryPrice": "wait for discount to ~$2.70"
+}

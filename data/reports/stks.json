@@ -1,0 +1,45 @@
+{
+  "id": "stks",
+  "tk": "NASDAQ:STKS",
+  "name": "The ONE Group Hospitality",
+  "sector": "Consumer · Restaurants",
+  "date": "Dec 2026",
+  "price": "0.95",
+  "cur": "USD",
+  "status": "final",
+  "tier": "Screened Out",
+  "tc": "out",
+  "core": 40,
+  "apex": 14,
+  "asym": 11,
+  "wma": -75,
+  "slope": "falling",
+  "conf": "MED",
+  "thesis": "A genuinely good restaurant business (Benihana, ~19% margins) wearing a predatory capital structure — the common is a deeply-subordinated levered stub, not the business.",
+  "whyCore": [
+    "EBIT ~$19M doesn't cover interest ~$39M; equity negative; cash $4M.",
+    "'Cheap' at ~5.9x Adjusted EBITDA — but that cheapness IS the subordination.",
+    "G1 solvency gate breached; a 2028–29 refi/redemption cliff looms."
+  ],
+  "whyApex": [
+    "APEX 14/40 — governance conflict, no margin of safety.",
+    "Benihana is a real brand with real margins and licensing optionality.",
+    "But that optionality is a lottery ticket, not a floor."
+  ],
+  "whyAsym": [
+    "200WMA $0.95 vs ~$3.85 → −75%, line falling.",
+    "−20% reads TRAP — a further leg prices refi/dilution/preferred risk.",
+    "Payoff ~3:1 but lottery-shaped; base FV ~$1.50 ($0.80–$2.50)."
+  ],
+  "q1": "Moderate — a ~2% enterprise re-rate levers the stub +30%, but it's a down-trending micro-cap.",
+  "q2": "TRAP — a further fall prices in refi/dilution, not a sentiment wobble.",
+  "knockout": "A $220M preferred compounding at 13%+ sits ahead of a $30M common and can zero it regardless of ops.",
+  "payoff": "~3:1",
+  "fv": "~$1.50",
+  "one": "A good business as a levered stub under a compounding senior claim it doesn't control.",
+  "ref": 0.95,
+  "fvspine": null,
+  "ts": 20261210,
+  "entry": "caution",
+  "entryPrice": "— (trap)"
+}
