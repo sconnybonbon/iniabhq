@@ -31,11 +31,11 @@
     "−20% ($24.53, 52wk low) reads FAIR-leaning-GIFT on the net-cash floor.",
     "Payoff 2.26:1; base FV ~$33 (bull $48 / bear $23)."
   ],
-  "q1": "Moderate (upper) — $47.64 consensus is +55%.",
-  "q2": "FAIR→GIFT — net-cash floor caps the downside near the 52wk low.",
-  "knockout": "Auto (62% of sales) rolling over before data-centre / robotics scale.",
+  "q1": "Moderate (upper) — consensus target $47.64 (+55%); FY28E EPS $1.54 (+47% YoY) + record design wins and bookings support a recovery re-rate.",
+  "q2": "FAIR (leaning GIFT) — lands at the 52-wk low ($24.53) with a near-net-cash floor; an opportunity if auto-sentiment-driven, a warning only if auto content growth genuinely cracks.",
+  "knockout": "Auto (62% of sales) rolls over structurally before data-centre/robotics are big enough to carry — the latent, now-unlocked ~32% Sanken overhang is the secondary.",
   "payoff": "2.26:1",
-  "fv": "~$33 (bull 48 / bear 23)",
+  "fv": "~$33 (bull $48 / bear $23)",
   "one": "Quality analog franchise at a fair price in an auto trough — nibble the weakness.",
   "ref": 30.66,
   "fvspine": {
@@ -45,5 +45,341 @@
   },
   "ts": 20261204,
   "entry": "build",
-  "entryPrice": "~$24–30 (into weakness)"
+  "entryPrice": "~$24–30 (into weakness)",
+  "conviction": "HIGH CONVICTION (low end)",
+  "flags": [
+    {
+      "t": "High Conviction 65–77",
+      "c": "good"
+    },
+    {
+      "t": "Entry Range Met — thin base-case MoS",
+      "c": "neutral"
+    },
+    {
+      "t": "Payoff improved on net-cash floor",
+      "c": "good"
+    },
+    {
+      "t": "Quality franchise, fair-not-cheap",
+      "c": "neutral"
+    }
+  ],
+  "coreNote": "no gates · ▲ from 64 draft (#8 3→5)",
+  "apexNote": "Adequate — confirms HC (Pillar A 14→13)",
+  "asymNote": "Adequate, top of band · ▲ from 13 draft",
+  "munger": {
+    "pass": 5,
+    "partial": 1,
+    "fail": 0,
+    "note": "unchanged — the higher verified WACC keeps Returns-on-capital PARTIAL"
+  },
+  "mktCap": "$5.72B",
+  "netDebt": "~0 by Mar-27",
+  "circle": "IN",
+  "tech": {
+    "price": "$30.66",
+    "wma": "$32.25",
+    "band": "$32.10–32.40",
+    "position": "−4.9% below",
+    "slope": "Flat → slightly falling (~−$0.05/wk)",
+    "method": "Reconstructed from ~318 weekly closes (T1 #1)",
+    "conf": "HIGH",
+    "t2": "Price sits ~5% below a 200WMA that is no longer rising — the 2023 closes rolling off the back ($38–45) are higher than today's, so the line is flattening-to-slightly-falling. This is the one read that got worse on verification: the draft's “rising long-term support” is really a flattening mean in a mid-term downtrend. Price near a flat/falling line is a weaker value-support signal than near a rising one.",
+    "t3": "Divergence persists. The chart says “below a flattening mean, mid-term downtrend”; the fundamentals (CORE #8) now say “fairly valued on forward/normalized.” The market's four-year verdict is cautious — you're offered a fair, not screamingly cheap, price while that caution plays out.",
+    "vendor": "Public aggregators publish the 200-DAY SMA ($39.93–$40.43), not the 200-week. The true weekly line is $32.25, reconstructed from the full post-IPO series (listed 29 Oct 2020 at $14.00 → ~318 weekly closes). [verified] 52-wk range $25.03–$71.77 (intraday low 25 Nov; closing high $69.62 on 30 Jun 2026). Macrotrends' $16.38–$38.45 is a stale cache. At $30.66, >55% below the high → Star entry bar clearly met."
+  },
+  "coreComponents": [
+    {
+      "n": 1,
+      "name": "Competitive Power — 7 Powers",
+      "max": 15,
+      "score": 12,
+      "read": "#1 sensing moat, stable→widening; power ICs still a challenger",
+      "ev": "#1 in magnetic sensing (Omdia). Cornered Resource / Process Power (XtremeSense TMR + proprietary packaging; >96% of wafers on custom processes), Switching Costs (auto design-in, ASIL-D, >93% design-win retention, long lifecycles), Scale Economies (15,000+ customers, ~2.1B units/yr). Widening in sensing (TMR share gains); power ICs a share challenger vs TI/Infineon/ADI."
+    },
+    {
+      "n": 2,
+      "name": "Returns on Capital — ROIC vs WACC",
+      "max": 12,
+      "score": 5,
+      "read": "Mid-cycle ROIC ~13.6% ≈ WACC 12.2% — thin ~1.4% spread; trough negative",
+      "ev": "Earns its cost of capital, doesn't crush it. WACC verified ~12.2% (clean CAPM, Blume-adjusted β 1.85 — higher than the draft's 10.5%). Cyclical, not a structural high-return compounder."
+    },
+    {
+      "n": 3,
+      "name": "Profitability & Pricing Power",
+      "max": 10,
+      "score": 7,
+      "read": "GM recovering toward the >55% target; genuine pricing power in sensing",
+      "ev": "[reconstructed to the published total] Gross margin grinding toward 55%; operating leverage in the recovery; pricing power real in the sensing franchise, softer in power ICs."
+    },
+    {
+      "n": 4,
+      "name": "Balance Sheet & Solvency — GATE",
+      "max": 12,
+      "score": 10,
+      "read": "Near net-cash by Mar-27; net leverage <1×; $190M debt retired",
+      "ev": "[reconstructed to total] Fortress-ish and improving — gate clear (G1). SBC is the only quality asterisk."
+    },
+    {
+      "n": 5,
+      "name": "Cash Generation & Earnings Quality — GATE",
+      "max": 12,
+      "score": 8,
+      "read": "Strong conversion; the $55M SBC add-back is the quality asterisk",
+      "ev": "[reconstructed to total] Honest owner-earnings ~$49M vs a flattering non-GAAP (~$189M normalized); gate clear (G2) — treated with Munger's contempt for add-backs."
+    },
+    {
+      "n": 6,
+      "name": "Growth — Quality & Durability",
+      "max": 10,
+      "score": 7,
+      "read": "$8.4B focus SAM +21%; data-centre record $46M +150% YoY; robotics ramping",
+      "ev": "[reconstructed to total] Durable, organic, long-runway — not a melting ice cube. Data-centre doubling, robotics early."
+    },
+    {
+      "n": 7,
+      "name": "Reinvestment Runway & Unit Economics",
+      "max": 8,
+      "score": 6,
+      "read": "Record design wins, 8-qtr bookings growth, content expansion",
+      "ev": "[reconstructed to total] $425/rack data-centre ambition, $150+/robot content curves — real redeployment runway at good incremental returns."
+    },
+    {
+      "n": 8,
+      "name": "Valuation vs Expectations",
+      "max": 12,
+      "score": 5,
+      "read": "Fairly valued on forward/normalized — base FV ≈ spot ~$33, thin MoS",
+      "ev": "29.2× FY27E ($1.05) · 19.9× FY28E ($1.54, +47% YoY) · ~30.6× EV/normalized-owner-earnings ($189M) — in line with ADI (~32.5×)/TXN (~36.5×) while growing faster (+28–29%) with net cash. Reverse read: ~30× EV/OE at 12.2% WACC implies ~8.9% perpetual owner-earnings growth — credible inside 21%-CAGR focus markets, not perfection. Moved 3→5: “expensive” → “fairly valued.”"
+    },
+    {
+      "n": 9,
+      "name": "Industry Structure & Demand",
+      "max": 5,
+      "score": 4,
+      "read": "Attractive high-barrier analog, secular tailwinds — competitive & cyclical",
+      "ev": "High barriers (process IP, qualification, design-in). Secular demand (electrification, automation, AI power/cooling). Real competition (TI, ADI, Infineon, onsemi, NXP, Melexis) + auto cyclicality. Attractive + durable."
+    },
+    {
+      "n": 10,
+      "name": "Fragility & Downside — Bear seat",
+      "max": 4,
+      "score": 2,
+      "read": "β ~2, 62% auto, latent Sanken overhang, China/tariff, 3-foundry",
+      "ev": "β 2.04 (raw); auto 62.3% of Q2FY27 (improving from 71%); ~32% Sanken stake now unlocked (latent supply overhang); China-for-China / export / tariff exposure; wafers across UMC, TSMC & Polar (10.2% equity stake) + Philippines backend. Already −50%+ from the 2026 high. No single customer/distributor >10% of sales (mitigant). Several real single-points-of-failure."
+    }
+  ],
+  "coreGates": "Gates: none (G1/G2/G3 clear). What crossed the line: the verified forward/normalized valuation showed #8 is “fairly valued,” not “expensive” (3→5). What still caps it low in the band: sub-to-≈WACC returns (#2=5) and genuine fragility (#10=2).",
+  "mungerBoxes": [
+    {
+      "box": "Understandable",
+      "v": "PASS",
+      "where": "Intake",
+      "why": "Sensing + power chips into cars, data centres, robots. Explainable in a sentence. Circle of competence: IN."
+    },
+    {
+      "box": "Durable moat",
+      "v": "PASS",
+      "where": "CORE #1",
+      "why": "#1 magnetic sensing (Omdia), proprietary TMR + packaging, >93% design-win retention. Power ICs the softer flank."
+    },
+    {
+      "box": "Returns on capital",
+      "v": "PARTIAL",
+      "where": "CORE #2",
+      "why": "Mid-cycle ROIC ~13.6% vs 12.2% WACC = thin ~1.4% spread; trough deeply negative. Earns its keep, doesn't crush it."
+    },
+    {
+      "box": "Management",
+      "v": "PASS",
+      "where": "APEX B",
+      "why": "Engineer CEO, strong board refresh, real deleveraging — offset by heavy insider selling into the 2026 spike + Sanken."
+    },
+    {
+      "box": "Financial fortress",
+      "v": "PASS",
+      "where": "CORE #4+#5",
+      "why": "Near net-cash by Mar-27, strong cash conversion. SBC the quality asterisk."
+    },
+    {
+      "box": "Runway",
+      "v": "PASS",
+      "where": "CORE #6+#7",
+      "why": "$8.4B focus SAM growing 21%; data centre doubling, robotics ramping; record design wins."
+    }
+  ],
+  "invert": [
+    {
+      "t": "Auto cycle breaks the content story (the knockout)",
+      "b": "62% of sales is auto. If the demand/inventory fear that hit the stock −8.7% on 4 Dec is a genuine down-cycle — not sentiment — earnings stall, the >55% GM / $2.00 EPS target recedes, FY28E $1.54 proves optimistic, and the recovery multiple collapses. The 200WMA's flat/falling slope shows the market is already wary."
+    },
+    {
+      "t": "New engines under-deliver the projected dollar content",
+      "b": "Data-centre ($425/rack ambition, +150% YoY now) and robotics ($150+/robot) carry the growth narrative. If TI / Infineon / ADI out-compete in power & isolated gate drivers, or the content curves disappoint, you've paid a growth multiple for a cyclical auto analog house."
+    },
+    {
+      "t": "Sanken overhang + valuation de-rate",
+      "b": "Sanken still owns ~30–32% (down from 50.8%, a serial seller) with 2 board seats — a persistent supply overhang and controlled-company-lite governance. Combined with a 38× non-GAAP / ~115× honest-owner-earnings starting multiple, a de-rate to a normal cyclical multiple is itself a durable loss even if the business is “fine.”"
+    }
+  ],
+  "apexPillars": [
+    {
+      "p": "A · Quadrant & Entry",
+      "chg": "14→13",
+      "score": 13,
+      "max": 18,
+      "read": "Star/Question-Mark hybrid, not a pure Star: #1 share in sensing (the slower-growth piece), but a challenger in the fast-growth data-centre/robotics/power pieces. Entry clearly MET (>50% below the 52-wk high). Trimmed 14→13 — the growth engines sit in the QM quadrant, not the Star one."
+    },
+    {
+      "p": "B · Management & Board (G4)",
+      "score": 12,
+      "max": 16,
+      "read": "Capital allocation 4 (deleveraging; retired 39M Sanken shares; opportunistic buybacks). Alignment 2 — [verified] the ENTIRE exec team sold into the May–Jun 2026 spike (CEO Doogue ~$1.2M, plus Coleman, Madormo, Briansky, Kent, Lynch). Board quality 3 (Fairchild/Cognex/Ambarella/Maxim pedigree; 7 of 9 independent; 2 Sanken seats + 1 observer). Delivery 3 (beats, 8-qtr bookings growth). No G4."
+    },
+    {
+      "p": "C · Bull / Base / Bear",
+      "score": 4,
+      "max": 6,
+      "read": "Solid, two-sided; downside cushioned by the net-cash floor."
+    }
+  ],
+  "apexTotalNote": "APEX 29/40 — Adequate (22–29) → High Conviction confirmed, NOT promoted to Highest. The gatekeeper is Pillar B alignment.",
+  "apexCases": {
+    "base": {
+      "fv": "~$33",
+      "t": "Auto stabilizes, data-centre/robotics keep ramping, GM grinds toward 55%. Hinges on auto demand not rolling over. ~$1.25 normalized EPS × a mid-teens-grower multiple ≈ spot."
+    },
+    "bull": {
+      "fv": "~$48",
+      "t": "Target model lands (>55% GM, >$2.00 EPS); AI-power/robotics content inflects; FY28E $1.54 re-rates to a growth multiple. = sell-side consensus."
+    },
+    "bear": {
+      "fv": "~$23",
+      "t": "Auto down-cycle persists, new engines under-deliver, Sanken block + sector de-rate. Floored by net cash near the 52-wk low — not a zero."
+    }
+  },
+  "asymSpine": [
+    {
+      "case": "Bull",
+      "fv": "$48",
+      "pct": "+56.6%",
+      "driver": "Target model + AI/robotics re-rate (= consensus)"
+    },
+    {
+      "case": "Base",
+      "fv": "$33",
+      "pct": "+7.6%",
+      "driver": "Auto stable, steady margin recovery"
+    },
+    {
+      "case": "Bear",
+      "fv": "$23",
+      "pct": "−25.0%",
+      "driver": "Auto down-cycle + de-rate + Sanken; net-cash floor"
+    }
+  ],
+  "asymM": [
+    {
+      "m": "M1 · Fair-value spine",
+      "score": 4,
+      "max": 5,
+      "note": "Coherent real numbers; base sits close to spot."
+    },
+    {
+      "m": "M2 · P(+30%) — Q1",
+      "score": 3,
+      "max": 6,
+      "note": "Moderate. +30% = $39.86; base implies only +4%, so needs a recovery-driven re-rate."
+    },
+    {
+      "m": "M3 · −20% test — Q2",
+      "score": 5,
+      "max": 6,
+      "note": "FAIR, leaning GIFT. −20% = $24.53 at the 52-wk low with a near-net-cash floor; opportunity if sentiment-driven, warning only if the auto story cracks."
+    },
+    {
+      "m": "M4 · Payoff ratio",
+      "score": 4,
+      "max": 5,
+      "note": "2.26:1. Net-cash floor compresses the downside; prob-weighted EV clearly positive. Still leans on the bull for the fat upside — base alone is thin."
+    },
+    {
+      "m": "M5 · Margin of safety / trap",
+      "score": 2,
+      "max": 3,
+      "note": "Base FV ~$33 = ~7% MoS (thin but positive); bear FV ~$23 below spot. Not a trap — forward growth is real, the cheapness-vs-history is cyclical, not terminal decline."
+    }
+  ],
+  "asymFlags": [
+    "Asymmetry Caution DROPPED — payoff now 2.26:1 (M4=4), no longer thin",
+    "Entry Range Met · base-case upside still thin"
+  ],
+  "asymEV": "Positive expected value is earned on the wings — a credible recovery bull ($48) against a net-cash-floored bear ($23) — not on the base case (+7.6%). It still rewards patience on entry: the asymmetry improves further toward and below the 200WMA.",
+  "ladder": [
+    {
+      "rung": "Now",
+      "price": "$30.66",
+      "val": "29× FY27E · 20× FY28E",
+      "vs": "−4.9%",
+      "label": "Entry Range",
+      "tone": "ctx",
+      "note": "Fair on forward; thin base-case MoS"
+    },
+    {
+      "rung": "−10%",
+      "price": "$27.59",
+      "val": "~18× FY28E",
+      "vs": "−14%",
+      "label": "Accumulation",
+      "tone": "hc",
+      "note": "Value building if thesis intact; below a flat line"
+    },
+    {
+      "rung": "−20%",
+      "price": "$24.53",
+      "val": "~16× FY28E",
+      "vs": "−24%",
+      "label": "Deep-Value / Reassess",
+      "tone": "hc",
+      "note": "At the 52-wk low; net-cash floor makes it a gift if auto holds"
+    }
+  ],
+  "ladderNote": "The 200WMA is flat-to-slightly-falling, so there is no “rising-line + value” confluence. The lower rungs line up with the 52-wk-low zone, not a rising support line.",
+  "synthesis": "ALGM is a genuine quality franchise caught at a demanding price in an auto-cyclical trough — the same pattern this committee flagged on Xero and Hexcel. The sensing moat is real and #1, the balance sheet is being repaired ($190M of debt gone, net leverage <1×), and the data-centre/robotics content story is not vapour (data centre a record $46M, +150% YoY). But it stays High Conviction (low end), not Highest: strip the $55M SBC add-back and honest owner earnings are ~$49M (~115× trough) vs a non-GAAP 38× that flatters; trough ROIC is below WACC and mid-cycle only reaches it — a cyclical, not a 25%-ROIC compounder; and APEX is capped by Pillar B alignment (the exec team sold the spike, Sanken ~32% unlocked).",
+  "verify": [
+    {
+      "s": "verified",
+      "t": "200WMA $32.25 reconstructed from ~318 weekly closes (listed 29 Oct 2020 at $14.00)."
+    },
+    {
+      "s": "verified",
+      "t": "52-wk range $25.03–$71.77; closing high $69.62 (30 Jun 2026)."
+    },
+    {
+      "s": "verified",
+      "t": "WACC ~12.2% (clean CAPM, Blume-adjusted β 1.85)."
+    },
+    {
+      "s": "verified",
+      "t": "Near-net-cash balance sheet by Mar-27; $190M debt retired."
+    },
+    {
+      "s": "verified",
+      "t": "Entire exec team sold into the May–Jun 2026 spike (CEO Doogue ~$1.2M)."
+    },
+    {
+      "s": "verified",
+      "t": "Sanken ~30–32% stake now unlocked; 2 board seats + 1 observer."
+    },
+    {
+      "s": "watch",
+      "t": "FY28E $1.54 consensus is the hinge of the bull case."
+    },
+    {
+      "s": "watch",
+      "t": "Any Sanken S-3 flips the overhang from latent to active."
+    }
+  ]
 }

@@ -1,29 +1,26 @@
-/* INIAB report terminal — loads per-report JSON, renders a sortable table + report + framework. */
+/* INIAB report terminal — sortable table + full committee report + framework. */
 let REPORTS=[];
 
 const $=(s,r=document)=>r.querySelector(s);
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const bandColor=(v,max)=>{const r=v/max;return r>=.75?'var(--good)':r>=.6?'#7fd36a':r>=.5?'var(--mid)':'var(--bad)';};
 const tierDot={hi:'var(--gold)',high:'var(--good)',watch:'var(--mid)',out:'var(--bad)',pending:'var(--dim)'};
 const tierRank={hi:4,high:3,watch:2,out:1,pending:0};
 const entryMeta={build:{t:'Build',c:'good',note:'Dips are opportunities — accumulate into weakness'},patient:{t:'Patient',c:'mid',note:'Quality, but wait for a better entry'},caution:{t:'Caution',c:'bad',note:'A fall is a warning — do not average down'},watch:{t:'Watch',c:'dim',note:'No entry read yet'}};
 const entryRank={build:3,patient:2,caution:1,watch:0};
+const sym=cur=>cur==='USD'?'$':cur==='GBP'?'£':'A$';
 
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v);}catch(e){return d;}},
           set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
-
 let stars=new Set(LS.get('iniab_stars',[]));
 let state={f:'all',q:'',sector:'all',exch:'all',minCore:0,
-  sort:LS.get('iniab_sort',{key:'core',dir:-1}),
-  density:LS.get('iniab_density','comfortable')};
+  sort:LS.get('iniab_sort',{key:'core',dir:-1}),density:LS.get('iniab_density','comfortable')};
 
 function wmaChip(r){
   if(r.wma===null||r.wma===undefined) return '<span class="chip dimchip mono">—</span>';
   const below=r.wma<=0, big=r.wma>15;
   const col=below?'var(--good)':(big?'var(--bad)':'var(--mid)');
-  const tri=below?'▼':'▲';
-  const sign=r.wma>0?'+':'';
-  return `<span class="chip mono" style="color:${col};border-color:color-mix(in srgb,${col} 40%,transparent)">${tri} ${sign}${r.wma}%</span>`;
+  return `<span class="chip mono" style="color:${col};border-color:color-mix(in srgb,${col} 40%,transparent)">${below?'▼':'▲'} ${r.wma>0?'+':''}${r.wma}%</span>`;
 }
 
 /* ---------- table cells ---------- */
@@ -33,15 +30,13 @@ function scoreCell(v,max){
 }
 function refCell(r){
   if(r.ref===null||r.ref===undefined)return '<span class="dash mono">—</span>';
-  const sym=r.cur==='USD'?'$':r.cur==='GBP'?'£':'A$';
   const val=typeof r.ref==='number'?r.ref.toFixed(2):r.ref;
-  return `<span class="refp mono">${sym}${val}</span>`;
+  return `<span class="refp mono">${sym(r.cur)}${val}</span>`;
 }
 function fvCell(r){
   if(r.ref===null||r.ref===undefined||!r.fvspine||r.fvspine.base===undefined)return '<span class="dash mono">—</span>';
   const base=r.fvspine.base, ref=r.ref;
-  const up=(base-ref)/ref*100;
-  const pct=(up>=0?'+':'')+Math.round(up)+'%';
+  const up=(base-ref)/ref*100, pct=(up>=0?'+':'')+Math.round(up)+'%';
   let label,cls;
   if(up>=10){label='Discount';cls='good';} else if(up<=-10){label='Stretched';cls='bad';} else {label='Fair';cls='mid';}
   let pos;
@@ -56,11 +51,9 @@ function entryCell(r){const e=entryMeta[r.entry];if(!e)return '<span class="dash
 /* ---------- filters / sort ---------- */
 const FILTERS={all:r=>true,hi:r=>r.tc==='hi'||r.tc==='high',below:r=>r.wma!==null&&r.wma<0,
   asym:r=>r.asym!==null&&r.asym>=18,core60:r=>r.core!==null&&r.core>=60,stars:r=>stars.has(r.id)};
-
 const COLS=[{k:'name',label:'Company',a:'l'},{k:'tier',label:'Verdict',a:'l'},
   {k:'core',label:'CORE',a:'r'},{k:'apex',label:'APEX',a:'r'},{k:'asym',label:'ASYM',a:'r'},
   {k:'ref',label:'Ref',a:'r'},{k:'fv',label:'FV position',a:'l'},{k:'wma',label:'vs 200WMA',a:'r'},{k:'entry',label:'Entry',a:'l'},{k:'ts',label:'Date',a:'r'}];
-
 function sortVal(r,k){
   if(k==='name')return r.name.toLowerCase();
   if(k==='tier')return tierRank[r.tc];
@@ -191,10 +184,116 @@ function whyPanel(title,score,max,bullets,color){
   return `<div class="why"><div class="whytop"><span class="eyebrow">Why ${title}</span><span class="mono whyscore" style="color:${color}">${score}<i>/${max}</i></span></div>
     <ul>${bullets.map(b=>`<li>${esc(b)}</li>`).join('')}</ul></div>`;
 }
+const sbClass=(v,max)=>{const r=v/max;return r>=.7?'s-hi':r>=.45?'s-md':'s-lo';};
+function scoreBadge(v,max){return `<span class="sb ${sbClass(v,max)} mono">${v}/${max}</span>`;}
+const vpill=v=>`<span class="mpill ${v==='PASS'?'pass':v==='PARTIAL'?'partial':'fail'}">${v}</span>`;
+
+/* ---- tab builders (return '' when no data) ---- */
+function techTab(r){
+  if(!r.tech)return '';
+  const t=r.tech, rows=[['Current price',t.price],['200WMA value',`${t.wma} <span class="mut">(band ${esc(t.band)})</span>`],['Position',t.position],['Slope',t.slope],['Method',t.method],['Confidence',`<b class="conf-hi">${esc(t.conf)}</b>`]];
+  return `<div class="rpanel" id="p-tech"><div class="rp-head"><h3>200-Week Patience Gauge</h3><span class="ctxnote">Context only · 0 points · never promotes a tier</span></div>
+    <div class="techgrid">
+      <table class="kvt">${rows.map(([k,v])=>`<tr><td class="kvk">${k}</td><td class="kvv mono">${v}</td></tr>`).join('')}</table>
+      <div class="vbox"><div class="vbox-h">Why the vendors mislead</div><p>${esc(t.vendor)}</p></div>
+    </div>
+    <div class="tnote"><b>T2 · Position & slope.</b> ${esc(t.t2)}</div>
+    <div class="tnote"><b>T3 · Corroboration.</b> ${esc(t.t3)}</div></div>`;
+}
+function coreTab(r){
+  if(!r.coreComponents)return '';
+  const rows=r.coreComponents.map(c=>`
+    <tr class="ctr" data-ev="ev-${c.n}"><td class="mono cnum">${c.n}</td><td class="cname">${esc(c.name)}</td><td class="num">${scoreBadge(c.score,c.max)}</td><td class="cread">${esc(c.read)}</td></tr>
+    <tr class="cev" id="ev-${c.n}"><td></td><td colspan="3">${esc(c.ev)}</td></tr>`).join('');
+  return `<div class="rpanel" id="p-core"><div class="rp-head"><h3>CORE · ${r.core}/100</h3><span class="ctxnote">Click a row for the evidence</span></div>
+    <table class="ctable"><thead><tr><th>#</th><th>Component</th><th class="num">Score</th><th>One-line read</th></tr></thead><tbody>${rows}</tbody>
+    <tfoot><tr><td></td><td class="cname"><b>RAW TOTAL</b></td><td class="num">${scoreBadge(r.core,100)}</td><td class="cread"><b>${esc(r.conviction||r.tier)}</b></td></tr></tfoot></table>
+    ${r.coreGates?`<div class="tnote">${esc(r.coreGates)}</div>`:''}</div>`;
+}
+function mungerTab(r){
+  if(!r.mungerBoxes)return '';
+  const rows=r.mungerBoxes.map(b=>`<tr><td>${esc(b.box)}</td><td>${vpill(b.v)}</td><td class="mut mono">${esc(b.where)}</td><td class="cread">${esc(b.why)}</td></tr>`).join('');
+  const m=r.munger||{};
+  return `<div class="rpanel" id="p-munger"><div class="rp-head"><h3>Munger-box crosswalk</h3><span class="ctxnote">${m.pass||0} PASS · ${m.partial||0} PARTIAL · ${m.fail||0} FAIL</span></div>
+    <table class="ctable"><thead><tr><th>Box</th><th>Verdict</th><th>Scored in</th><th>Why</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+function invertTab(r){
+  if(!r.invert)return '';
+  return `<div class="rpanel" id="p-invert"><div class="rp-head"><h3>The Invert — top 3 permanent-loss paths</h3><span class="ctxnote">Not "underperform" — permanent capital impairment</span></div>
+    <ol class="invertlist">${r.invert.map((p,i)=>`<li>${i===0?'<span class="kobadge">KNOCKOUT</span> ':''}<b>${esc(p.t)}</b> ${esc(p.b)}</li>`).join('')}</ol></div>`;
+}
+function apexTab(r){
+  if(!r.apexPillars)return '';
+  const rows=r.apexPillars.map(p=>`<tr><td class="cname"><b>${esc(p.p)}</b>${p.chg?` <span class="chgtag mono">${esc(p.chg)}</span>`:''}</td><td class="num">${scoreBadge(p.score,p.max)}</td><td class="cread">${esc(p.read)}</td></tr>`).join('');
+  const c=r.apexCases;
+  const cases=c?`<div class="cases">
+    <div class="casebox base"><div class="caseh">BASE → FV ${esc(c.base.fv)}</div><p>${esc(c.base.t)}</p></div>
+    <div class="casebox bull"><div class="caseh">BULL → FV ${esc(c.bull.fv)}</div><p>${esc(c.bull.t)}</p></div>
+    <div class="casebox bear"><div class="caseh">BEAR → FV ${esc(c.bear.fv)}</div><p>${esc(c.bear.t)}</p></div></div>`:'';
+  return `<div class="rpanel" id="p-apex"><div class="rp-head"><h3>APEX · ${r.apex}/40</h3><span class="ctxnote">Conviction overlay — only a CORE ≥ 65 can be promoted</span></div>
+    <table class="ctable"><thead><tr><th>Pillar</th><th class="num">Score</th><th>Read</th></tr></thead><tbody>${rows}</tbody></table>
+    ${r.apexTotalNote?`<div class="tnote">${esc(r.apexTotalNote)}</div>`:''}${cases}</div>`;
+}
+function asymTab(r){
+  if(!r.asymM)return '';
+  const spine=r.asymSpine?`<table class="ctable spine"><thead><tr><th>Case</th><th class="num">FV</th><th class="num">vs spot</th><th>Driver</th></tr></thead><tbody>${r.asymSpine.map(s=>`<tr><td>${esc(s.case)}</td><td class="num mono">${esc(s.fv)}</td><td class="num mono ${s.pct.indexOf('−')>-1?'neg':'pos'}">${esc(s.pct)}</td><td class="cread">${esc(s.driver)}</td></tr>`).join('')}</tbody></table>`:'';
+  const ms=r.asymM.map(m=>`<tr><td class="cname">${esc(m.m)}</td><td class="num">${scoreBadge(m.score,m.max)}</td><td class="cread">${esc(m.note)}</td></tr>`).join('');
+  const flags=r.asymFlags?`<div class="flags sm">${r.asymFlags.map(f=>`<span class="flag neutral">${esc(f)}</span>`).join('')}</div>`:'';
+  return `<div class="rpanel" id="p-asym"><div class="rp-head"><h3>ASYMMETRY · ${r.asym}/25</h3><span class="ctxnote">Re-expresses CORE/APEX as a forward payoff — never adds to the score</span></div>
+    ${spine}<table class="ctable" style="margin-top:12px"><tbody>${ms}</tbody></table>${flags}
+    ${r.asymEV?`<div class="tnote"><b>EV note.</b> ${esc(r.asymEV)}</div>`:''}</div>`;
+}
+function ladderTab(r){
+  if(!r.ladder)return '';
+  const rows=r.ladder.map(l=>`<tr><td><b>${esc(l.rung)}</b></td><td class="num mono">${esc(l.price)}</td><td class="cread">${esc(l.val)}</td><td class="num mono neg">${esc(l.vs)}</td><td><span class="mpill ${l.tone==='ctx'?'ctx':'hc'}">${esc(l.label)}</span></td><td class="cread">${esc(l.note)}</td></tr>`).join('');
+  return `<div class="rpanel" id="p-ladder"><div class="rp-head"><h3>Accumulation ladder</h3><span class="ctxnote">Observations, not instructions</span></div>
+    <table class="ctable"><thead><tr><th>Rung</th><th class="num">Price</th><th>Valuation there</th><th class="num">vs 200WMA</th><th>Label</th><th>Note</th></tr></thead><tbody>${rows}</tbody></table>
+    ${r.ladderNote?`<div class="tnote">${esc(r.ladderNote)}</div>`:''}
+    ${r.synthesis?`<div class="synth"><div class="eyebrow">Chair's synthesis</div><p>${esc(r.synthesis)}</p></div>`:''}</div>`;
+}
+function verifyTab(r){
+  if(!r.verify)return '';
+  return `<div class="rpanel" id="p-verify"><div class="rp-head"><h3>Verified &amp; watch-list</h3></div>
+    <ul class="verifylist">${r.verify.map(v=>`<li><span class="vtag ${v.s}">${v.s}</span> ${esc(v.t)}</li>`).join('')}</ul></div>`;
+}
+
 function renderReport(id){
   const r=REPORTS.find(x=>x.id===id);if(!r){location.hash='library';return;}
   const scored=r.core!==null;
   const priceStr=(!r.price||r.price==='—')?'—':(/[0-9]/.test(r.price)?(r.cur==='USD'?'$':r.cur==='GBP'?'':'A$')+r.price:r.price);
+  const flags=r.flags?`<div class="flags">${r.flags.map(f=>`<span class="flag ${f.c}">${esc(f.t)}</span>`).join('')}</div>`:'';
+  const scoreCards=scored?`<div class="scorecards">
+     <div class="scard"><div class="gw">${gauge(r.core,100,'var(--good)')}</div><div class="scap"><b>CORE</b>${r.coreNote?`<span>${esc(r.coreNote)}</span>`:'<span>Business quality &amp; durability</span>'}</div></div>
+     <div class="scard"><div class="gw">${gauge(r.apex,40,'var(--mid)')}</div><div class="scap"><b>APEX</b>${r.apexNote?`<span>${esc(r.apexNote)}</span>`:'<span>Growth runway &amp; capital allocation</span>'}</div></div>
+     <div class="scard"><div class="gw">${gauge(r.asym,25,'var(--cyan)')}</div><div class="scap"><b>ASYMMETRY</b>${r.asymNote?`<span>${esc(r.asymNote)}</span>`:'<span>Risk/reward skew &amp; mispricing</span>'}</div></div>
+     ${r.munger?`<div class="scard mcard"><div class="mbig mono">${r.munger.pass}<span>P</span> · ${r.munger.partial}<span>Part</span></div><div class="scap"><b>MUNGER BOXES</b><span>${esc(r.munger.note||'')}</span></div></div>`:''}
+   </div>`:'';
+  const telem=scored?`<div class="telemstrip mono">
+     ${r.price&&r.price!=='—'?`<span><i>Price</i> ${esc(priceStr)}</span>`:''}
+     ${r.mktCap?`<span><i>Mkt cap</i> ${esc(r.mktCap)}</span>`:''}
+     ${r.netDebt?`<span><i>Net debt</i> ${esc(r.netDebt)}</span>`:''}
+     <span><i>200WMA</i> ${wmaChip(r)} ${r.slope?`<span class="mut">${esc(r.slope)} · ${esc(r.conf||'')}</span>`:''}</span>
+     ${r.payoff&&r.payoff!=='—'?`<span><i>Payoff</i> ${esc(r.payoff)}</span>`:''}
+     ${r.fv&&r.fv!=='—'?`<span><i>Base FV</i> ${esc(r.fv)}</span>`:''}
+     ${r.circle?`<span><i>Circle</i> ${esc(r.circle)}</span>`:''}
+   </div>`:'';
+
+  const tabsDef=[['tech','200WMA',techTab],['core','CORE /100',coreTab],['munger','Munger',mungerTab],['invert','The Invert',invertTab],['apex','APEX /40',apexTab],['asym','ASYMMETRY /25',asymTab],['ladder','Ladder + verdict',ladderTab],['verify','Verified',verifyTab]];
+  const built=tabsDef.map(([k,label,fn])=>({k,label,html:fn(r)})).filter(t=>t.html);
+  let detail;
+  if(built.length){
+    const nav=built.map((t,i)=>`<button class="rtab ${i===0?'on':''}" data-t="p-${t.k}">${t.label}</button>`).join('');
+    const panels=built.map((t,i)=>t.html.replace('<div class="rpanel"',`<div class="rpanel${i===0?' on':''}"`)).join('');
+    detail=`<div class="rtabs">${nav}</div><div class="rpanels">${panels}</div>`;
+  }else{
+    detail=`<div class="whys">
+        ${whyPanel('CORE',r.core,100,r.whyCore,'var(--good)')}
+        ${whyPanel('APEX',r.apex,40,r.whyApex,'var(--mid)')}
+        ${whyPanel('ASYMMETRY',r.asym,25,r.whyAsym,'var(--cyan)')}
+      </div>
+      <div class="pendingnote mono">Full committee breakdown pending — this report is on the summary. ALGM is the built-out reference.</div>`;
+  }
+
   $('#app').innerHTML=`
    <article class="rep wrap">
      <a class="back mono" href="#library">← All reports</a>
@@ -205,39 +304,26 @@ function renderReport(id){
        ${r.status==='draft'?'<span class="drafttag mono">DRAFT PASS</span>':''}
        <span class="sp"></span><span class="nfa">NOT FINANCIAL ADVICE</span>
      </div>
-     <span class="tierpill mono big" style="--c:${tierDot[r.tc]}">● ${esc(r.tier)}</span>
+     <div class="convrow"><span class="tierpill mono big" style="--c:${tierDot[r.tc]}">● ${esc(r.tier)}</span>${r.conviction?`<span class="convtext mono">FINAL CONVICTION · ${esc(r.conviction)}</span>`:''}</div>
      <h1 class="repname">${esc(r.name)}</h1>
-     <div class="price mono">LAST PRICE <b>${priceStr}</b> ${(!r.price||r.price==='—')?'':'<span>'+esc(r.cur)+'</span>'}</div>
-     <div class="eyebrow" style="margin-top:22px">Executive thesis</div>
+     ${flags}
+     <div class="eyebrow" style="margin-top:20px">Executive thesis</div>
      <p class="exec">${esc(r.thesis)}</p>
-     ${scored?`<div class="gauges">
-        <div class="gw">${gauge(r.core,100,'var(--good)')}<div class="gcap"><b>CORE</b><span>Business quality &amp; durability</span></div></div>
-        <div class="gw">${gauge(r.apex,40,'var(--mid)')}<div class="gcap"><b>APEX</b><span>Growth runway &amp; capital allocation</span></div></div>
-        <div class="gw">${gauge(r.asym,25,'var(--cyan)')}<div class="gcap"><b>ASYMMETRY</b><span>Risk/reward skew &amp; mispricing</span></div></div>
-      </div>
-      <div class="whys">
-        ${whyPanel('CORE',r.core,100,r.whyCore,'var(--good)')}
-        ${whyPanel('APEX',r.apex,40,r.whyApex,'var(--mid)')}
-        ${whyPanel('ASYMMETRY',r.asym,25,r.whyAsym,'var(--cyan)')}
-      </div>
-      <div class="telem">
-        <div class="eyebrow">Price telemetry</div>
-        <div class="telemrow">
-          <div class="telemlabel">Share price vs 200-week moving average</div>
-          ${wmaChip(r)}
-          <span class="mono conf">slope ${r.slope||'—'} · ${r.conf}</span>
-        </div>
-      </div>
-      <div class="headline">
+     ${scoreCards}
+     ${scored?`<div class="headline">
         <div class="hitem"><span class="eyebrow">Q1 · Can it rise 30%?</span><p>${esc(r.q1)}</p></div>
         <div class="hitem"><span class="eyebrow">Q2 · −20% = crazy value?</span><p>${esc(r.q2)}</p></div>
         <div class="hitem knock"><span class="eyebrow">The knockout risk</span><p>${esc(r.knockout)}</p></div>
-        <div class="hitem"><span class="eyebrow">Payoff (bull:bear)</span><p>${esc(r.payoff)}</p></div>
-        <div class="hitem"><span class="eyebrow">Base fair value</span><p>${esc(r.fv||'—')}</p></div>
         <div class="hitem one"><span class="eyebrow">One-line thesis</span><p>${esc(r.one)}</p></div>
-      </div>`
+      </div>${telem}${detail}`
      :`<div class="pending mono">Not yet run through the committee — on the watchlist.<br>${esc(r.one)}</div>`}
    </article>`;
+  // tab wiring
+  $('#app').querySelectorAll('.rtab').forEach(b=>b.onclick=()=>{
+    $('#app').querySelectorAll('.rtab').forEach(x=>x.classList.toggle('on',x===b));
+    $('#app').querySelectorAll('.rpanel').forEach(p=>p.classList.toggle('on',p.id===b.dataset.t));
+  });
+  $('#app').querySelectorAll('.ctr').forEach(tr=>tr.onclick=()=>{const ev=$('#'+tr.dataset.ev);if(ev)ev.classList.toggle('open');tr.classList.toggle('open');});
 }
 
 /* ---------- framework ---------- */
