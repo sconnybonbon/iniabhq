@@ -49,10 +49,6 @@
   "conviction": "HIGH CONVICTION (low end)",
   "flags": [
     {
-      "t": "High Conviction 65–77",
-      "c": "good"
-    },
-    {
       "t": "Entry Range Met — thin base-case MoS",
       "c": "neutral"
     },
@@ -383,12 +379,7 @@
     }
   ],
   "category": "Analog semis · sensing + power ICs",
-  "change": {
-    "pct": "8.7%",
-    "dir": "down",
-    "note": "day of the run (4 Dec)"
-  },
-  "currentPrice": null,
+  "currentPrice": 31.42,
   "coreSub": [
     "High Conviction (low end)",
     "no gates breached",

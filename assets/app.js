@@ -197,6 +197,14 @@ function mungerDonut(boxes){
   const pass=boxes.filter(b=>b.v==='PASS').length;
   return `<div class="donut"><svg viewBox="0 0 120 120">${arcs}</svg><div class="dcen"><b class="mono">${pass}<i>/${n}</i></b><span>PASS</span></div></div>`;
 }
+function segRing(segs,total,max,color){
+  const R=46,C=2*Math.PI*R,gap=3,tot=segs.reduce((a,s)=>a+s.w,0)||1;
+  const col=r=>r>=.7?'var(--good)':r>=.45?'var(--mid)':'var(--bad)';
+  let off=0,arcs='';
+  segs.forEach(s=>{const len=C*(s.w/tot),dash=Math.max(1,len-gap);arcs+=`<circle cx="60" cy="60" r="${R}" fill="none" stroke="${col(s.r)}" stroke-width="12" stroke-dasharray="${dash.toFixed(2)} ${(C-dash).toFixed(2)}" stroke-dashoffset="${(-off).toFixed(2)}" transform="rotate(-90 60 60)"/>`;off+=len;});
+  return `<div class="donut"><svg viewBox="0 0 120 120">${arcs}</svg><div class="dcen"><b class="mono" style="color:${color}">${total}<i>/${max}</i></b></div></div>`;
+}
+function daysSince(ts){const s=String(ts);if(s.length<8)return null;const d=new Date(+s.slice(0,4),+s.slice(4,6)-1,+s.slice(6,8));return Math.max(0,Math.round((Date.now()-d.getTime())/86400000));}
 
 /* ---- tab builders (return '' when no data) ---- */
 function techTab(r){
@@ -272,10 +280,18 @@ function renderReport(id){
   const scored=r.core!==null;
   const priceStr=(!r.price||r.price==='—')?'—':(/[0-9]/.test(r.price)?(r.cur==='USD'?'$':r.cur==='GBP'?'':'A$')+r.price:r.price);
   const flags=r.flags?`<div class="flags">${r.flags.map(f=>`<span class="flag ${f.c}">${esc(f.t)}</span>`).join('')}</div>`:'';
+  const qual=r.conviction?((r.conviction.match(/\(([^)]+)\)/)||[])[1]||''):'';
+  const rp=parseFloat(String(r.price||'').replace(/[^0-9.]/g,''));
+  const cp=(r.currentPrice!=null)?parseFloat(String(r.currentPrice).replace(/[^0-9.]/g,'')):null;
+  const chg=(cp!=null&&rp)?((cp-rp)/rp*100):null;
+  const days=r.ts?daysSince(r.ts):null;
+  const coreRing=r.coreComponents?segRing(r.coreComponents.map(c=>({w:c.max,r:c.score/c.max})),r.core,100,'var(--good)'):gauge(r.core,100,'var(--good)');
+  const apexRing=r.apexPillars?segRing(r.apexPillars.map(p=>({w:p.max,r:p.score/p.max})),r.apex,40,'var(--mid)'):gauge(r.apex,40,'var(--mid)');
+  const asymRing=r.asymM?segRing(r.asymM.map(m=>({w:m.max,r:m.score/m.max})),r.asym,25,'var(--cyan)'):gauge(r.asym,25,'var(--cyan)');
   const scoreCards=scored?`<div class="scorecards">
-     <div class="scard"><div class="gw">${gauge(r.core,100,'var(--good)')}</div><div class="scap"><b>CORE${infoIcon('CORE')}</b>${subLines(r.coreSub,r.coreNote||'Business quality & durability')}</div></div>
-     <div class="scard"><div class="gw">${gauge(r.apex,40,'var(--mid)')}</div><div class="scap"><b>APEX${infoIcon('APEX')}</b>${subLines(r.apexSub,r.apexNote||'Growth runway & capital allocation')}</div></div>
-     <div class="scard"><div class="gw">${gauge(r.asym,25,'var(--cyan)')}</div><div class="scap"><b>ASYMMETRY${infoIcon('ASYMMETRY')}</b>${subLines(r.asymSub,r.asymNote||'Risk/reward skew & mispricing')}</div></div>
+     <div class="scard"><div class="gw">${coreRing}</div><div class="scap"><b>CORE${infoIcon('CORE')}</b>${subLines(r.coreSub,r.coreNote||'Business quality & durability')}</div></div>
+     <div class="scard"><div class="gw">${apexRing}</div><div class="scap"><b>APEX${infoIcon('APEX')}</b>${subLines(r.apexSub,r.apexNote||'Growth runway & capital allocation')}</div></div>
+     <div class="scard"><div class="gw">${asymRing}</div><div class="scap"><b>ASYMMETRY${infoIcon('ASYMMETRY')}</b>${subLines(r.asymSub,r.asymNote||'Risk/reward skew & mispricing')}</div></div>
      ${r.mungerBoxes?`<div class="scard"><div class="gw">${mungerDonut(r.mungerBoxes)}</div><div class="scap"><b>MUNGER BOXES${infoIcon('MUNGER')}</b>${subLines(r.mungerSub,(r.munger&&r.munger.note)||'')}</div></div>`:''}
    </div>`:'';
   const telem=scored?`<div class="telemstrip mono">
@@ -288,7 +304,7 @@ function renderReport(id){
      ${r.circle?`<span><i>Circle</i> ${esc(r.circle)}</span>`:''}
    </div>`:'';
 
-  const tabsDef=[['tech','200WMA',techTab],['core','CORE /100',coreTab],['munger','Munger',mungerTab],['invert','The Invert',invertTab],['apex','APEX /40',apexTab],['asym','ASYMMETRY /25',asymTab],['ladder','Ladder + verdict',ladderTab],['verify','Verified',verifyTab]];
+  const tabsDef=[['core','CORE /100',coreTab],['apex','APEX /40',apexTab],['asym','ASYMMETRY /25',asymTab],['munger','Munger',mungerTab],['tech','200WMA',techTab],['ladder','Ladder + verdict',ladderTab],['invert','The Invert',invertTab],['verify','Verified',verifyTab]];
   const built=tabsDef.map(([k,label,fn])=>({k,label,html:fn(r)})).filter(t=>t.html);
   let detail;
   if(built.length){
@@ -316,17 +332,15 @@ function renderReport(id){
            ${r.status==='draft'?'<span class="drafttag">DRAFT</span>':''}
          </div>
          <h1 class="repname">${esc(r.name)}</h1>
-         <div class="convrow"><span class="tierpill mono big" style="--c:${tierDot[r.tc]}">● ${esc(r.tier)}</span>${r.conviction?`<span class="convtext mono">FINAL CONVICTION · ${esc(r.conviction)}</span>`:''}</div>
+         <div class="convrow"><span class="tierpill mono big" style="--c:${tierDot[r.tc]}">● ${esc(r.tier)}${qual?` <span class="pillqual">· ${esc(qual)}</span>`:''}</span></div>
          ${flags}
        </div>
        <div class="rhead-side">
          <span class="nfa">NOT FINANCIAL ADVICE</span>
-         ${scored?`<div class="pricebox">
-           <div class="pbig mono">${esc(priceStr)}${r.change?`<span class="pchip ${r.change.dir}">${r.change.dir==='down'?'▼':'▲'} ${esc(r.change.pct)}</span>`:''}</div>
-           <div class="plabels mono">
-             <span><i>Report</i> ${esc(shortDate(r))}${r.change&&r.change.note?' · '+esc(r.change.note):''}</span>
-             <span><i>Current</i> ${r.currentPrice?esc(r.currentPrice):'<span class="mut">— daily feed to wire</span>'}</span>
-           </div>
+         ${scored?`<div class="pricebox split">
+           <div class="phalf"><div class="phlab">At report</div><div class="phval mono">${esc(priceStr)}</div><div class="phsub mono">${esc(shortDate(r))}</div></div>
+           <div class="phalf"><div class="phlab">Now${r.currentPrice!=null?' <span class="demo">demo</span>':''}</div><div class="phval mono">${cp!=null?sym(r.cur)+cp.toFixed(2):'<span class="mut">—</span>'}</div><div class="phsub mono ${chg==null?'':chg>=0?'up':'down'}">${chg==null?'feed pending':(chg>=0?'▲ +':'▼ ')+chg.toFixed(1)+'%'}</div></div>
+           <div class="pfoot mono">${days!=null?days+' days since report':''}${r.currentPrice!=null?' · live price not yet connected (demo)':' · live feed to wire'}</div>
          </div>`:''}
        </div>
      </div>

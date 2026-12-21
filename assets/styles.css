@@ -312,6 +312,17 @@ td.co{display:flex;gap:10px;align-items:flex-start;max-width:360px}
 .plabels i{font-style:normal;color:var(--dim);text-transform:uppercase;font-size:9px;letter-spacing:.07em;margin-right:5px}
 
 .knsub{display:block;font-size:11px;color:var(--muted);margin:3px 0 2px;line-height:1.4}
+.flags{gap:8px;margin-top:13px}
+.pillqual{color:var(--muted);font-weight:400;text-transform:none;letter-spacing:.01em;font-size:12px}
+.pricebox.split{display:grid;grid-template-columns:1fr 1fr;padding:0;overflow:hidden;min-width:280px;text-align:left}
+.phalf{padding:13px 16px}
+.phalf+.phalf{border-left:1px solid var(--line)}
+.phlab{font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);display:flex;align-items:center;gap:6px}
+.phval{font-size:22px;font-weight:700;color:var(--ink);margin-top:5px}
+.phsub{font-size:11px;color:var(--muted);margin-top:3px}
+.phsub.up{color:var(--good)}.phsub.down{color:var(--bad)}
+.demo{font-size:8px;letter-spacing:.06em;color:var(--mid);border:1px solid color-mix(in srgb,var(--mid) 45%,transparent);border-radius:3px;padding:1px 4px;text-transform:uppercase}
+.pfoot{grid-column:1/-1;border-top:1px solid var(--line);padding:8px 16px;font-size:10px;letter-spacing:.04em;color:var(--dim);text-transform:uppercase}
 
 /* full-report tab stacking */
 .rpanels.showall .rpanel{display:block;border-bottom:1px solid var(--line);margin-bottom:16px;padding-bottom:20px}
