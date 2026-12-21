@@ -1,10 +1,11 @@
 /* INIAB — "Ledger": a warm value-investing broadsheet. Light, paper, editorial. */
 :root{
-  --bg:#ECE6D8; --panel:#F8F4EC; --panel2:#F2ECDF; --line:#DDD5C3; --line2:#CBC1AB;
-  --ink:#262219; --muted:#6E6757; --dim:#A49C88;
-  --good:#2C7A52; --good-soft:#DFE8DA; --mid:#B9821A; --mid-soft:#F1E7CB; --bad:#C0442F; --bad-soft:#F0DCD3;
-  --gold:#A9781F; --accent:#E85C34; --accent-soft:#F7E0D5; --cyan:#2A7C84;
-  --brand:#204032;
+  --bg:#EFEBE1; --panel:#FBF8F1; --panel2:#F3EEE3; --line:#DED7C7; --line2:#CBC1AB;
+  --ink:#16192A; --muted:#6E6757; --dim:#A49C88;
+  --navy:#0C1D3F; --navy-2:#16294C; --navy-line:#2A3E66;
+  --good:#2C9A63; --good-soft:#DCEBDF; --mid:#C58A1E; --mid-soft:#F1E7CB; --bad:#CF3341; --bad-soft:#F7D9DC;
+  --gold:#C7952B; --accent:#FF4E5B; --accent-soft:#FFDEE1; --cyan:#2E8E99;
+  --brand:#0C1D3F;
   --t-sage:#E6EDDE; --t-sage-b:#CEDCC4; --t-butter:#F3EACF; --t-butter-b:#E3D4A9;
   --t-sky:#DFE9EC; --t-sky-b:#C4D6DC; --t-clay:#F2E2D8; --t-clay-b:#E2C8B8;
   --mono:'IBM Plex Mono',ui-monospace,"SF Mono",Menlo,monospace;
@@ -314,3 +315,56 @@ td.co{display:flex;gap:11px;align-items:flex-start;max-width:360px}
   .repname{font-size:32px}.h1{font-size:28px}
   .rhead-side{align-items:flex-start;width:100%}.pricebox.split{width:100%}
 }
+
+/* ===== BOLD / EDITORIAL OVERRIDES (navy + coral, Outline direction) ===== */
+/* masthead */
+header.top{background:var(--navy);border-bottom:2px solid var(--accent)}
+.brand{color:#fff}
+.brand b{color:var(--accent)}
+header.top nav a{color:rgba(255,255,255,.72)}
+header.top nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+header.top nav a.active{color:#fff;background:rgba(255,255,255,.12)}
+.nfa{color:rgba(255,255,255,.62);border-color:rgba(255,255,255,.28)}
+
+/* library stat tiles → navy blocks, engine-colour caps */
+.tiles .tile{border-top:3px solid var(--navy-line)}
+.tiles .tile:nth-child(1){background:var(--navy);border-color:var(--navy-line);border-top-color:var(--accent)}
+.tiles .tile:nth-child(2){background:var(--navy);border-color:var(--navy-line);border-top-color:var(--gold)}
+.tiles .tile:nth-child(3){background:var(--navy);border-color:var(--navy-line);border-top-color:var(--cyan)}
+.tiles .tile:nth-child(4){background:var(--navy);border-color:var(--navy-line);border-top-color:var(--good)}
+.tile .tlab{color:rgba(255,255,255,.6)}
+.tile .tval{color:#fff}
+.tile .tval i{color:rgba(255,255,255,.5)}
+
+/* report hero → navy band with coral keyline */
+.rhead{background:var(--navy);border:2px solid var(--accent);border-radius:18px;padding:24px 26px}
+.rhead .rdate{color:rgba(255,255,255,.5)}
+.rhead .tkbadge.big{color:#fff;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.24)}
+.rhead .drafttag{color:#ffd9a3;border-color:rgba(255,217,163,.4);background:rgba(255,217,163,.12)}
+.rhead .catchip{color:#8fd7e0;border-color:rgba(143,215,224,.4);background:rgba(143,215,224,.1)}
+.rhead .repname{color:#fff}
+.rhead .pillqual{color:rgba(255,255,255,.66)}
+.rhead .tierpill.big{color:#fff;background:color-mix(in srgb,var(--c) 32%,var(--navy));border-color:var(--c)}
+.rhead .flag.neutral{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.22);color:rgba(255,255,255,.78)}
+.rhead .nfa{color:rgba(255,255,255,.55);border-color:rgba(255,255,255,.26)}
+
+/* executive thesis — editorial coral rule */
+.exec{border-left:3px solid var(--accent);padding-left:20px}
+
+/* score tiles → navy blocks with engine-colour caps + bright gauges */
+.scorecards .scard:nth-child(1){background:var(--navy);border-color:var(--navy-line);border-top:3px solid var(--good)}
+.scorecards .scard:nth-child(2){background:var(--navy);border-color:var(--navy-line);border-top:3px solid var(--gold)}
+.scorecards .scard:nth-child(3){background:var(--navy);border-color:var(--navy-line);border-top:3px solid var(--cyan)}
+.scorecards .scard:nth-child(4){background:var(--navy);border-color:var(--navy-line);border-top:3px solid var(--accent)}
+.scorecards .scap b{color:#fff}
+.scorecards .scap span{color:rgba(255,255,255,.6)}
+.scorecards .gnum b{color:#fff}
+.scorecards .gnum span{color:rgba(255,255,255,.55)}
+.scorecards .gtrack{stroke:rgba(255,255,255,.14)}
+.scorecards .dcen b{color:#fff}
+.scorecards .dcen b i{color:rgba(255,255,255,.6)}
+.scorecards .dcen span{color:rgba(255,255,255,.5)}
+.scorecards .scard .ii{border-color:rgba(255,255,255,.4);color:rgba(255,255,255,.72)}
+
+/* filter chip active → navy */
+.fchip.on{background:var(--navy);border-color:var(--navy)}
