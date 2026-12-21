@@ -285,9 +285,9 @@ function renderReport(id){
   const cp=(r.currentPrice!=null)?parseFloat(String(r.currentPrice).replace(/[^0-9.]/g,'')):null;
   const chg=(cp!=null&&rp)?((cp-rp)/rp*100):null;
   const days=r.ts?daysSince(r.ts):null;
-  const coreRing=r.coreComponents?segRing(r.coreComponents.map(c=>({w:c.max,r:c.score/c.max})),r.core,100,'var(--good)'):gauge(r.core,100,'var(--good)');
-  const apexRing=r.apexPillars?segRing(r.apexPillars.map(p=>({w:p.max,r:p.score/p.max})),r.apex,40,'var(--mid)'):gauge(r.apex,40,'var(--mid)');
-  const asymRing=r.asymM?segRing(r.asymM.map(m=>({w:m.max,r:m.score/m.max})),r.asym,25,'var(--cyan)'):gauge(r.asym,25,'var(--cyan)');
+  const coreRing=gauge(r.core,100,'var(--good)');
+  const apexRing=gauge(r.apex,40,'var(--mid)');
+  const asymRing=gauge(r.asym,25,'var(--cyan)');
   const scoreCards=scored?`<div class="scorecards">
      <div class="scard"><div class="gw">${coreRing}</div><div class="scap"><b>CORE${infoIcon('CORE')}</b>${subLines(r.coreSub,r.coreNote||'Business quality & durability')}</div></div>
      <div class="scard"><div class="gw">${apexRing}</div><div class="scap"><b>APEX${infoIcon('APEX')}</b>${subLines(r.apexSub,r.apexNote||'Growth runway & capital allocation')}</div></div>
