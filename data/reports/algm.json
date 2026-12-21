@@ -381,5 +381,32 @@
       "s": "watch",
       "t": "Any Sanken S-3 flips the overhang from latent to active."
     }
+  ],
+  "category": "Analog semis · sensing + power ICs",
+  "change": {
+    "pct": "8.7%",
+    "dir": "down",
+    "note": "day of the run (4 Dec)"
+  },
+  "currentPrice": null,
+  "coreSub": [
+    "High Conviction (low end)",
+    "no gates breached",
+    "▲ 64→66 · #8 3→5"
+  ],
+  "apexSub": [
+    "Adequate — confirms HC",
+    "capped by Pillar B alignment",
+    "Pillar A 14→13"
+  ],
+  "asymSub": [
+    "Adequate — top of band",
+    "payoff lifted to 2.26:1",
+    "▲ 13→18 on verification"
+  ],
+  "mungerSub": [
+    "5 PASS · 1 PARTIAL",
+    "Returns-on-capital PARTIAL",
+    "unchanged on verification"
   ]
 }

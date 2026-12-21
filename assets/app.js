@@ -187,6 +187,16 @@ function whyPanel(title,score,max,bullets,color){
 const sbClass=(v,max)=>{const r=v/max;return r>=.7?'s-hi':r>=.45?'s-md':'s-lo';};
 function scoreBadge(v,max){return `<span class="sb ${sbClass(v,max)} mono">${v}/${max}</span>`;}
 const vpill=v=>`<span class="mpill ${v==='PASS'?'pass':v==='PARTIAL'?'partial':'fail'}">${v}</span>`;
+const INFO={CORE:'Business quality & the price — moat, returns on capital, cash quality, balance sheet, valuation. Scored out of 100.',APEX:'Conviction overlay — quadrant & entry, management & board, bull/base/bear. Out of 40; only a CORE ≥ 65 can be promoted.',ASYMMETRY:'Forward payoff — can it rise 30%, and is a −20% drop a gift or a warning? Out of 25; never promotes a tier.',MUNGER:'Six Munger quality checks — understandable, durable moat, returns on capital, management, financial fortress, runway.'};
+function infoIcon(k){return `<span class="info" tabindex="0"><span class="ii">i</span><span class="tip">${esc(INFO[k]||'')}</span></span>`;}
+function subLines(arr,fallback){if(Array.isArray(arr)&&arr.length)return arr.map(l=>`<span>${esc(l)}</span>`).join('');return fallback?`<span>${esc(fallback)}</span>`:'';}
+function mungerDonut(boxes){
+  const n=boxes.length||6,r=46,C=2*Math.PI*r,seg=C/n,gap=5;
+  const col=v=>v==='PASS'?'var(--good)':v==='PARTIAL'?'var(--mid)':'var(--bad)';
+  const arcs=boxes.map((b,i)=>`<circle cx="60" cy="60" r="${r}" fill="none" stroke="${col(b.v)}" stroke-width="13" stroke-dasharray="${(seg-gap).toFixed(2)} ${(C-seg+gap).toFixed(2)}" stroke-dashoffset="${(-i*seg).toFixed(2)}" transform="rotate(-90 60 60)"/>`).join('');
+  const pass=boxes.filter(b=>b.v==='PASS').length;
+  return `<div class="donut"><svg viewBox="0 0 120 120">${arcs}</svg><div class="dcen"><b class="mono">${pass}<i>/${n}</i></b><span>PASS</span></div></div>`;
+}
 
 /* ---- tab builders (return '' when no data) ---- */
 function techTab(r){
@@ -263,10 +273,10 @@ function renderReport(id){
   const priceStr=(!r.price||r.price==='—')?'—':(/[0-9]/.test(r.price)?(r.cur==='USD'?'$':r.cur==='GBP'?'':'A$')+r.price:r.price);
   const flags=r.flags?`<div class="flags">${r.flags.map(f=>`<span class="flag ${f.c}">${esc(f.t)}</span>`).join('')}</div>`:'';
   const scoreCards=scored?`<div class="scorecards">
-     <div class="scard"><div class="gw">${gauge(r.core,100,'var(--good)')}</div><div class="scap"><b>CORE</b>${r.coreNote?`<span>${esc(r.coreNote)}</span>`:'<span>Business quality &amp; durability</span>'}</div></div>
-     <div class="scard"><div class="gw">${gauge(r.apex,40,'var(--mid)')}</div><div class="scap"><b>APEX</b>${r.apexNote?`<span>${esc(r.apexNote)}</span>`:'<span>Growth runway &amp; capital allocation</span>'}</div></div>
-     <div class="scard"><div class="gw">${gauge(r.asym,25,'var(--cyan)')}</div><div class="scap"><b>ASYMMETRY</b>${r.asymNote?`<span>${esc(r.asymNote)}</span>`:'<span>Risk/reward skew &amp; mispricing</span>'}</div></div>
-     ${r.munger?`<div class="scard mcard"><div class="mbig mono">${r.munger.pass}<span>P</span> · ${r.munger.partial}<span>Part</span></div><div class="scap"><b>MUNGER BOXES</b><span>${esc(r.munger.note||'')}</span></div></div>`:''}
+     <div class="scard"><div class="gw">${gauge(r.core,100,'var(--good)')}</div><div class="scap"><b>CORE${infoIcon('CORE')}</b>${subLines(r.coreSub,r.coreNote||'Business quality & durability')}</div></div>
+     <div class="scard"><div class="gw">${gauge(r.apex,40,'var(--mid)')}</div><div class="scap"><b>APEX${infoIcon('APEX')}</b>${subLines(r.apexSub,r.apexNote||'Growth runway & capital allocation')}</div></div>
+     <div class="scard"><div class="gw">${gauge(r.asym,25,'var(--cyan)')}</div><div class="scap"><b>ASYMMETRY${infoIcon('ASYMMETRY')}</b>${subLines(r.asymSub,r.asymNote||'Risk/reward skew & mispricing')}</div></div>
+     ${r.mungerBoxes?`<div class="scard"><div class="gw">${mungerDonut(r.mungerBoxes)}</div><div class="scap"><b>MUNGER BOXES${infoIcon('MUNGER')}</b>${subLines(r.mungerSub,(r.munger&&r.munger.note)||'')}</div></div>`:''}
    </div>`:'';
   const telem=scored?`<div class="telemstrip mono">
      ${r.price&&r.price!=='—'?`<span><i>Price</i> ${esc(priceStr)}</span>`:''}
@@ -282,9 +292,9 @@ function renderReport(id){
   const built=tabsDef.map(([k,label,fn])=>({k,label,html:fn(r)})).filter(t=>t.html);
   let detail;
   if(built.length){
-    const nav=built.map((t,i)=>`<button class="rtab ${i===0?'on':''}" data-t="p-${t.k}">${t.label}</button>`).join('');
-    const panels=built.map((t,i)=>t.html.replace('<div class="rpanel"',`<div class="rpanel${i===0?' on':''}"`)).join('');
-    detail=`<div class="rtabs">${nav}</div><div class="rpanels">${panels}</div>`;
+    const nav=`<button class="rtab on" data-t="full">Full report</button>`+built.map(t=>`<button class="rtab" data-t="p-${t.k}">${t.label}</button>`).join('');
+    const panels=built.map(t=>t.html).join('');
+    detail=`<div class="rtabs">${nav}</div><div class="rpanels showall">${panels}</div>`;
   }else{
     detail=`<div class="whys">
         ${whyPanel('CORE',r.core,100,r.whyCore,'var(--good)')}
@@ -297,23 +307,36 @@ function renderReport(id){
   $('#app').innerHTML=`
    <article class="rep wrap">
      <a class="back mono" href="#library">← All reports</a>
-     <div class="metarow">
-       <span class="tkbadge mono big">${esc(r.tk)}</span>
-       <span class="mono metadim">${esc(r.sector)}</span>
-       <span class="mono metadim">${esc(r.date)}</span>
-       ${r.status==='draft'?'<span class="drafttag mono">DRAFT PASS</span>':''}
-       <span class="sp"></span><span class="nfa">NOT FINANCIAL ADVICE</span>
+     <div class="rhead">
+       <div class="rhead-main">
+         <div class="rmeta mono">
+           <span class="tkbadge big">${esc(r.tk)}</span>
+           <span class="catchip">${esc(r.category||r.sector)}</span>
+           <span class="rdate">Report · ${esc(shortDate(r))}</span>
+           ${r.status==='draft'?'<span class="drafttag">DRAFT</span>':''}
+         </div>
+         <h1 class="repname">${esc(r.name)}</h1>
+         <div class="convrow"><span class="tierpill mono big" style="--c:${tierDot[r.tc]}">● ${esc(r.tier)}</span>${r.conviction?`<span class="convtext mono">FINAL CONVICTION · ${esc(r.conviction)}</span>`:''}</div>
+         ${flags}
+       </div>
+       <div class="rhead-side">
+         <span class="nfa">NOT FINANCIAL ADVICE</span>
+         ${scored?`<div class="pricebox">
+           <div class="pbig mono">${esc(priceStr)}${r.change?`<span class="pchip ${r.change.dir}">${r.change.dir==='down'?'▼':'▲'} ${esc(r.change.pct)}</span>`:''}</div>
+           <div class="plabels mono">
+             <span><i>Report</i> ${esc(shortDate(r))}${r.change&&r.change.note?' · '+esc(r.change.note):''}</span>
+             <span><i>Current</i> ${r.currentPrice?esc(r.currentPrice):'<span class="mut">— daily feed to wire</span>'}</span>
+           </div>
+         </div>`:''}
+       </div>
      </div>
-     <div class="convrow"><span class="tierpill mono big" style="--c:${tierDot[r.tc]}">● ${esc(r.tier)}</span>${r.conviction?`<span class="convtext mono">FINAL CONVICTION · ${esc(r.conviction)}</span>`:''}</div>
-     <h1 class="repname">${esc(r.name)}</h1>
-     ${flags}
      <div class="eyebrow" style="margin-top:20px">Executive thesis</div>
      <p class="exec">${esc(r.thesis)}</p>
      ${scoreCards}
      ${scored?`<div class="headline">
-        <div class="hitem"><span class="eyebrow">Q1 · Can it rise 30%?</span><p>${esc(r.q1)}</p></div>
-        <div class="hitem"><span class="eyebrow">Q2 · −20% = crazy value?</span><p>${esc(r.q2)}</p></div>
-        <div class="hitem knock"><span class="eyebrow">The knockout risk</span><p>${esc(r.knockout)}</p></div>
+        <div class="hitem"><span class="eyebrow">Q1 · Can it rise 30% in 2 years?</span><p>${esc(r.q1)}</p></div>
+        <div class="hitem"><span class="eyebrow">Q2 · If it dropped −20% from here, is it crazy value?</span><p>${esc(r.q2)}</p></div>
+        <div class="hitem knock"><span class="eyebrow">The knockout risk</span><span class="knsub">The single way this permanently loses money — not underperforms, but permanently impairs capital.</span><p>${esc(r.knockout)}</p></div>
         <div class="hitem one"><span class="eyebrow">One-line thesis</span><p>${esc(r.one)}</p></div>
       </div>${telem}${detail}`
      :`<div class="pending mono">Not yet run through the committee — on the watchlist.<br>${esc(r.one)}</div>`}
@@ -321,7 +344,9 @@ function renderReport(id){
   // tab wiring
   $('#app').querySelectorAll('.rtab').forEach(b=>b.onclick=()=>{
     $('#app').querySelectorAll('.rtab').forEach(x=>x.classList.toggle('on',x===b));
-    $('#app').querySelectorAll('.rpanel').forEach(p=>p.classList.toggle('on',p.id===b.dataset.t));
+    const panels=$('#app').querySelector('.rpanels');
+    if(b.dataset.t==='full'){panels.classList.add('showall');$('#app').querySelectorAll('.rpanel').forEach(p=>p.classList.remove('on'));}
+    else{panels.classList.remove('showall');$('#app').querySelectorAll('.rpanel').forEach(p=>p.classList.toggle('on',p.id===b.dataset.t));}
   });
   $('#app').querySelectorAll('.ctr').forEach(tr=>tr.onclick=()=>{const ev=$('#'+tr.dataset.ev);if(ev)ev.classList.toggle('open');tr.classList.toggle('open');});
 }
