@@ -23,7 +23,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1
 a{color:inherit;text-decoration:none}
 .mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
 .eyebrow{font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:var(--muted)}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
 .nfa{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--muted);border:1px solid var(--line2);border-radius:4px;padding:4px 9px;white-space:nowrap}
 button{font-family:inherit;cursor:pointer}
 .sp{flex:1}
@@ -86,7 +86,7 @@ footer.foot p{max-width:72ch;color:var(--muted);margin-top:8px}
 .rtable{width:100%;border-collapse:collapse;font-size:13.5px}
 .rtable thead th{position:sticky;top:0;z-index:10;background:#F1F5F9;text-align:left;
   font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);
-  padding:13px 12px;border-bottom:1.5px solid var(--line2);box-shadow:0 5px 10px -8px rgba(60,50,30,.18);cursor:pointer;white-space:nowrap;user-select:none}
+  padding:13px 10px;border-bottom:1.5px solid var(--line2);box-shadow:0 5px 10px -8px rgba(60,50,30,.18);cursor:pointer;white-space:nowrap;user-select:none}
 .rtable thead th:hover{color:var(--ink);background:#E8EDF3}
 .rtable thead th.th-active{color:var(--accent)}
 .th-r{text-align:right}
@@ -98,7 +98,7 @@ footer.foot p{max-width:72ch;color:var(--muted);margin-top:8px}
 .rtable tbody tr{border-bottom:1px solid var(--line);cursor:pointer;transition:background .12s}
 .rtable tbody tr:last-child{border-bottom:0}
 .rtable tbody tr:hover{background:#F8FAFC}
-.rtable td{padding:13px 12px;vertical-align:middle}
+.rtable td{padding:13px 10px;vertical-align:middle}
 .num{text-align:right;white-space:nowrap}
 .dash{color:var(--dim)}
 
@@ -121,7 +121,7 @@ td.co{display:flex;gap:11px;align-items:flex-start;max-width:360px}
 .scorebar{width:46px;height:3px;background:#E2E8F0;border-radius:2px;overflow:hidden}
 .scorebar b{display:block;height:100%;border-radius:2px}
 .refp{font-family:var(--mono);font-size:13px}
-.fvtd{min-width:128px}
+.fvtd{min-width:118px}
 .fvwrap{display:flex;flex-direction:column;gap:5px}
 .fvbar{position:relative;height:5px;width:90px;border-radius:3px;background:linear-gradient(90deg,var(--bad) 0%,var(--mid) 50%,var(--good) 100%);opacity:.7}
 .fvmark{position:absolute;top:50%;width:9px;height:9px;border-radius:50%;background:var(--ink);border:2px solid var(--panel);transform:translate(-50%,-50%)}
@@ -138,7 +138,7 @@ td.co{display:flex;gap:11px;align-items:flex-start;max-width:360px}
 .entrywait{font-family:var(--mono);font-size:10px;color:var(--muted);max-width:120px;line-height:1.3}
 .entrypill{font-family:var(--mono);font-size:10.5px;letter-spacing:.02em;padding:4px 9px;border-radius:6px;border:1px solid;white-space:nowrap;display:inline-block}
 .entrypill.good{color:var(--good);border-color:color-mix(in srgb,var(--good) 40%,transparent);background:var(--good-soft)}
-.entrypill.mid{color:var(--mid);border-color:color-mix(in srgb,var(--mid) 40%,transparent);background:var(--mid-soft)}
+.entrypill.mid{color:var(--partial-text);border-color:var(--partial-border);background:var(--partial-bg)}
 .entrypill.bad{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 40%,transparent);background:var(--bad-soft)}
 .entrypill.dim{color:var(--muted);border-color:var(--line2)}
 @media(max-width:860px){.tiles{grid-template-columns:repeat(2,1fr)}.tablewrap{max-height:none;overflow-x:auto}.rtable{min-width:980px}}
@@ -459,10 +459,10 @@ header.top nav a.active{background:var(--brand-ink);color:var(--volt)}
 .co-sector{color:var(--dim)}
 
 /* give COMPANY room so ticker + sector share one line; trim the truncating ENTRY column */
-.rtable td.co,.rtable thead th:first-child{min-width:236px}
-.rtable td.entrytd,.rtable thead th:nth-child(9){max-width:150px}
-/* entry: single-line price + tooltip carries the rest */
-.entrywait{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:142px}
+.rtable td.co,.rtable thead th:first-child{min-width:210px}
+.rtable td.entrytd,.rtable thead th:nth-child(9){max-width:132px}
+/* entry: single-line price band + tooltip carries the rest */
+.entrywait{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:124px}
 
 /* DRAFT → quiet neutral stone chip */
 .drafttag{color:#6B7280;background:#F0F0EB;border:1px dashed #D4D4C9}
@@ -470,5 +470,38 @@ header.top nav a.active{background:var(--brand-ink);color:var(--volt)}
 @media(max-width:860px){
   .tablewrap{overflow:auto;max-height:72vh}
   .rtable{min-width:980px}
+  .rtable thead th{top:0}
+}
+
+/* ===== ALIGNMENT & TIER PASS — uniform KPIs · emerald High tier · clean date rail ===== */
+/* 1 · all four KPI cards uniform white — kill the black slab + heavy active outline */
+.tiles .tile:nth-child(2){background:var(--panel);border-color:var(--line);border-top-color:var(--line)}
+.tile .tlab,.tile-feat .tlab{color:var(--muted)}
+.tile .tval,.tile-feat .tval{color:var(--ink)}
+.tile .tval i,.tile-feat .tval i{color:var(--muted)}
+.tile .tctx,.tile-feat .tctx{color:var(--muted)}
+.tiles .tile.on,.tiles .tile:nth-child(2).on{outline:none;box-shadow:inset 0 -3px 0 var(--ink),0 1px 2px rgba(16,24,40,.05)}
+.tiles .tile.on:hover{box-shadow:inset 0 -3px 0 var(--ink),0 2px 10px rgba(16,24,40,.07)}
+/* subtle brand nod: the 27% rides inside a carbon+volt micro-pill (never volt on white) */
+.pctpill{display:inline-block;background:var(--brand-ink);color:var(--volt);border-radius:5px;padding:1px 6px;font-size:11px;font-weight:600;letter-spacing:.01em}
+
+/* 2 · tier colours — carbon+volt reserved for HIGHEST; HIGH gets crisp emerald */
+.tierpill.tp-high:not(.big){background:var(--good-soft);color:var(--pass-text);border-color:var(--pass-border)}
+.tierpill.tp-high:not(.big)::before{background:var(--good)}
+.tierpill.big.tp-high{background:var(--good-soft);border-color:var(--pass-border);color:var(--pass-text)}
+.tierpill.big.tp-high .pillqual{color:var(--good)}
+
+/* 3 · DATE rail — right-aligned tabular dates + dedicated far-right chevron cell inside the border */
+.datecell{text-align:right;white-space:nowrap}
+.datecell .dt{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.th-arrow{width:34px;cursor:default;padding-left:0;padding-right:14px}
+.rtable thead th.th-arrow:hover{background:#F1F5F9;color:var(--muted)}
+.arrowcell{width:34px;text-align:right;padding-left:0;padding-right:14px}
+.rowarrow{margin-left:0}
+
+/* tablet / small-laptop: table scrolls inside its own card rather than overhanging the page edge */
+@media(max-width:1199px){
+  .tablewrap{overflow:auto;max-height:none}
+  .rtable{min-width:1120px}
   .rtable thead th{top:0}
 }

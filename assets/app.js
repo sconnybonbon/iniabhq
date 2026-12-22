@@ -51,7 +51,8 @@ function fvCell(r){
   return `<div class="fvwrap"><div class="fvbar"><span class="fvmark" style="left:${pos}%"></span></div><span class="fvlab mono ${cls}">${label} ${pct}</span></div>`;
 }
 function shortDate(r){return r.date?r.date.replace(' · DRAFT',''):'—';}
-function entryCell(r){const e=entryMeta[r.entry];if(!e)return '<span class="dash mono">—</span>';const wait=r.entryPrice?`<div class="entrywait mono" title="${esc(r.entryPrice)}">${esc(r.entryPrice)}</div>`:'';return `<div class="entrywrap"><span class="entrypill ${e.c}" title="${esc(e.note)}">${e.t}</span>${wait}</div>`;}
+function entryShort(s){if(!s)return '';let t=String(s).split('(')[0].split(';')[0];t=t.replace(/\s*band\s*$/i,'').replace(/[\s—–-]+$/,'').trim();return t;}
+function entryCell(r){const e=entryMeta[r.entry];if(!e)return '<span class="dash mono">—</span>';const full=r.entryPrice||'';const short=entryShort(full);const wait=short?`<div class="entrywait mono" title="${esc(full)}">${esc(short)}</div>`:'';return `<div class="entrywrap"><span class="entrypill ${e.c}" title="${esc(e.note)}">${e.t}</span>${wait}</div>`;}
 
 /* ---------- filters / sort ---------- */
 const FILTERS={all:r=>true,hi:r=>r.tc==='hi'||r.tc==='high',below:r=>r.wma!==null&&r.wma<0,
@@ -87,11 +88,11 @@ function statTiles(){
   const avg=scored.length?Math.round(scored.reduce((a,r)=>a+r.core,0)/scored.length):0;
   const tiles=[
     {l:'Coverage',v:scored.length,c:'Active universe',f:'all'},
-    {l:'High+ conviction',v:hi,c:Math.round(hi/n*100)+'% of coverage',f:'hi',feat:true},
+    {l:'High+ conviction',v:hi,c:'of coverage',pill:Math.round(hi/n*100)+'%',f:'hi'},
     {l:'Below 200WMA',v:below,c:'Entry zone',f:'below'},
     {l:'Avg CORE',v:avg+'<i> /100</i>',c:'Across coverage',f:'core60'}
   ];
-  return tiles.map(t=>`<button class="tile${t.feat?' tile-feat':''}${state.f===t.f?' on':''}" data-f="${t.f}"><div class="tlab">${t.l}</div><div class="tval mono">${t.v}</div><div class="tctx">· ${t.c}</div></button>`).join('');
+  return tiles.map(t=>`<button class="tile${state.f===t.f?' on':''}" data-f="${t.f}"><div class="tlab">${t.l}</div><div class="tval mono">${t.v}</div><div class="tctx">${t.pill?`<span class="pctpill mono">${t.pill}</span> `:''}${t.c}</div></button>`).join('');
 }
 function companyCell(r){
   const starred=stars.has(r.id);
@@ -116,7 +117,8 @@ function row(r){
     <td class="fvtd">${fvCell(r)}</td>
     <td class="num">${wmaChip(r)}</td>
     <td class="entrytd">${entryCell(r)}</td>
-    <td class="num datecell"><span class="dt mono">${esc(shortDate(r))}</span><span class="rowarrow">›</span></td>
+    <td class="num datecell"><span class="dt mono">${esc(shortDate(r))}</span></td>
+    <td class="arrowcell"><span class="rowarrow">›</span></td>
   </tr>`;
 }
 function headerRow(){
@@ -124,7 +126,7 @@ function headerRow(){
     const active=state.sort.key===c.k;
     const ind=active?(state.sort.dir===-1?'▾':'▴'):'';
     return `<th class="th-${c.a}${active?' th-active':''}" data-sort="${c.k}">${c.label}<span class="sortind">${ind}</span></th>`;
-  }).join('')+'</tr>';
+  }).join('')+'<th class="th-arrow" aria-hidden="true"></th></tr>';
 }
 function renderLibrary(){
   const sectors=[...new Set(REPORTS.map(r=>r.sector))].sort();
@@ -161,7 +163,7 @@ function renderLibrary(){
        </div>
      </div>
      <div class="tablewrap ${state.density}">
-       <table class="rtable"><thead>${headerRow()}</thead><tbody>${list.map(row).join('')||'<tr><td colspan="10" class="empty">No reports match these filters.</td></tr>'}</tbody></table>
+       <table class="rtable"><thead>${headerRow()}</thead><tbody>${list.map(row).join('')||'<tr><td colspan="11" class="empty">No reports match these filters.</td></tr>'}</tbody></table>
      </div>
    </section>`;
   bindLibrary();
