@@ -4,7 +4,7 @@
   "name": "Xero",
   "sector": "Software · SaaS",
   "date": "Nov 2026",
-  "price": "~60",
+  "price": "60.32",
   "cur": "AUD",
   "status": "final",
   "tier": "Watchlist",
@@ -13,8 +13,8 @@
   "apex": 26,
   "asym": 14,
   "wma": -50,
-  "slope": "rising",
-  "conf": "EST",
+  "slope": "flat",
+  "conf": "MED",
   "thesis": "The quality franchise of the book caught mid-de-rate around the unproven, dilutive US Melio payments bet. Strong SaaS core, but no margin of safety at ~$60 and a broken 200-week trend.",
   "whyCore": [
     "84% gross margin, 1.14% churn, +21% organic — best-in-class SaaS engine.",
@@ -27,19 +27,141 @@
     "Capital allocation now the swing factor on Melio."
   ],
   "whyAsym": [
-    "Price ~50% below a rolling 200WMA — broken-trend entry.",
-    "No margin of safety at ~$60.",
-    "Not yet a compounder at this price."
+    "Price ~50% below a stalling 200WMA — broken-trend entry.",
+    "Spine $52/$76/$105; payoff ~1.9:1 real, thin MoS at ~$60.",
+    "Cheap vs its own history, but the tape has repriced the thesis."
   ],
-  "q1": "Low–Moderate — needs Melio to prove out first.",
-  "q2": "Reassess — cheap vs its own history, but the trend is broken.",
-  "knockout": "Melio goodwill impairment.",
-  "payoff": "—",
-  "fv": "—",
+  "q1": "Moderate — base FV ~$76 sits ~26% up, just under the +30% line; needs a mild re-rate or beat, and FY27 is a margin-investment year with no tape tailwind.",
+  "q2": "FAIR — at ~$48 it screens cheap (~13–15× FCF, below bear FV), but after a 62% fall the likely trigger for another −20% is a Melio/US crack, not pure sentiment. Not a clean gift.",
+  "knockout": "Melio impairment — ~A$3.8bn goodwill, loss-making to FY28; a US stall = large writedown + a permanently lower-margin mix.",
+  "payoff": "~1.9:1 (real)",
+  "fv": "$76 (bull $105 / bear $52)",
   "one": "Great business, unproven bet, broken chart — watch, don't chase.",
-  "ref": 60.0,
-  "fvspine": null,
+  "ref": 60.32,
+  "fvspine": { "bear": 52, "base": 76, "bull": 105 },
   "ts": 20261115,
   "entry": "patient",
-  "entryPrice": "well below $60 (no MoS)"
+  "entryPrice": "well below $60 (no MoS)",
+  "conviction": "WATCHLIST",
+  "flags": [
+    { "t": "Asymmetry Caution — thin MoS, payoff ~1.9:1 real not the 5:1 headline", "c": "neutral" },
+    { "t": "Broken-Trend Entry — ~50% below a stalling 200WMA", "c": "neutral" },
+    { "t": "Governance wound — ~71% FY26 rem protest (no G4 veto)", "c": "neutral" }
+  ],
+  "coreNote": "no gate · Watchlist on arithmetic",
+  "apexNote": "Adequate — can't promote the sub-65 CORE",
+  "asymNote": "Adequate — Asymmetry Caution, thin MoS",
+  "munger": {
+    "pass": 2,
+    "partial": 4,
+    "fail": 0,
+    "note": "A good business that isn't currently a clean compounder — the core SaaS engine is a PASS, but the US Melio extension and the capital/stewardship wrapped around it pull four boxes to PARTIAL."
+  },
+  "mktCap": "~A$10.3bn",
+  "netDebt": "~0.2× ND/EBITDA (net debt ~A$159m); tight liquidity, ~A$1.08bn ST debt",
+  "circle": "IN",
+  "tech": {
+    "price": "A$60.32",
+    "wma": "~$120",
+    "band": "plotted line · MED",
+    "position": "~50% below",
+    "slope": "Flattening / rolling over",
+    "method": "Read off the plotted 200WMA line on the supplied 5yr weekly chart (T1 #2)",
+    "conf": "MED",
+    "t2": "Price ~50% below a 200WMA that has stopped rising and begun to roll. The framework prizes price near a rising 200WMA as long-term support; this is the opposite — a violent de-rate well below a stalling average. A falling knife, not a cushioned entry.",
+    "t3": "Contradicts any simple 'cheap quality = accumulate' read from CORE #8. Fundamentals say cheap-vs-own-history; the tape says the market has repriced the whole thesis. The Munger-patience confluence (value + rising-average support) is absent here.",
+    "vendor": "200WMA ~$120 eyeballed off the plotted line (MED) — [to verify] exact figure + slope (barchart/stockanalysis). 52-wk range $55.09–$157.41; −62% from the high; ref A$60.32."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 11, "read": "3 clear powers (switching costs, scale, two-sided network) + data as cornered resource; stable, not widening (US is a share-fight, AI a two-sided risk)", "ev": "Strong switching costs (churn 1.14%, deeply embedded ledger) + scale economies (largest ANZ/UK cloud-accounting, 4.9m customers) + a regional two-sided network (250k accountant/bookkeeper channel) + 20yr data as cornered resource. Direction stable (+2), not widening: ANZ/UK solid, but US is a share-taking battle vs Intuit/QuickBooks and agentic AI is a genuine two-sided risk. Munger box: Durable moat → PARTIAL." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 5, "read": "Reported ROE 4.06% (was 10.32%), ROA 3.75% — goodwill-heavy Melio raise ballooned equity; core SaaS ROIC high, marginal Melio capital sub-WACC", "ev": "Reported ROE 4.06%, ROA 3.75% — weak on consolidated GAAP after the goodwill-heavy Melio raise. Core SaaS ROIC is high and > WACC; marginal Melio capital is sub-WACC today (loss-making to FY28). Blended ≈WACC right now. The arithmetic scores what's realised. Munger box: Returns on capital → PARTIAL." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 6, "read": "GM 83.9% (was 89.0%, −5.1pp) as payments mix in; ARPC +23%, churn 1.14% show pricing power; but op income −13%", "ev": "Gross margin 83.9% (was 89.0%, −5.1pp) — compressing as lower-margin payments mix in. ARPC +23% and 1.14% churn show real pricing power. But operating income fell 13%. High GM, strong pricing, deteriorating trend — the −5.1pp GM step is the concern." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 7, "read": "Net debt ~A$159m (ND/EBITDA ~0.2×) but EBIT cover ~2.6×, current ratio 1.09, ~A$1.08bn ST debt, negative tangible equity; A$1.6bn cash cushions", "ev": "Net debt only ~A$159m (ND/EBITDA ~0.2×) — low. BUT gross interest A$145m is heavy (EBIT cover ~2.6×), current ratio 1.09 (was 6.6× in FY24), ~A$1.08bn short-term debt to roll, and negative tangible equity (NTA/sh −$2.52). A$1.6bn cash cushions it. Manageable, not fortress. Munger box: Financial fortress (pt 1) → PARTIAL · Gate G1 clear (not ≤2)." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 7, "read": "FCF NZ$554m (+9%), OCF/NI very high — but only ~20% of EBITDA reaches NPAT (40–45% capitalised dev + acquired-intangible amort)", "ev": "FCF NZ$554m (+9%), OCF/NI very high — cash conversion genuinely strong. BUT the EBITDA→NPAT gap is wide (~20% converts) driven by 40–45% capitalised product spend + acquired-intangible amortisation. Adj-EBITDA adds back $45m rem + Melio costs. Strong FCF keeps it off the gate; aggressive-but-disclosed capitalisation pulls it to mid. Munger box: Financial fortress (pt 2) → PARTIAL · Gate G2 clear." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 9, "read": "Organic revenue +21% (+19% CC), durable, low churn, long runway (US, payments, AI, Ultra up-market); AMRR +37%", "ev": "Organic revenue +21% (+19% CC), durable, organic, low churn, long runway (US, payments attach, AI monetisation, Ultra up-market, UK MTD). AMRR +37%. Durable organic compounding, not a melting ice cube. Munger box: Runway (pt 1) → PASS." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 6, "read": "Long runway, high incremental returns on core SaaS; near-term Melio capital earning sub-WACC", "ev": "Long runway with high incremental returns on core SaaS; near-term Melio capital earning sub-WACC. Multiple redeployment avenues (US, payments, AI, international). Decent-to-good; marked down for the sub-WACC marginal capital today. Munger box: Runway (pt 2) → PASS." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 6, "read": "~20× FCF, ~4.2× EV/sales, ~56× pre-abnormal NPAT; cheapest vs its own history in a decade but a growth multiple on weak GAAP earnings", "ev": "~20× FCF, ~4.2× EV/sales, ~56× pre-abnormal NPAT. De-rated hard from a 15–20× sales peak to ~4× — cheapest vs its own history in a decade, SaaS premium largely wrung out. Still a growth multiple on weak GAAP earnings; MoS exists only if organic growth holds AND Melio works. Base FV anchor ~$76 (+26%) · reused by Part 3." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 4, "read": "Cloud accounting attractive, durable, oligopoly (Xero/Intuit/Sage/MYOB), high switching costs; payments more competitive, AI the wildcard", "ev": "Cloud accounting: attractive, durable, growing, high switching costs, oligopoly (Xero/Intuit/Sage/MYOB). Payments more competitive/lower-margin. AI the wildcard. Attractive + durable." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 2, "read": "Multiple single-points: Melio integration/impairment, AI disintermediation, multiple-compression, US battle vs Intuit, tight liquidity, governance friction", "ev": "Multiple single-points: Melio integration/impairment, AI disintermediation, multiple-compression/dead-money, US battle vs Intuit, tight liquidity/ST-debt, governance friction. Cash cushion + robust core keep it from the floor, but the risk stack is real." }
+  ],
+  "coreGates": "Gates: none (G1/G2/G3 clear) — Balance Sheet (7) and Earnings Quality (7) both clear the ≤2 line; moat not eroding. Score stands at 63/100 → Watchlist on arithmetic. Conservative-by-default keeps it out of High Conviction: NPAT −27%, op-income −13%, GM −5.1pp, pro-forma Rule-of-40 36%, negative tangible equity, and a broken tape.",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PASS", "where": "Intake", "why": "SMB accounting + payments — explains simply. Circle: IN." },
+    { "box": "Durable moat", "v": "PARTIAL", "where": "CORE #1", "why": "Core ANZ/UK moat strong (switching costs, network, data), but US is a share-fight and AI clouds the system-of-record." },
+    { "box": "Returns on capital", "v": "PARTIAL", "where": "CORE #2", "why": "Core SaaS ROIC high, but consolidated ROE just 4.06% after the goodwill-heavy Melio raise; marginal capital sub-WACC." },
+    { "box": "Management", "v": "PARTIAL", "where": "APEX B", "why": "~71% rem protest, thin alignment, and a dilutive US$2.5bn Melio bet offset strong operational delivery and a credentialed board." },
+    { "box": "Financial fortress", "v": "PARTIAL", "where": "CORE #4+#5", "why": "Low net debt (~0.2×) but tight liquidity (current ratio 1.09), ~A$1.08bn ST debt and negative tangible equity." },
+    { "box": "Runway", "v": "PASS", "where": "CORE #6+#7", "why": "Long, durable, organic runway (US, payments, AI, up-market) — organic +21%, AMRR +37%." }
+  ],
+  "invert": [
+    { "t": "Melio impairment / US thesis failure (the knockout)", "b": "US$2.5bn paid, goodwill now ~A$3.8bn (from $369m). Loss-making to H2 FY28. If synergies/breakeven miss and US payments growth disappoints → a large writedown + a permanently lower-margin mix. The single most dangerous path." },
+    { "t": "AI disintermediation of the system-of-record", "b": "If agentic AI commoditises bookkeeping/accounting workflows and SMBs/advisors route around the Xero ledger, the switching-cost moat erodes structurally. Low near-term probability, high long-term severity — and Xero's own 'AI distribution channel' framing cuts both ways." },
+    { "t": "Multiple never re-rates + growth matures", "b": "If SaaS multiples stay compressed and organic growth decelerates toward 15% then lower, it's a 20× FCF business growing 15% — fairly-to-fully valued with no re-rate. Permanent opportunity cost / dead money. The rolling 200WMA suggests the market may already believe the regime changed." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 13, "max": 18, "read": "Star in ANZ+UK (high growth, high share); Question-Mark in US (low share vs Intuit/QuickBooks). Blended Star-leaning. Entry: 62% below the 52-wk high — favourable on the Star metric, but the discount reflects real thesis questions (Melio, maturing growth), not just sentiment. Docked for the US Question-Mark overlay + a de-rate the tape says is structural." },
+    { "p": "B · Management & Board (G4)", "score": 9, "max": 16, "read": "Capital allocation 2/5 — Melio US$2.5bn debt+scrip bet, coherent but dilutive, margin-diluting, loss-making to FY28; A$550m buyback offsets SBC dilution (optics). Alignment 2/4 — CEO share sale flagged by proxies, tiny director holdings, min-shareholding rule only just introduced. Board 3/4 (Thodey, Cross, Peterson, Murray). Delivery 2/3 — operational delivery strong, TSR −51.5%, Melio unproven. Flag: ~71% rem protest + CEO pay to 50th-pct US peer amid a halving — caps tone, not tier (G4 clean)." },
+    { "p": "C · Bull / Base / Bear", "score": 4, "max": 6, "read": "Base ($76): organic ~15–20% holds, Melio reaches FY28 breakeven, modest re-rate. Bull ($105): US payments scales, Melio synergies land early, AI lifts ARPC, SaaS multiples recover. Bear ($52): Melio drags/impairs, US stalls vs Intuit, growth matures, multiple stays compressed → dead money." }
+  ],
+  "apexTotalNote": "APEX 26/40 — Adequate (22–29). Cannot lift a sub-65 CORE. Stewardship is the swing factor: the Melio capital-allocation bet and a ~71% rem protest are what keep a genuinely excellent operator from a higher mark.",
+  "apexCases": {
+    "base": { "fv": "$76", "t": "Organic ~15–20% holds, Melio reaches FY28 breakeven, modest re-rate; compounds toward intrinsic value." },
+    "bull": { "fv": "$105", "t": "US payments scales, Melio synergies land early, AI lifts ARPC, SaaS multiples recover → sharp re-rate." },
+    "bear": { "fv": "$52", "t": "Melio drags/impairs, US stalls vs Intuit, growth matures, multiple stays compressed → dead money." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "$105", "pct": "+74%", "driver": "US payments scales + Melio synergies + AI lifts ARPC + SaaS re-rate" },
+    { "case": "Base", "fv": "$76", "pct": "+26%", "driver": "Organic 15–20% holds, Melio FY28 breakeven, modest re-rate" },
+    { "case": "Bear", "fv": "$52", "pct": "−14%", "driver": "Melio drags/impairs, US stalls, multiple stays compressed" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 4, "max": 5, "note": "Coherent — real FCF-multiple anchors; bull/bear scenario-led." },
+    { "m": "M2 · P(+30%) — Q1", "score": 3, "max": 6, "note": "Base ≈+26%, just shy of +30%; needs a mild re-rate/beat, no tape support. MODERATE." },
+    { "m": "M3 · −20% test — Q2", "score": 3, "max": 6, "note": "Cheap at ~$48 (~13–15× FCF, below bear FV), but a further fall likely signals a fundamental Melio/US crack, not sentiment. FAIR." },
+    { "m": "M4 · Payoff ratio", "score": 3, "max": 5, "note": "Headline bull:bear ~5.3:1, but it rides on a demanding bull. Realistic base:bear ≈1.9:1 (~2:1 real)." },
+    { "m": "M5 · Margin of safety / trap", "score": 1, "max": 3, "note": "Price above conservative/bear FV ($52) — MoS only vs base. Deterioration is real, not just sentiment. THIN." }
+  ],
+  "asymFlags": [
+    "Asymmetry Caution — thin MoS (M5 1/3), payoff ~1.9:1 real not the 5:1 headline",
+    "Broken-Trend Entry — every rung ~50–60% below a stalling 200WMA; no value+support confluence"
+  ],
+  "asymEV": "The 5:1 headline ratio is partly a lottery ticket on the bull (Melio + US + AI + SaaS re-rate all landing). The honest payoff from here is ~26% base upside vs ~14% bear downside — only modestly asymmetric, with no conservative margin of safety.",
+  "ladder": [
+    { "rung": "Now", "price": "$60.32", "val": "~20× FCF · 4.2× EV/sales · 56× NPAT*", "vs": "~50% below", "label": "Entry · broken-trend", "tone": "ctx", "note": "Cheap vs own history, not vs cash earnings. No technical support." },
+    { "rung": "−10%", "price": "$54.29", "val": "~18× FCF", "vs": "~55% below", "label": "Watch", "tone": "ctx", "note": "Nearing bear-FV zone. Confirm H1 FY27 Melio/US trajectory first." },
+    { "rung": "−20%", "price": "$48.26", "val": "~13–15× FCF · below bear FV", "vs": "~60% below", "label": "Deep-value IF intact", "tone": "ctx", "note": "Genuinely cheap — but a fall this far likely signals a fundamental crack. Reassess the trigger before adding." }
+  ],
+  "ladderNote": "No Munger sweet-spot here. Every rung sits ~50–60% below a stalling ~$120 200WMA — none coincides with a rising average. The value+support confluence the framework rewards is absent; this is patience-on-a-falling-knife, not patience-into-support.",
+  "synthesis": "On the business, this is the best franchise in the book — 84% gross margin, 1.14% churn, +21% organic, a two-sided accountant network and 20 years of data as a cornered resource. But v3 scores what's realised: FY26 NPAT −27%, operating income −13%, gross margin −5.1pp, a pro-forma Rule-of-40 of 36%, and negative tangible equity after the US$2.5bn Melio goodwill wager. CORE 63 — Watchlist. APEX 26 (Adequate, can't promote) carries a ~71% rem-protest wound and the dilutive, loss-to-FY28 Melio bet as the swing factor. Asymmetry 14 (Adequate) — spine $52/$76/$105, but the honest payoff from here is ~26% base up vs ~14% bear down (~1.9:1), with thin MoS and no value+support confluence: every ladder rung sits ~50–60% below a stalling 200WMA. The pristine-Xero story wants a Buy; FY26 reality says not yet, and not here. Watch H1 FY27 interims for the Melio/US trajectory.",
+  "verify": [
+    { "s": "watch", "t": "200WMA value — eyeballed ~$120 off the plotted line; confirm the exact figure + slope (barchart/stockanalysis). The whole technical read hinges on it." },
+    { "s": "watch", "t": "FV anchor — base/bull/bear ($52/$76/$105) use estimated FCF-multiples in AUD; firm up with exact NZD→AUD FCF and a clean reverse-DCF." },
+    { "s": "watch", "t": "NZD/AUD reconciliation — Xero reports NZD, Market Index shows AUD; normalise the EBITDA→NPAT waterfall and multiples to one currency." },
+    { "s": "watch", "t": "Melio disclosures — US TPV, gross take rate, US direct ARPU, pro-forma US gross profit (~$186m), path to H2 FY28 breakeven. The knockout lives here." },
+    { "s": "watch", "t": "Capitalised dev — confirm the 40–45% product-cap rate + amortisation schedule; drives the earnings-quality score (#5)." },
+    { "s": "watch", "t": "Short-term debt wall — ~A$1.08bn current liabilities + 1.09 current ratio; confirm the maturity profile vs ~A$1.6bn cash." },
+    { "s": "watch", "t": "WACC — assumed ~9–10%; sets the ROIC-spread read (#2) and the DCF." },
+    { "s": "verified", "t": "FY26: GM 83.9% (−5.1pp), churn 1.14%, organic +21%, FCF NZ$554m (+9%), NPAT −27%, ~71% rem protest (Market Index / Xero FY26 results)." }
+  ],
+  "category": "SMB cloud accounting + payments SaaS",
+  "coreSub": [
+    "Watchlist 63 — no gates",
+    "best SaaS engine in the book",
+    "but NPAT −27%, broken tape"
+  ],
+  "apexSub": [
+    "Adequate 26 — can't promote",
+    "~71% rem protest",
+    "Melio the swing factor"
+  ],
+  "asymSub": [
+    "Adequate 14 — Asymmetry Caution",
+    "payoff ~1.9:1 real",
+    "thin MoS, broken trend"
+  ],
+  "mungerSub": [
+    "2 PASS · 4 PARTIAL",
+    "core PASS, US+capital PARTIAL",
+    "good biz, not a clean compounder"
+  ]
 }

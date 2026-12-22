@@ -23,25 +23,143 @@
   ],
   "whyApex": [
     "APEX 30/40 Strong — Beament built Northern Star 1c → multi-billion, owns ~20%, funds with debt not equity.",
-    "Asymmetry 20/25 Strong — Bell Potter SoP A$7.04 base, A$5.01 even at −20% commodity prices.",
+    "Asymmetry 20/25 Strong — payoff 3.9:1, EV +57%, base SOTP A$4.25 (~+60%).",
     "By design, neither can promote a sub-65 CORE."
   ],
   "whyAsym": [
-    "200WMA ~A$2.66 vs ~A$3.50 → ~24% below a rising line.",
+    "Price ~A$2.66 vs a ~A$3.50 200WMA → ~24% below a rising line.",
     "−20% reads FAIR — gift if copper-sentiment, falling knife if a Woodlawn grade crack.",
     "Payoff 3.9:1; EV +57%; base FV A$4.25."
   ],
-  "q1": "Moderate (high) — base FV ~A$4.25 implies +60%, copper-dependent.",
-  "q2": "FAIR — gift if copper-sentiment, falling knife if a Woodlawn grade crack.",
-  "knockout": "A copper bear market during the ~A$450m Yitirrti build forces a dilutive raise.",
+  "q1": "Moderate (leaning high) — base FV A$4.25 already implies ~+60%; +30% only needs ~10× FY27e EPS, undemanding. Copper-dependent.",
+  "q2": "FAIR — at ~A$2.13 you'd buy ≈ tangible book. A gift if the drop is copper-sentiment; a falling knife if it's a Woodlawn grade crack.",
+  "knockout": "A copper/zinc bear market during the A$411–458m Yitirrti build forces a dilutive raise at a low price — permanent per-share impairment.",
   "payoff": "3.9:1",
-  "fv": "A$4.25",
+  "fv": "A$4.25 (bull A$6.00 / bear A$1.80)",
   "one": "A Watchlist-quality business at a High-Conviction price, run by a Highest-Conviction operator.",
   "ref": 2.665,
-  "fvspine": {
-    "base": 4.25
-  },
+  "fvspine": { "bear": 1.80, "base": 4.25, "bull": 6.00 },
   "ts": 20261127,
   "entry": "patient",
-  "entryPrice": "under ~A$2.90"
+  "entryPrice": "under ~A$2.90",
+  "conviction": "WATCHLIST",
+  "flags": [
+    { "t": "APEX Strong · Asymmetry Strong — neither can promote a sub-65 CORE", "c": "neutral" },
+    { "t": "An option on copper + execution, not a compounder", "c": "neutral" },
+    { "t": "Averaging down conditional on a sentiment (not grade) drop", "c": "neutral" }
+  ],
+  "coreNote": "no gate · Watchlist on merit",
+  "apexNote": "Strong — context only, can't promote sub-65 CORE",
+  "asymNote": "Strong — payoff 3.9:1, EV +57%",
+  "munger": {
+    "pass": 3,
+    "partial": 3,
+    "fail": 0,
+    "note": "Three boxes PARTIAL — all because the business is pre-steady-state: moat (cornered resource, not classic), returns (below WACC now), fortress (FCF-negative to FY28). Quality is coming, not proven."
+  },
+  "mktCap": "~A$878m",
+  "netDebt": "~0.6× ND/EBITDA (net debt ~A$26m)",
+  "circle": "IN",
+  "tech": {
+    "price": "~A$2.66",
+    "wma": "~A$3.50",
+    "band": "estimated · LOW",
+    "position": "~24% below",
+    "slope": "Rising",
+    "method": "Estimated from FY20–FY26 annual closes + the price chart (T1 #2); no 200 weekly closes supplied",
+    "conf": "LOW",
+    "t2": "Price sits ~24% below a rising long-term line, ~65% off the 52-week high. Short-term signals read 'sell' — price under falling 50/200-DAY averages (A$4.2–5.6). The de-rate is recent and sharp, so the 200-week slope could flatten if copper rolls over.",
+    "t3": "Chart and fundamentals agree — both say cheap. Price below a rising long-term line on a genuinely producing, growing business is the classic Munger value-entry frame. But a cheap chart doesn't rescue the business, and here the business is early/low-return, not broken — there's nothing to rescue, just a thesis waiting on copper + execution.",
+    "vendor": "200WMA ~A$3.50 estimated from FY20–FY26 annual closes + chart (LOW confidence) — [to verify] with ≥200 weekly closes. Cross-checked vs stale 200-day MAs (A$4.2–5.6). ~65% off the 52-week high → Question-Mark entry bar met."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 7, "read": "Cornered Resource (high-grade VMS orebodies) + modest operator-DNA; stable, mild widening. Not a Buffett-grade moat", "ev": "Cornered Resource (high-grade VMS orebodies — Woodlawn, Yitirrti) + a modest operator-DNA / multi-mine process edge. Stable, mild widening via DM15 drilling. Not a classic moat. Munger box: Durable moat → PARTIAL." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 4, "read": "FY26 ROE 1.2%, ROA 1.3% — below ~10% WACC; BP forecasts 17–19% FY27–28, unproven", "ev": "FY26 ROE 1.2%, ROA 1.3% [src: Morningstar] — below a ~10% WACC. Depressed by build-phase capital not yet producing; Bell Potter forecasts 17–19% FY27–28, but that is unproven. Munger box: Returns on capital → PARTIAL." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 4, "read": "FY26 EBITDA margin ~11%, EBIT ~5%, NPAT ~2%; zero pricing power — pure commodity price-taker", "ev": "FY26 EBITDA margin ~11%, EBIT ~5%, NPAT ~2% [to verify]; forecast ~42% as Woodlawn matures. Zero pricing power — a pure commodity price-taker, so no CORE #3 credit for pricing." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 8, "read": "Net debt ~A$26m, ND/EBITDA ~0.6×, cover ~6.8×, current ratio 1.55; Trafigura A$575m facility funds the build", "ev": "FY26 net debt ~A$26m, ND/EBITDA ~0.6×, interest cover ~6.8×, current ratio 1.55. Trafigura A$575m facility funds the build. Notched down for A$411–458m forward capex drawing the facility. Munger box: Financial fortress (pt 1) → PASS · Gate G1 clear." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 6, "read": "OCF/NI ~6.1× (clean conversion) but FCF negative through FY28 on A$112m+ growth capex — chosen reinvestment, not burn", "ev": "OCF/NI ~6.1× (clean conversion) — but FCF negative through FY28 on A$112m+ growth capex. The wide EBITDA→NPAT→FCF gap is chosen reinvestment, not burn, so it doesn't gate. Munger box: Financial fortress (pt 2) → PARTIAL · Gate G2 clear." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 7, "read": "Organic, three assets, Woodlawn 10→15yr target via DM15; lithium leg just paused, services leg lumpy", "ev": "Organic, three assets, Woodlawn 10→15yr target via DM15 drilling. Not a melting ice cube. Lithium leg just paused (Pioneer Dome); mining-services leg lumpy (Bellevue lost, Finniss/OceanaGold won). Munger box: Runway (pt 1) → PASS." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 6, "read": "A$411–458m into Yitirrti (~A$600m/yr rev potential, 30kt CuEq) + DM15; credible but commodity-contingent", "ev": "A$411–458m into Yitirrti (~A$600m/yr revenue potential, 30kt CuEq) + DM15. Credible incremental returns — but commodity-price-contingent and unproven at Yitirrti. Munger box: Runway (pt 2) → PASS." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 9, "read": "~7.5× FY27e / ~5.5× FY28e EPS; clear MoS on forward numbers only — on trailing NPAT it's ~100×", "ev": "~7.5× FY27e / ~5.5× FY28e EPS [Bell Potter]; below BP's own −20%-commodity SOTP (A$5.01). Clear margin of safety — on forward numbers only; on trailing NPAT it's ~100×. Base FV anchor A$4.25 (vs BP target SOTP A$7.04) · reused by Part 3." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 4, "read": "Copper attractive & durable — grid 60%+ of demand growth, structural deficit; zinc neutral, lithium bearish", "ev": "Copper attractive & durable — grid 60%+ of demand growth, structural deficit, Goldman sees >US$10k [src: Goldman/World Bank]. Zinc neutral; lithium bearish (hence the Pioneer Dome pause)." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 2, "read": "Lean BS, but multiple cyclical single-points-of-failure all keyed to copper + execution", "ev": "Lean balance sheet, but multiple cyclical single-points-of-failure all keyed to copper + execution (see the Invert). ~20% drawdown triggers: a weak Dec-qtr grade print, a copper roll-over, or an equity-raise announcement." }
+  ],
+  "coreGates": "Gates: none (G1/G2/G3 clear) — G1 solvency 8>2, G2 earnings-quality 6>2 (reinvestment, not burn), G3 moat not eroding. The 57 is earned on merit, not capped. The sub-65 result is itself the finding: three Munger boxes sit PARTIAL because the quality is coming, not proven.",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PASS", "where": "Intake", "why": "Underground miner + mining services; a model that explains simply. Circle: IN." },
+    { "box": "Durable moat", "v": "PARTIAL", "where": "CORE #1", "why": "Cornered resource (high-grade VMS orebodies) and a modest operator edge — not a classic Buffett-grade moat." },
+    { "box": "Returns on capital", "v": "PARTIAL", "where": "CORE #2", "why": "Below WACC now (ROE 1.2%); forecast above (17–19% FY27–28), but unproven." },
+    { "box": "Management", "v": "PASS", "where": "APEX B", "why": "A-grade capital allocator — funds builds with debt not equity, walked from Bellevue on hurdle rates, paused Pioneer Dome recovering all capex first." },
+    { "box": "Financial fortress", "v": "PARTIAL", "where": "CORE #4+#5", "why": "Lean leverage (ND/EBITDA ~0.6×), but FCF negative through FY28." },
+    { "box": "Runway", "v": "PASS", "where": "CORE #6+#7", "why": "Long organic reinvestment runway — Woodlawn 15yr target, Yitirrti, DM15." }
+  ],
+  "invert": [
+    { "t": "Copper/zinc bear market during the A$411–458m Yitirrti build (the knockout)", "b": "Cashflow squeezed, facility fully drawn, a forced dilutive equity raise at a low price (shares already grew 244m→330m in two years) → permanent per-share impairment. This is the one that actually destroys capital." },
+    { "t": "Woodlawn grade/geology disappoints", "b": "Q1 FY27 already missed on low grades. If grades don't reconcile to reserve, the A$375m revenue / ~A$1bn LOM FCF thesis compresses and the whole SOTP re-rates down with it." },
+    { "t": "Yitirrti capex blowout or delay", "b": "Labour tightness and cost inflation (Beament flags underground productivity down 25%). The biggest reinvestment leg earns returns below WACC, and the 'value gap' never closes." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 11, "max": 18, "read": "Question Mark — high-growth end-market (copper electrification), low relative share. Credible Star path on Runway + Growth + Industry; Competitive Power is the laggard. Entry: ~24% below a rising 200WMA, ~65% off the 52-wk high." },
+    { "p": "B · Management & Board (G4)", "score": 14, "max": 16, "read": "Capital allocation 5/5 — funds builds with debt not equity, walked from Bellevue on hurdle rates, paused Pioneer Dome recovering all capex first. Alignment 4/4 (~20% holder). Board 3/4 (ex-Northern Star bench). Delivery 2/3 (Q1 grade miss, early dilution). G4 clean; flag: historical dilution + Trafigura warrants." },
+    { "p": "C · Bull / Base / Bear", "score": 5, "max": 6, "read": "Base (A$4.25): grades recover, guidance met, Yitirrti FY28, copper ~US$10k. Bull (A$6.00): 15yr Woodlawn + Yitirrti delivers + copper >US$11k + lithium restart. Bear (A$1.80): copper rolls over mid-build → dilutive raise. Asymmetric to upside." }
+  ],
+  "apexTotalNote": "APEX 30/40 — Strong (30–40). But the combine rule is explicit: a sub-65 CORE cannot be promoted by APEX. The jockey's quality is a reason to watch closely, not to re-tier the business — that restraint is the whole point of the engine.",
+  "apexCases": {
+    "base": { "fv": "A$4.25", "t": "Grades recover, guidance met, Yitirrti FY28, copper ~US$10k." },
+    "bull": { "fv": "A$6.00", "t": "15yr Woodlawn + Yitirrti delivers + copper >US$11k + lithium restart." },
+    "bear": { "fv": "A$1.80", "t": "Copper rolls over mid-build → dilutive raise." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "A$6.00", "pct": "+126%", "driver": "15yr Woodlawn + Yitirrti + copper >US$11k + lithium restart" },
+    { "case": "Base", "fv": "A$4.25", "pct": "+60%", "driver": "Grades recover, guidance met, Yitirrti FY28, copper ~US$10k" },
+    { "case": "Bear", "fv": "A$1.80", "pct": "−32%", "driver": "Copper rolls over mid-build → dilutive raise" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 5, "max": 5, "note": "Coherent SOTP-derived spine, real numbers carried from CORE #8 and APEX C." },
+    { "m": "M2 · P(+30%) — Q1", "score": 4, "max": 6, "note": "Base FV implies ~+60% with live catalysts (Dec-qtr grade recovery, FY28 FCF turn, possible 20% Woodlawn stake sale). +30% needs only ~10× FY27e EPS — undemanding. Capped by copper-dependence + a sharp recent de-rate. MODERATE (high)." },
+    { "m": "M3 · −20% test — Q2", "score": 4, "max": 6, "note": "At ~A$2.13 → ~4.4× FY28e EPS, ≈ tangible book (A$2.04/sh). Trigger decides: a copper-sentiment drop → gift; a Woodlawn grade crack → falling knife. The Q1 miss means you can't assume every dip is a gift. FAIR." },
+    { "m": "M4 · Payoff ratio", "score": 5, "max": 5, "note": "Bull +A$3.34 : bear −A$0.86 ≈ 3.9:1. Prob-weighted (30/45/25) EV ≈ +57%. Not a lottery ticket — the +60% base case does the work, not an unlikely bull." },
+    { "m": "M5 · Margin of safety / trap", "score": 2, "max": 3, "note": "~1.3× tangible book, but book understates producing Woodlawn (BP risks it alone at A$3.37/sh). One caution: the de-rate reflects real copper-sentiment + a grade miss, not pure irrationality. Producing & cash-generative, not terminal." }
+  ],
+  "asymFlags": [
+    "Asymmetry Strong — payoff 3.9:1, EV +57%, the base case does the work",
+    "Build-to-Weakness (conditional) — a dip is a gift only if it's copper-sentiment, not a Woodlawn grade crack (M3 FAIR)"
+  ],
+  "asymEV": "Prob-weighted (30/45/25) EV ≈ +57% — the +60% base case carries it, not an unlikely bull. The payoff improves toward tangible book (~A$2.04) and the rising 200WMA, but averaging down is conditional on the drop being sentiment-driven, not a grade crack.",
+  "ladder": [
+    { "rung": "Now", "price": "A$2.66", "val": "~7.5× FY27e · 1.3× NTA", "vs": "~24% below", "label": "Entry Range", "tone": "ctx", "note": "Forward-cheap, trailing-expensive" },
+    { "rung": "−10%", "price": "A$2.39", "val": "~6.7× FY27e · 1.17× NTA", "vs": "~32% below", "label": "Accumulation (cond.)", "tone": "ctx", "note": "Deeper value if copper + Woodlawn intact" },
+    { "rung": "−20%", "price": "A$2.13", "val": "~6.0× FY27e · ≈ book", "vs": "~39% below", "label": "Deep-Value / Reassess", "tone": "ctx", "note": "≈ tangible book — gift if sentiment, reassess if grade crack" }
+  ],
+  "ladderNote": "Munger-patience sweet spot: the −20% rung (~A$2.13) sits near tangible book (A$2.04) and well below a rising 200WMA — fundamental and technical support converging. But that confluence is a buy-conviction signal only if the drop is sentiment-driven, not a Woodlawn fundamental crack. Averaging down here is conditional, not automatic.",
+  "synthesis": "On the business, this is Watchlist — v3 scores DVP cold on what it is today: ROE 1.2%, no pricing power, FCF negative through FY28, a capital-hungry cyclical mid-build. CORE 57. The stewardship (APEX 30 Strong — Beament is an A-grade capital allocator who funds with debt not equity and paused Pioneer Dome recovering all capex first) and the payoff (Asymmetry 20 Strong — 3.9:1, EV +57%, base SOTP A$4.25 ≈ +60%) are genuinely excellent, but by design neither can lift a sub-65 CORE. The gap between the two reads is the finding: you're buying price + jockey + asymmetry, not proven quality — size it as an option on copper + execution, not as a compounder. The Pioneer Dome pause (25 Nov) is net-positive for the jockey case: a capital-neutral exit that confirms the discipline. Watch the Dec-qtr Woodlawn grade print — it flips the base/bear split.",
+  "verify": [
+    { "s": "watch", "t": "200 weekly closes or a plotted 200WMA — the Technician's whole read is a LOW-confidence estimate (~A$3.50); feeds the entry overlay + ladder." },
+    { "s": "watch", "t": "Confirmed current price post-25 Nov Pioneer Dome pause — working off the A$2.66 Nov-23 screen; the ladder %s all key off it." },
+    { "s": "watch", "t": "Spot copper/zinc/lithium + DVP realised prices vs Bell Potter's deck (copper US$11.4k base) — the single biggest swing on CORE #8 and the whole spine." },
+    { "s": "watch", "t": "Net debt + facility drawn at the latest quarter — the balance-sheet gate (G1) and the knockout dilution risk turn on this." },
+    { "s": "watch", "t": "Dec-qtr Woodlawn grade / recovery print — the decisive catalyst; grades to reserve = thesis intact, a miss flips the base/bear split." },
+    { "s": "verified", "t": "FY26 ROE 1.2%, ROA 1.3%, ND/EBITDA ~0.6×, current ratio 1.55 (Morningstar/Market Index); Bell Potter SOTP base A$7.04, −20%-commodity A$5.01." }
+  ],
+  "category": "Copper producer · cyclical, jockey-led deep value",
+  "coreSub": [
+    "Watchlist 57 — no gates",
+    "scored cold on today's numbers",
+    "ROE 1.2%, FCF-negative to FY28"
+  ],
+  "apexSub": [
+    "Strong 30 — context only",
+    "A-grade jockey (Beament)",
+    "can't promote a sub-65 CORE"
+  ],
+  "asymSub": [
+    "Strong 20 — payoff 3.9:1",
+    "base A$4.25 ≈ +60%",
+    "conditional build-to-weakness"
+  ],
+  "mungerSub": [
+    "3 PASS · 3 PARTIAL",
+    "all PARTIAL = pre-steady-state",
+    "quality coming, not proven"
+  ]
 }

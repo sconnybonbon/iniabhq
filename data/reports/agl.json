@@ -4,7 +4,7 @@
   "name": "AGL Energy",
   "sector": "Utilities · Energy",
   "date": "Nov 2026",
-  "price": "—",
+  "price": "8.90",
   "cur": "AUD",
   "status": "final",
   "tier": "Watchlist",
@@ -14,7 +14,7 @@
   "asym": 15,
   "wma": 0,
   "slope": "flat",
-  "conf": "MED",
+  "conf": "HIGH",
   "thesis": "A cheap, franked (~8% gross), asset-backed gentailer whose upside is a FY29+ coal-retirement / power-price call, not a compounder. The AGL scorecard is the design template for this site.",
   "whyCore": [
     "Cheap, franked, asset-backed — EV/EBITDA ~4.0x vs peers 7–9x.",
@@ -22,23 +22,143 @@
     "Integrated Energy is the capital sink; discount judged justified, not mispricing."
   ],
   "whyApex": [
-    "APEX 23/40 context only.",
-    "FY27 guidance a down year first."
+    "APEX 23/40 Adequate — context only, can't promote a sub-65 CORE.",
+    "FY27 guidance bakes in a down year first (NPAT ~$570m vs $631m).",
+    "Competent transition managers, but allocating into a declining core; no G4 veto."
   ],
   "whyAsym": [
     "200WMA confirmed $8.90, flat — price pinned on the line as overhead resistance.",
-    "−20% reads FAIR not GIFT; Asymmetry Caution (near-term).",
-    "Tested the ClearBridge bull thesis — sound, but a 3-year patience trade."
+    "Spine $7.00/$10.00/$12.50; payoff ~1.9:1, base only +12%.",
+    "−20% reads FAIR not GIFT; upside is a FY29 power-price call. Asymmetry Caution."
   ],
-  "q1": "Moderate — upside is a FY29+ coal/power-price call.",
-  "q2": "FAIR — not a gift; the discount is doing real work.",
-  "knockout": "Forced/accelerated Loy Yang A / Bayswater pulling forward ~$1.45bn unprovisioned rehab.",
-  "payoff": "—",
-  "fv": "—",
+  "q1": "Moderate — base FV ~$10 implies only ~+12%; a +30% needs the FY29 power-price call to arrive early, and FY27 guidance bakes in a down year first (NPAT midpoint ~$570m vs $631m).",
+  "q2": "FAIR — at ~$7.12 it's ~6.3× / ~7% yield, cheaper, but the plausible trigger (weak FY27 / another impairment) means the market is learning something. Half-warning, not a pure de-rate — not a GIFT.",
+  "knockout": "A forced or accelerated Loy Yang A / Bayswater event removes ~80% of generation and pulls forward ~$1.45bn of unprovisioned rehab — before firming replaces the cash engine.",
+  "payoff": "~1.9:1",
+  "fv": "$10.00 (bull $12.50 / bear $7.00)",
   "one": "Franked value dressed as a compounder — a patience trade on coal retirement.",
-  "ref": null,
-  "fvspine": null,
+  "ref": 8.90,
+  "fvspine": { "bear": 7.00, "base": 10.00, "bull": 12.50 },
   "ts": 20261110,
   "entry": "patient",
-  "entryPrice": "below ~$8.90 line"
+  "entryPrice": "below ~$8.90 line",
+  "conviction": "WATCHLIST",
+  "flags": [
+    { "t": "APEX & Asymmetry context only — can't promote a sub-65 CORE", "c": "neutral" },
+    { "t": "Entry Range Not Met — pinned on a flat 200WMA as resistance", "c": "neutral" },
+    { "t": "A patience trade on FY29 coal retirement, not a compounder", "c": "neutral" }
+  ],
+  "coreNote": "no gate · Watchlist by score",
+  "apexNote": "Adequate — context only",
+  "asymNote": "Adequate — Asymmetry Caution",
+  "munger": {
+    "pass": 1,
+    "partial": 3,
+    "fail": 2,
+    "note": "Two FAILs — Durable Moat (commoditised electrons into a transitioning grid, eroding) and Runway (FY27 a down year, a melting ice cube until firming replaces coal). The case is price + franking, not quality."
+  },
+  "mktCap": "~A$6.0b",
+  "netDebt": "no covenant stress today; ~$1.45bn unprovisioned rehab sits off the provisioned line",
+  "circle": "IN",
+  "tech": {
+    "price": "$8.90",
+    "wma": "$8.90",
+    "band": "verified · HIGH",
+    "position": "0% · at the line",
+    "slope": "Flat",
+    "method": "Verified against the published 200WMA",
+    "conf": "HIGH",
+    "t2": "Price sits ON a flat 200WMA acting as overhead resistance — not below a rising line as support. A value signature, not a compounder on long-term support. Needs a weekly close above to turn.",
+    "t3": "The market has priced AGL to the cent as dead money ($8.90 price, $8.90 line, flat). Context says no rush: a flat line is neither the rising-support sweet spot nor a falling-knife — it's a coiled, range-bound value name waiting on a FY29 catalyst.",
+    "vendor": "200WMA $8.90, flat — verified (HIGH confidence). Price pinned exactly on the line as overhead resistance; a weekly close above would turn the timing read."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 4, "read": "Scale in generation, but commoditised electrons into a transitioning grid — no durable power, eroding", "ev": "Scale in generation, but commoditised electrons into a transitioning grid. No durable power; direction eroding. Munger box: Durable moat → FAIL." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 5, "read": "ROIC sits ≈ WACC — on top of the cost of capital, not above it; no economic spread to compound", "ev": "ROIC sits on top of WACC, not above it. No economic spread to compound. Munger box: Returns on capital → PARTIAL." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 6, "read": "Gentailer margins — real but volatile, exposed to the wholesale pool and hedge timing", "ev": "Gentailer margins — real but volatile, exposed to wholesale pool and hedge timing." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 8, "read": "No covenant stress today — but ~$1.45bn rehab sits off the provisioned line, debt-like, due with the coal", "ev": "No covenant stress today — but ~$1.45bn rehab sits off the provisioned line. Debt-like, due with the coal. Munger box: Financial fortress (pt 1) → PARTIAL · Gate G1 clear." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 7, "read": "EBITDA flatters; Integrated Energy is a capital sink swallowing Customer Markets' clean retail cash", "ev": "EBITDA flatters. Integrated Energy is a capital sink swallowing Customer Markets' clean retail cash — the Munger gap is wide. Munger box: Financial fortress (pt 2) → PARTIAL · Gate G2 clear." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 4, "read": "FY27 a down year; a melting ice cube until firming replaces coal", "ev": "FY27 a down year. A melting ice cube until firming replaces coal. Munger box: Runway (pt 1) → FAIL." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 3, "read": "Redeployment into a structurally declining core at low incremental returns", "ev": "Redeployment into a structurally declining core at low incremental returns. Munger box: Runway (pt 2) → FAIL." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 9, "read": "~4.0× EV/EBITDA vs peers 7–9×; a genuine discount — mostly justified by coal + rehab, so modest MoS", "ev": "~4.0× EV/EBITDA vs peers 7–9×. A genuine discount — but mostly justified by coal + rehab, so modest margin of safety. Base FV anchor ~$10.00 (+12%) · reused by Part 3." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 3, "read": "Durable demand, but a tough, transitioning, policy-exposed market", "ev": "Durable demand, but a tough, transitioning, policy-exposed market." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 2, "read": "Multiple single points of failure: coal concentration, rehab overhang, policy/transition timing", "ev": "Multiple single points of failure: coal concentration, rehab overhang, policy/transition timing (see the Invert)." }
+  ],
+  "coreGates": "Gates: none breached — G1 solvency (8) and G2 earnings-quality (7) both clear the ≤2 line. The tier is capped at Watchlist by the score (51), not by a gate. Two Munger boxes FAIL (moat, runway), which is why a cheap, franked, asset-backed name still can't clear 65.",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PASS", "where": "Intake", "why": "A gentailer — generation + retail. Explains simply. Circle: IN." },
+    { "box": "Durable moat", "v": "FAIL", "where": "CORE #1", "why": "Commoditised electrons into a transitioning grid; no durable power, eroding." },
+    { "box": "Returns on capital", "v": "PARTIAL", "where": "CORE #2", "why": "ROIC ≈ WACC — on top of the cost of capital, not above it. No spread to compound." },
+    { "box": "Management", "v": "PARTIAL", "where": "APEX B", "why": "Competent transition managers, but allocating capital into a structurally declining core; no G4 veto, delivery-vs-promise watch on FY27." },
+    { "box": "Financial fortress", "v": "PARTIAL", "where": "CORE #4+#5", "why": "No covenant stress, but ~$1.45bn unprovisioned rehab is a debt-like obligation due with the coal." },
+    { "box": "Runway", "v": "FAIL", "where": "CORE #6+#7", "why": "FY27 a down year; a melting ice cube, redeploying into a declining core at low returns." }
+  ],
+  "invert": [
+    { "t": "Forced / accelerated coal exit (the knockout)", "b": "Loy Yang A (close end-FY35) or Bayswater (end-2033) brought forward removes ~80% of generation and crystallises ~$1.45bn unprovisioned rehab in the same breath — before firming replaces the cash engine." },
+    { "t": "Transition strands the core", "b": "The energy shift leaves coal assets uneconomic faster than replacement economics mature; Integrated Energy (the capital sink) consumes the asset-light retail cash flows." },
+    { "t": "Rehab true cost crystallises", "b": "Remediation at ~$3.17bn real vs $1.72bn provided re-rates the balance sheet as a debt-like obligation the market hasn't fully priced." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 10, "max": 18, "read": "Dog / deep-value cyclical — a genuine discount to peers with franking, but the end-market is structurally declining. Entry Range Not Met: pinned exactly on a flat 200WMA as overhead resistance, FY27 a down-year first." },
+    { "p": "B · Management & Board (G4)", "score": 9, "max": 16, "read": "Competent transition managers, credentialed and independent — but allocating capital into a structurally declining core. No G4 veto; delivery-vs-promise watch on FY27 (NPAT midpoint ~$570m vs $631m)." },
+    { "p": "C · Bull / Base / Bear", "score": 4, "max": 6, "read": "Base ($10): FY29+ power-price call lands, firming replaces coal cash, modest re-rate. Bull ($12.50): power prices rise on FY29 coal retirements (ClearBridge thesis), re-rate toward peers. Bear ($7.00): weak FY27 / another impairment / accelerated coal exit, discount persists. Base only +12% — a real bull, but not a compelling base." }
+  ],
+  "apexTotalNote": "APEX 23/40 — Adequate (22–29), context only: it cannot lift a sub-65 CORE. The total is the committee's verified figure; the A/B/C split is reconstructed to that total from the published reads, as the source report broke out APEX at the total level (the same way its CORE sub-scores were reconstructed to 51).",
+  "apexCases": {
+    "base": { "fv": "$10.00", "t": "FY29+ power-price call lands; firming replaces coal cash; compounds modestly." },
+    "bull": { "fv": "$12.50", "t": "Power prices rise on FY29 coal retirements (ClearBridge thesis), re-rate toward peers." },
+    "bear": { "fv": "$7.00", "t": "Weak FY27, another impairment / accelerated coal exit; discount persists." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "$12.50", "pct": "+40%", "driver": "Power prices rise on FY29 coal retirements (ClearBridge), re-rate toward peers" },
+    { "case": "Base", "fv": "$10.00", "pct": "+12%", "driver": "FY29+ power-price call lands; firming replaces coal cash" },
+    { "case": "Bear", "fv": "$7.00", "pct": "−21%", "driver": "Weak FY27 / another impairment / accelerated coal exit; discount persists" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 4, "max": 5, "note": "Coherent spine, real numbers: base $10.00, bull $12.50, bear $7.00." },
+    { "m": "M2 · P(+30%) — Q1", "score": 3, "max": 6, "note": "Moderate. Base FV only +12%; a +30% needs the bull to arrive inside the horizon." },
+    { "m": "M3 · −20% test — Q2", "score": 3, "max": 6, "note": "FAIR. Cheaper at ~$7.12, but the likely trigger is a fundamental crack (weak FY27 / impairment), not pure sentiment." },
+    { "m": "M4 · Payoff ratio", "score": 3, "max": 5, "note": "~1.9:1, probability-weighted EV modestly positive — but leaning on a 3-year power-price call." },
+    { "m": "M5 · Margin of safety / trap", "score": 2, "max": 3, "note": "Thin margin of safety — cheapness partly justified by coal + rehab deterioration." }
+  ],
+  "asymFlags": [
+    "Asymmetry Caution — the payoff is already in the price; better addressed by patience on entry than by the quality call",
+    "Fragile-to-Weakness adjacent — flat line, a fall is as likely a warning as an opportunity"
+  ],
+  "asymEV": "Modestly positive EV (~1.9:1 bull:bear), but the upside rides on a 3-year FY29 power-price call. A fair business at a cheap price and a mediocre entry — the quality-of-payoff is already in the price.",
+  "ladder": [
+    { "rung": "Now", "price": "$8.90", "val": "7.9× · 5.6% yld · ~4.0× EV/EBITDA", "vs": "at line · 0%", "label": "Entry Range Not Met", "tone": "ctx", "note": "Pinned at resistance; FY27 down-year first." },
+    { "rung": "−10%", "price": "$8.01", "val": "~7.1× · ~6.2% yield", "vs": "−10% · below flat line", "label": "Watch", "tone": "ctx", "note": "Confirm no fundamental crack before leaning in." },
+    { "rung": "−20%", "price": "$7.12", "val": "~6.3× · ~7.0% yield", "vs": "−20% · below flat line", "label": "Reassess", "tone": "ctx", "note": "A gift only if the de-rate isn't the market learning something." }
+  ],
+  "ladderNote": "The line is flat, so no lower rung coincides with a rising 200WMA — the Munger-patience sweet spot (value meeting long-term technical support) isn't present. This is a Fragile-to-Weakness-adjacent setup: a fall is as likely a warning as an opportunity.",
+  "synthesis": "A fair business at a cheap price — and the cheapness is real, so are the reasons for it. AGL is a franked (~8% gross), asset-backed gentailer at ~4.0× EV/EBITDA vs peers 7–9×, but v3 scores the business cold: moat FAIL (commoditised electrons into a transitioning grid), runway FAIL (FY27 a down year, a melting ice cube until firming replaces coal), ROIC ≈ WACC. CORE 51 — Watchlist, no gate breached; the discount is judged justified, not mispricing. APEX 23 (Adequate, context only) and Asymmetry 15 (Adequate, Caution) carry a modestly positive ~1.9:1 payoff whose upside is a FY29+ coal-retirement / power-price call three years out, dressed by the ClearBridge thesis as 'undervalued now'. The direction the committee accepts; the 'now' framing it doesn't. The 200WMA is pinned exactly on the line ($8.90) and flat — dead money priced to the cent, no rush. A patience trade on a power curve, not a compounder.",
+  "verify": [
+    { "s": "watch", "t": "Hard broker consensus NPAT / target figures (one item left unresolved at the final pass)." },
+    { "s": "watch", "t": "Market-cap & share-count precision for the EV/EBITDA cross-check." },
+    { "s": "watch", "t": "Exact rehab provision schedule & discount-rate sensitivity ($1.72bn provided vs ~$3.17bn real)." },
+    { "s": "watch", "t": "Per-component CORE sub-scores + the APEX A/B/C split — reconstructed here to the verified totals (CORE 51, APEX 23)." },
+    { "s": "verified", "t": "200WMA $8.90 flat (HIGH confidence); price $8.90, P/E 7.9×, yield 5.6% (~8% gross), EV/EBITDA ~4.0×; FY27 guidance a down year (NPAT midpoint ~$570m vs $631m)." }
+  ],
+  "category": "Franked deep-value gentailer · coal-retirement cyclical",
+  "coreSub": [
+    "Watchlist 51 — no gates",
+    "moat FAIL + runway FAIL",
+    "cheap, franked, asset-backed"
+  ],
+  "apexSub": [
+    "Adequate 23 — context only",
+    "FY27 a down year first",
+    "A/B/C split reconstructed to total"
+  ],
+  "asymSub": [
+    "Adequate 15 — Caution",
+    "payoff ~1.9:1, base +12%",
+    "upside is a 3-yr power call"
+  ],
+  "mungerSub": [
+    "1 PASS · 3 PARTIAL · 2 FAIL",
+    "moat + runway FAIL",
+    "price + franking, not quality"
+  ]
 }

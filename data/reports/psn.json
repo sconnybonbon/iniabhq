@@ -4,7 +4,7 @@
   "name": "Parsons Corporation",
   "sector": "Defence · Infra services",
   "date": "Oct 2026",
-  "price": "—",
+  "price": "44.15",
   "cur": "USD",
   "status": "final",
   "tier": "Watchlist",
@@ -12,32 +12,154 @@
   "core": 52,
   "apex": 23,
   "asym": 15,
-  "wma": null,
-  "slope": null,
-  "conf": "N/A",
+  "wma": -34,
+  "slope": "flat",
+  "conf": "MED",
   "thesis": "A peer-discounted defence/infra services roll-up with budget tailwinds — but ~WACC returns, heavy adjustment accounting, and broken guidance credibility. Not a compounder.",
   "whyCore": [
-    "Budget tailwinds and a discount to peers.",
-    "But returns ≈ WACC and heavy adjustment accounting.",
-    "Guidance credibility broken."
+    "Budget tailwinds and a discount to peers (~16× fwd adj vs 11–14×).",
+    "But ~7% ROIC ≈ ~8% WACC and heavy adjustment accounting.",
+    "Guidance credibility broken — reaffirm-then-cut, securities investigations."
   ],
   "whyApex": [
-    "APEX 23/40 context only.",
-    "Roll-up execution is the swing factor."
+    "APEX 23/40 Adequate — context only, can't promote a sub-65 CORE.",
+    "G4 governance watch: reaffirm-then-cut + active securities investigations.",
+    "Roll-up execution + Q3 credibility repair are the swing factors."
   ],
   "whyAsym": [
-    "ASYM 15/25.",
-    "Discount may be deserved until guidance is rebuilt."
+    "Spine $35/$53/$68; payoff ~2.6:1, base +20%.",
+    "200WMA ~$66.75, ~34% overhead and flattening — broken trend.",
+    "−20% reads FAIR leaning trap-caution; discount deserved until guidance rebuilt."
   ],
-  "q1": "Moderate.",
-  "q2": "Reassess — discount could be a trap.",
-  "knockout": "Returns never clearing cost of capital through the roll-up.",
-  "payoff": "—",
-  "fv": "—",
+  "q1": "Moderate — needs the contract gap to refill, credibility to repair, and a re-rate toward peers; the budget tailwind helps, but the Q3 print is a hurdle.",
+  "q2": "FAIR, leaning trap-caution — ~$35 is cheap on paper, but a fall from here most likely means Q3/guidance delivered more bad news, not a clean gift.",
+  "knockout": "Paying ~16–30× for a ~WACC-return roll-up on a $2.5B goodwill pile while management masks deterioration with ever-wider adjustments; ROIC stays sub-WACC and impairments confirm overpayment.",
+  "payoff": "~2.6:1",
+  "fv": "$53 (bull $68 / bear $35)",
   "one": "Cheap vs peers for reasons the accounting keeps hiding.",
-  "ref": null,
-  "fvspine": null,
+  "ref": 44.15,
+  "fvspine": { "bear": 35, "base": 53, "bull": 68 },
   "ts": 20261020,
   "entry": "watch",
-  "entryPrice": "— (wait)"
+  "entryPrice": "cautious entry range (event-risk)",
+  "conviction": "WATCHLIST",
+  "flags": [
+    { "t": "Fragile-to-Weakness — a fall is more likely information than opportunity", "c": "neutral" },
+    { "t": "Earnings-Quality Flag — wide Munger gap, heavy add-backs", "c": "neutral" },
+    { "t": "G4 Governance Watch — reaffirm-then-cut + securities investigations", "c": "neutral" }
+  ],
+  "coreNote": "no gate · Watchlist by score (earnings-quality flag)",
+  "apexNote": "Adequate — can't promote; G4 watch",
+  "asymNote": "Adequate — Fragile-to-Weakness",
+  "munger": {
+    "pass": 0,
+    "partial": 5,
+    "fail": 1,
+    "note": "No clean PASS — every box carries a qualifier. Returns on capital FAILs (~7% ROIC on total IC vs ~8% WACC); the rest sit PARTIAL on opacity, goodwill and a just-broken guidance record. A cheap services roll-up, not a quality compounder."
+  },
+  "mktCap": "$4.72B (EV ~$5.5B)",
+  "netDebt": "~2.0× net debt/adj EBITDA (net debt $771M)",
+  "circle": "IN (opacity flag)",
+  "tech": {
+    "price": "$44.15",
+    "wma": "~$66.75",
+    "band": "reconstructed · MED",
+    "position": "−34% below",
+    "slope": "Rising → flattening",
+    "method": "Read off the plotted line / reconstructed from ~4yrs of weekly closes (T1 #2/#3)",
+    "conf": "MED",
+    "t2": "Price ~34% below a 200WMA (~$66.75) that climbed through the 2024–25 run and is only now flattening / rolling over on 2026 weakness. Not price-meets-rising-line support — a decisive break below a long-term mean.",
+    "t3": "Chart and fundamentals agree — the market's 200-week verdict corroborates the de-rating, it doesn't contradict it. A cheap chart does not rescue a business whose guidance credibility just broke.",
+    "vendor": "200WMA ~$66.75 reconstructed from ~4yrs of weekly closes (MED) — [to verify] exact figure + peer set. (Yahoo's data-window showed ma(200)=40.52 at an earlier cursor; the plotted line's current value ≈$66.75 is treated as live.) 52-wk high $88; ~50% below it."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 7, "read": "Switching costs (entrenched multi-decade programs, e.g. MDA) + cornered resource (clearances, SAP access), some scale; thin margins = weak pricing power; stable", "ev": "7 Powers: switching costs (entrenched multi-decade programs, e.g. MDA), cornered resource (clearances, SAP access), some scale. Thin margins = weak pricing power. Direction stable. Munger box: Durable moat → PARTIAL." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 5, "read": "NOPAT ~$260M on ~$3.9B IC ≈ ~7% ROIC vs ~8% WACC — thin, inconsistent spread, depressed by $2.5B goodwill", "ev": "NOPAT ~$260M on invested capital ~$3.9B ≈ ~7% ROIC vs ~8% WACC. Spread thin & inconsistent, depressed by $2.5B of acquisition goodwill. High on tangible capital, near-WACC on the capital shareholders actually funded. Munger box: Returns on capital → FAIL." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 5, "read": "Gross ~22%, operating ~5%, adj EBITDA ~10% (record); middle-of-pack; competitive bidding caps pricing", "ev": "Gross ~22%, operating ~5%, adj EBITDA ~10% (record). Middle-of-pack vs gov-services peers; stable-to-slightly-expanding on an adjusted basis; competitive bidding caps pricing." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 7, "read": "Net debt $771M (~2.0× adj EBITDA), interest cover ~5.7×, FCF-positive; but tangible book just $129M vs $2.64B equity", "ev": "Net debt $771M, ~2.0× adj EBITDA, interest cover ~5.7×, FCF-positive. Manageable — but debt-funded M&A and tangible book of just $129M against $2.64B equity. Munger box: Financial fortress (pt 1) → PARTIAL · Gate G1 clear." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 6, "read": "FCF $308M (FCF>NI) is real — but only because ~$90M/yr acq amort + SBC + charges crush GAAP NI; Q2 used $119M of add-backs", "ev": "The Munger gap is wide. Cash is real (FCF $308M, FCF>NI) — but only because ~$90M/yr acquisition amortisation + SBC + charges crush GAAP NI. Q2 turned a −$15M GAAP loss into '$161M normalized adj EBITDA' via $119M of add-backs. No burn → no gate, but flagged hard. Munger box: Financial fortress (pt 2) → PARTIAL · Gate G2 clear." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 5, "read": "Rev $4.2B→$6.75B ('22–'24) was heavily acquired; now flat-to-down on confidential-contract wind-down; organic +mid-single-digit", "ev": "Rev $4.2B→$6.75B ('22–'24) was heavily acquired; now flat-to-down ('25–'26) on confidential-contract wind-down. Organic ex-confidential +mid-single-digit. Durable end-markets, lumpy and inorganic delivery. Munger box: Runway (pt 1) → PARTIAL." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 5, "read": "$9.3B backlog + $11B unbooked + $55B pipeline + FY27 budget = large runway, but incremental returns ~WACC and the engine is more M&A", "ev": "$9.3B backlog + $11B unbooked wins + $55B pipeline + FY27 budget tailwind = large runway. But incremental returns are gov-services-grade (~WACC), and the main engine is more M&A. Munger box: Runway (pt 2) → PARTIAL." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 7, "read": "De-rated from ~30× fwd ('24) to ~16× fwd adj / ~10× EV-EBITDA / ~7% FCF yield; ~10% below peers, ~20% below base FV", "ev": "De-rated from a growth multiple (~30× fwd in '24) to a value one (~16× fwd adj / ~10× EV-EBITDA / ~7% FCF yield). ~10% below peers, ~20% below base FV. Reverse-DCF implies low-single-digit growth priced in — a show-me stock, not priced for perfection. Base FV anchor ~$53 (+20%) · reused by Part 3." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 3, "read": "Durable, growing demand (national security, infra) — but US-federal concentration, competitive bidding, protest/shutdown + live political risk", "ev": "Durable, growing demand (national security, infra) — but US-federal concentration, competitive bidding, protest/shutdown risk, and live political risk (the confidential contract was 'cancelled by the administration')." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 2, "read": "Multiple single-points-of-failure: program concentration, policy dependency, goodwill, broken guidance credibility + litigation", "ev": "Multiple single-points-of-failure: program concentration, policy dependency, goodwill, broken guidance credibility + litigation (see the Invert)." }
+  ],
+  "coreGates": "Gates: none breached — G1 solvency and G2 earnings-quality both clear the ≤2 trigger. Tier Watchlist on score (52), not on a gate cap. But the Munger gap is wide (Q2 turned a −$15M GAAP loss into '$161M normalized adj EBITDA' via $119M of add-backs) — flagged hard even though it doesn't gate.",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PARTIAL", "where": "Intake", "why": "Simple model — a government engineering / defence-tech / IT-services roll-up — but opaque numbers: a confidential contract you can't see + a stack of 'normalized ex-everything' adjustments." },
+    { "box": "Durable moat", "v": "PARTIAL", "where": "CORE #1", "why": "Switching costs (entrenched multi-decade programs) + clearances / cornered access vs commodity competitive bidding; stable." },
+    { "box": "Returns on capital", "v": "FAIL", "where": "CORE #2", "why": "~7% ROIC on ~$3.9B total IC vs ~8% WACC — on/below the cost of capital on the capital shareholders funded." },
+    { "box": "Management", "v": "PARTIAL", "where": "APEX B", "why": "Capable operators (ex-DoD board), but delivery-vs-promise damaged: reaffirm-then-cut + active securities investigations." },
+    { "box": "Financial fortress", "v": "PARTIAL", "where": "CORE #4+#5", "why": "~2.0× levered, FCF-positive, but $2.5B goodwill on just $129M tangible book." },
+    { "box": "Runway", "v": "PARTIAL", "where": "CORE #6+#7", "why": "Big pipeline ($9.3B backlog, $55B pipeline, budget tailwind), but incremental returns ~WACC and the engine is more M&A." }
+  ],
+  "invert": [
+    { "t": "The roll-up earns ~WACC forever & impairs goodwill (most dangerous)", "b": "$2.5B goodwill on $129M tangible book. If acquired SIGINT/classified businesses underperform or integration stalls, ROIC stays sub-WACC and impairments confirm overpayment — a serial acquirer destroying value, re-rated as such." },
+    { "t": "Policy / program concentration fires again", "b": "~50% Federal Solutions, heavy US-gov reliance. A confidential program 'cancelled by the administration' already turned organic growth negative in one move. A budget pullback, prolonged shutdown, or loss of a mega-program (cyber, MDA) permanently dents the growth story." },
+    { "t": "Credibility & adjustment culture keep the multiple compressed", "b": "Reaffirm-then-cut (rev −$300M, adj EBITDA −18%) + 'normalized ex-everything' reporting + active securities investigations. If adjustments mask real deterioration, the discount becomes permanent rather than a setup." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 9, "max": 18, "read": "Question Mark — moderate-to-high end-market growth, sub-leader relative share (LDOS / Booz / SAIC larger). Scores well only on a credible Star path, which Competitive Power and growth durability don't evidence. Entry ~50% below the 52-wk high ($88) — beaten down, not extended." },
+    { "p": "B · Management & Board (G4)", "score": 10, "max": 16, "read": "Capital allocation = aggressive debt-funded roll-up (judgement questionable, goodwill rising). Alignment helped by the legacy ESOP (Newport Trust ~46%). Board experienced (Ellen Lord, ex-DoD). Delivery-vs-promise damaged — reaffirm-then-cut + active securities investigations. No confirmed fraud/restatement, so G4 is a watch not a hard cap — but it blocks any promotion talk." },
+    { "p": "C · Bull / Base / Bear", "score": 4, "max": 6, "read": "Base ($53): gap mostly refills via record backlog + budget wins, organic mid-single-digit resumes, partial re-rate. Bull ($68): $1.5T FY27 budget + backlog convert to double-digit growth, margins expand, re-rate to premium. Bear ($35): gap doesn't refill, more charges, guidance keeps slipping, credibility discount persists." }
+  ],
+  "apexTotalNote": "APEX 23/40 — Adequate (22–29). CORE 52 is below 65, so APEX cannot promote: final tier stays Watchlist. The G4 governance watch (reaffirm-then-cut + securities investigations) blocks any promotion talk regardless.",
+  "apexCases": {
+    "base": { "fv": "$53", "t": "Gap mostly refills via record backlog + budget wins; organic mid-single-digit resumes; partial re-rate." },
+    "bull": { "fv": "$68", "t": "$1.5T FY27 budget + backlog convert to double-digit growth; margins expand; re-rate to historical premium." },
+    "bear": { "fv": "$35", "t": "Gap doesn't refill, more charges, guidance keeps slipping, litigation + credibility discount persist." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "$68", "pct": "+54%", "driver": "$1.5T FY27 budget + backlog → double-digit growth, re-rate to premium" },
+    { "case": "Base", "fv": "$53", "pct": "+20%", "driver": "Gap refills via backlog + budget wins, organic mid-single-digit, partial re-rate" },
+    { "case": "Bear", "fv": "$35", "pct": "−21%", "driver": "Gap doesn't refill, more charges, guidance slips, credibility discount persists" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 4, "max": 5, "note": "Coherent, real-number spine built on normalised earnings and peer multiples." },
+    { "m": "M2 · P(+30%) — Q1", "score": 3, "max": 6, "note": "+30% ≈ $57, beyond base FV — needs a bull-leaning outcome (gap refill + credibility repair + re-rate). Live catalysts, but conditional. Moderate." },
+    { "m": "M3 · −20% test — Q2", "score": 3, "max": 6, "note": "At ~$35.30 (≈13× fwd / ~8× EV-EBITDA, near the $36 low) it's cheap — but the likely trigger is a fundamental crack (Q3 miss, failed refill, more charges), the market learning, not a de-rate with thesis intact. FAIR, leaning trap-caution." },
+    { "m": "M4 · Payoff ratio", "score": 3, "max": 5, "note": "Bull:bear ≈ 2.6:1. Probability-weighted the EV leans only mildly positive — the upside leg rides on a ~25–30% bull that needs several things to go right." },
+    { "m": "M5 · Margin of safety / trap", "score": 2, "max": 3, "note": "Modest MoS (~20% to base, peer discount, ~7% FCF yield). Not a classic value trap (core grows organically), but the cheapness is partly earned by real deterioration." }
+  ],
+  "asymFlags": [
+    "Fragile-to-Weakness — lower rungs sit further below a flattening 200WMA; a fall is more likely information than opportunity",
+    "Earnings-Quality Flag — a wide Munger gap, $119M of add-backs turned a GAAP loss into adj EBITDA",
+    "G4 Governance Watch — reaffirm-then-cut + active securities investigations"
+  ],
+  "asymEV": "Payoff ~2.6:1 but the upside leg rides on a ~25–30% bull needing gap-refill + credibility repair + re-rate all to land. Probability-weighted EV only mildly positive; the cheapness is partly earned by real deterioration, so a −20% is more likely the market learning than a gift.",
+  "ladder": [
+    { "rung": "Now", "price": "$44.15", "val": "~16× fwd adj · ~10× EV-EBITDA · ~7% FCF yld", "vs": "−34%", "label": "Entry Range (cautious)", "tone": "ctx", "note": "Fair value; quality + credibility discount warranted. Event risk at the Q3 print." },
+    { "rung": "−10%", "price": "$39.74", "val": "~14× fwd adj · ~9× EV-EBITDA", "vs": "−40%", "label": "Watch", "tone": "ctx", "note": "Cheaper — but confirm the Q3 result before adding, not before." },
+    { "rung": "−20%", "price": "$35.32", "val": "~13× fwd adj · ~8× EV-EBITDA · near $36 52-wk low", "vs": "−47%", "label": "Reassess", "tone": "ctx", "note": "Deep-value on paper, but likely reached on bad news. Verify thesis intact — don't catch a falling knife." }
+  ],
+  "ladderNote": "No Munger-patience sweet spot here: the lower rungs sit even further below a flattening 200WMA — a broken long-term trend, not rising-line support. The confluence that makes averaging-down attractive is absent.",
+  "synthesis": "A beaten-down, peer-discounted defence/infra-services roll-up with real budget tailwinds and a huge backlog ($9.3B) — but v3 scores it cold: ~7% ROIC vs ~8% WACC (a roll-up earning its cost of capital), a wide Munger gap ($119M of add-backs turned a Q2 GAAP loss into '$161M normalized adj EBITDA'), and just-broken guidance credibility (reaffirm-then-cut, now drawing securities investigations). CORE 52 — Watchlist; the discount is deserved, not a bargain. APEX 23 (Adequate, can't promote; G4 governance watch) and Asymmetry 15 (Adequate) give a ~2.6:1 payoff whose upside rides on a conditional bull. The 200WMA (~$66.75) is ~34% overhead and only now flattening — chart and fundamentals agree the thesis has been repriced. Cheap vs peers for reasons the accounting keeps hiding; a compounder it is not. The Q3 print was the decisive near-term catalyst.",
+  "verify": [
+    { "s": "watch", "t": "Q3 / 28 Oct outcome & any further guidance move — sits directly on the thesis; a third cut would confirm the credibility break, a clean beat + reaffirm the strongest base-case evidence." },
+    { "s": "watch", "t": "Normalised owner-earnings / forward adj EPS — the Part-3 FV anchor; strip the add-backs to a defensible owner-earnings number, not the company's 'normalized' figure." },
+    { "s": "watch", "t": "ROIC-ex-goodwill vs total-IC ROIC & WACC — the ~7% total-IC ROIC drives CORE #2 and the whole 'roll-up at ~WACC' verdict." },
+    { "s": "watch", "t": "Peer EV/EBITDA set (LDOS/SAIC/BAH/KBR) & the exact 200WMA (read ≈$66.75, MED confidence)." },
+    { "s": "verified", "t": "TTM FCF $308M (~6.5% yield), net debt ~2.0× adj EBITDA, backlog $9.3B / pipeline $55B, tangible book $129M vs $2.5B goodwill, 52-wk high $88 (company Q2 deck / filings)." }
+  ],
+  "category": "Defence / infra-services roll-up · ~WACC returns",
+  "coreSub": [
+    "Watchlist 52 — no gates",
+    "~7% ROIC vs ~8% WACC",
+    "wide Munger gap, broken guidance"
+  ],
+  "apexSub": [
+    "Adequate 23 — can't promote",
+    "G4 governance watch",
+    "roll-up execution the swing"
+  ],
+  "asymSub": [
+    "Adequate 15 — Fragile-to-Weakness",
+    "payoff ~2.6:1, base +20%",
+    "discount deserved until rebuilt"
+  ],
+  "mungerSub": [
+    "0 PASS · 5 PARTIAL · 1 FAIL",
+    "Returns FAIL (~WACC)",
+    "every box carries a qualifier"
+  ]
 }
