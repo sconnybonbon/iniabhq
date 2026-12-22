@@ -286,7 +286,7 @@ function renderReport(id){
   const chg=(cp!=null&&rp)?((cp-rp)/rp*100):null;
   const days=r.ts?daysSince(r.ts):null;
   const coreRing=gauge(r.core,100,'var(--good)');
-  const apexRing=gauge(r.apex,40,'var(--mid)');
+  const apexRing=gauge(r.apex,40,'var(--apex)');
   const asymRing=gauge(r.asym,25,'var(--cyan)');
   const scoreCards=scored?`<div class="scorecards">
      <div class="scard"><div class="gw">${coreRing}</div><div class="scap"><b>CORE${infoIcon('CORE')}</b>${subLines(r.coreSub,r.coreNote||'Business quality & durability')}</div></div>
@@ -332,7 +332,7 @@ function renderReport(id){
            ${r.status==='draft'?'<span class="drafttag">DRAFT</span>':''}
          </div>
          <h1 class="repname">${esc(r.name)}</h1>
-         <div class="convrow"><span class="tierpill mono big" style="--c:${tierDot[r.tc]}">● ${esc(r.tier)}${qual?` <span class="pillqual">· ${esc(qual)}</span>`:''}</span></div>
+         <div class="convrow"><span class="tierpill mono big tp-${r.tc}" style="--c:${tierDot[r.tc]}">● ${esc(r.tier)}${qual?` <span class="pillqual">· ${esc(qual)}</span>`:''}</span></div>
          ${flags}
        </div>
        <div class="rhead-side">
