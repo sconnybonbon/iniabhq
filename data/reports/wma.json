@@ -12,9 +12,9 @@
   "core": 50,
   "apex": 20,
   "asym": 14,
-  "wma": null,
-  "slope": null,
-  "conf": "N/A",
+  "wma": -7,
+  "slope": "flat",
+  "conf": "LOW",
   "thesis": "An alternatives fund-of-funds ~21% below NTA with a ~6.5% yield — a defensible small income/diversification nibble, not a conviction buy. The discount has never structurally closed.",
   "whyCore": [
     "LIC engine-fit: NAV / sum-of-parts with a mark haircut. CORE 50 (floor).",
@@ -28,20 +28,138 @@
   ],
   "whyAsym": [
     "ASYMMETRY 14/25 — Asymmetry Caution.",
-    "−20% (~$0.74) is ~37% below NTA — a gift if marks hold, a warning if a write-down.",
+    "Spine $0.82/$1.04/$1.17; −20% (~$0.74) is ~37% below NTA — a gift if marks hold, a warning if a write-down.",
     "No live catalyst; income carry, not a re-rate."
   ],
   "q1": "Low — +30% implies full NTA, never reached under this manager, no catalyst.",
   "q2": "FAIR — at ~$0.74 a gift if marks hold, a warning if a mark/dividend cut.",
   "knockout": "Stale private marks written down in a frozen PE exit market erase the apparent discount.",
-  "payoff": "—",
-  "fv": "~$1.17 (NTA)",
+  "payoff": "~2.4:1",
+  "fv": "~$1.04 (bull $1.17 / bear $0.82); NTA ~$1.17",
   "one": "A real discount to a pro-run alternatives book, but a managed dividend and unverifiable marks.",
   "ref": 0.925,
-  "fvspine": {
-    "base": 1.17
-  },
+  "fvspine": { "bear": 0.82, "base": 1.04, "bull": 1.17 },
   "ts": 20261203,
   "entry": "patient",
-  "entryPrice": "~$0.74 (deep-value rung)"
+  "entryPrice": "income nibble; deep-value ~$0.74",
+  "conviction": "WATCHLIST",
+  "flags": [
+    { "t": "Engine-fit: LIC / fund-of-funds — value on NTA with a mark haircut", "c": "neutral" },
+    { "t": "Dividend over-distributed (106% payout, de-franking 100%→60%)", "c": "neutral" },
+    { "t": "No discount-closure catalyst (continuation vote removed wind-up)", "c": "neutral" }
+  ],
+  "coreNote": "no gate · Watchlist (floor, 50)",
+  "apexNote": "Weak/Adequate border — context only",
+  "asymNote": "Adequate — Asymmetry Caution",
+  "munger": {
+    "pass": 1,
+    "partial": 4,
+    "fail": 1,
+    "note": "Durable moat FAILs (no moat of its own, just retail access to institutional funds, eroding vs ETFs). Fortress PASSes (4% LTV); the rest PARTIAL — opaque look-through marks, fee-dragged returns, a persistent discount that's never closed under WAM."
+  },
+  "mktCap": "$181.7m",
+  "netDebt": "net assets $243m; 4% LTV ($10m drawn of a $20m NAV facility) — low leverage at the LIC level, but the underlying is illiquid",
+  "circle": "EDGE OF CIRCLE",
+  "tech": {
+    "price": "$0.925",
+    "wma": "~$1.00",
+    "band": "estimate · LOW-MED",
+    "position": "~7–8% below",
+    "slope": "Flat → slightly falling",
+    "method": "Eyeballed from 4yrs of balance-date prices + the 52wk range (T1 #3)",
+    "conf": "LOW-MED",
+    "t2": "Price ~7–8% below a flat-to-falling 200WMA. On a quality compounder that's 'support'; here it reads more like a slow structural de-rating — the line isn't rising and price keeps making lower lows (52wk low $0.90).",
+    "t3": "The chart contradicts the value bull and corroborates the Bear — fundamentals say 'cheap vs NTA,' the market's 200-week verdict says 'drifting, not basing.' One point for the bull: price sits near the bottom of a 4-year range, so downside from here is more range-bound than cliff-edge — provided the marks hold.",
+    "vendor": "200WMA ~$1.00 eyeballed from 4yrs of balance-date prices ($0.96–$1.03) + the 52wk range $0.90–$1.05 (LOW–MED) — [to verify] with ≥200 weekly closes. The real LIC gauge is the ~21% discount to pre-tax NTA (~$1.17)."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 5, "read": "No moat of its own — the 'edge' is retail access to institutional funds + the WAM brand, eroding vs alt-asset ETFs; stable→eroding", "ev": "No moat of its own; the 'edge' is retail access to institutional funds + the WAM brand. Eroding vs alt-asset ETFs. Stable→eroding. Munger box: Durable moat → FAIL." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 5, "read": "Portfolio 8.9% pa gross, low vol — but net of ~1.4%+ fees it's ≈ equity cost of capital at best; ROE 4.75%", "ev": "Portfolio 8.9% pa gross, low vol — but net of ~1.4%+ fees it's ≈ equity cost of capital at best. ROE 4.75%. Munger box: Returns on capital → PARTIAL." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 4, "read": "No pricing power (the fee-taker is the manager); NPAT margin swings with revaluations; NPAT $11.2m FY26", "ev": "No pricing power (the fee-taker is the manager). NPAT margin swings with revaluations. NPAT $11.2m FY26." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 9, "read": "Net assets $243m; NAV facility $20m, only $10m drawn = 4% LTV; liquid buffer at LIC level — but the underlying is illiquid", "ev": "Net assets $243m; new NAV facility $20m, only $10m drawn = 4% LTV. Liquid fixed-income/cash buffer at LIC level. Underlying is illiquid — the caveat. Munger box: Financial fortress (pt 1) → PASS · Gate G1 clear." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 4, "read": "The Munger gap is wide — 'profit' is largely unrealised revaluations, operating cash flow negative (−$24.8m FY26), the dividend funded from reserves; capital deployment, not burn — flagged, not gated", "ev": "The Munger gap is wide. 'Profit' is largely unrealised revaluations; operating cash flow is negative (−$24.8m FY26); the dividend is funded from the profits reserve, not cash earnings. Not operating burn (it's capital deployment) → flagged (G2 pressure), not gated. Munger box: Financial fortress (pt 2) → PASS · Gate G2 clear." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 6, "read": "NAV grinds ~8–9%/yr from marks + yield; durable asset classes but not organic compounding; many FY25/26 PE buys held at cost, yet to revalue", "ev": "NAV grinds ~8–9%/yr from marks + yield; durable asset classes but not organic business compounding. Many FY25/26 PE buys held at cost, yet to revalue. Munger box: Runway (pt 1) → PARTIAL." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 4, "read": "19.4% committed-undrawn to deploy; runway exists but incremental returns are fee-dragged and uncertain in a muted exit market", "ev": "19.4% committed-undrawn to deploy; runway exists but incremental returns are fee-dragged and uncertain in a muted exit market. Munger box: Runway (pt 2) → PARTIAL." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 8, "read": "~21% below pre-tax NTA (~19% after-tax); even on a ~10% mark haircut NTA ≈ $1.05 > price — a clear asset-value MoS, but a discount persisted for years, not a clean re-rating setup", "ev": "~21% below pre-tax NTA (~19% after-tax). Even on a conservative ~10% mark haircut, NTA ≈ $1.05 > price. Clear asset-value margin of safety — but a discount that's persisted for years, so not a clean re-rating setup. Reused by Part 3." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 3, "read": "Private-markets demand durable; the LIC wrapper structurally challenged (persistent discounts, ETF competition, out of favour)", "ev": "Private-markets demand durable; the LIC wrapper is structurally challenged (persistent discounts, ETF competition, out of favour)." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 2, "read": "Illiquidity, mark risk, franking/dividend risk, thin trading liquidity, key-manager (WAM) dependence — multiple single points", "ev": "Inverse. Illiquidity, mark risk, franking/dividend risk, thin trading liquidity, key-manager (WAM) dependence — multiple single points of failure." }
+  ],
+  "coreGates": "Gates: none breached — G1 (low leverage, 4% LTV), G2 flagged under pressure but not fired (negative operating cash flow is capital deployment, not burn; the dividend is paid from reserves). Watchlist floor (50) — one point above Screened Out, fitting a vehicle whose asset-value discount is real but whose earnings quality, fee load and wrapper structure all score poorly. Treat 50 as 'legitimate but unexciting,' not 'cheap and compelling.'",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PARTIAL", "where": "Intake", "why": "Clear wrapper (a listed company holding units in ~a dozen Australian private-market funds); opaque, unverifiable look-through marks — where the risk lives." },
+    { "box": "Durable moat", "v": "FAIL", "where": "CORE #1", "why": "No moat; access edge only, eroding vs ETFs." },
+    { "box": "Returns on capital", "v": "PARTIAL", "where": "CORE #2", "why": "8.9% gross, low vol; mediocre net of the fee stack." },
+    { "box": "Management", "v": "PARTIAL", "where": "APEX B", "why": "Strong brand, aligned (Wilson ~4.1%); but external-fee conflict & a discount that's never closed." },
+    { "box": "Financial fortress", "v": "PASS", "where": "CORE #4+#5", "why": "Low leverage (4% LTV), liquid buffer at LIC level." },
+    { "box": "Runway", "v": "PARTIAL", "where": "CORE #6+#7", "why": "Can deploy; returns fee-dragged / uncertain." }
+  ],
+  "invert": [
+    { "t": "Stale marks (the knockout)", "b": "Private holdings are carried at manager fair value; in a frozen PE exit market they exit below carrying value. The NTA you bought 'under' is written down toward — or below — your 93c. The discount was partly illusory. This is the one that actually loses money." },
+    { "t": "Permanent discount / dead money", "b": "The Oct-2025 continuation vote removed the wind-up option that could have forced NTA realisation. You clip a ~6.5% (increasingly unfranked) coupon, net ~1.4%+ in fees, while the capital-return-to-NTA never arrives. Total return quietly bleeds to low single digits." },
+    { "t": "Dividend / franking cut", "b": "Franking is already exhausting (100%→60%, covers only FY26 final + FY27 interim). A flat-to-down FY27 drains the profits reserve. Cut the distribution and the yield prop that holds the price disappears — the discount widens, compounding paths 1 & 2." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 7, "max": 18, "read": "A deep-value / return-of-capital 'Dog': low-growth wrapper, niche share. Discount to tangible value ✔, capital returned via dividend ✔, fortress balance sheet ✔ — but no realisation catalyst. Entry near the 52wk low and ~21% below NTA earns the mid-band, not the top." },
+    { "p": "B · Management & Board (G4)", "score": 9, "max": 16, "read": "Capital allocation (dividend discipline + NAV facility) reasonable. Alignment good — Wilson ~4.1%, directors on register. But a structural conflict: the external manager earns ~1.4% on gross assets regardless of the discount, and 'narrowing the discount' has been the stated focus for years without result. G4 OK — no fraud/restatement." },
+    { "p": "C · Bull / Base / Bear", "score": 4, "max": 6, "read": "Base ($1.02–1.05): marks hold, NTA grinds up ~6–8%/yr, discount compresses modestly. Bull ($1.15–1.18): a catalyst fires — a big exit at/above mark, buyback, or renewed corporate-action pressure closes the discount toward NTA. Bear ($0.80–0.85): a PE holding marks down on a below-value exit; franking/dividend cut; discount persists or widens." }
+  ],
+  "apexTotalNote": "APEX 20/40 — Weak/Adequate border. CORE < 65, so APEX is context only and cannot lift the tier: final conviction stays Watchlist.",
+  "apexCases": {
+    "base": { "fv": "$1.02–1.05", "t": "Marks hold, NTA grinds up ~6–8%/yr, discount compresses modestly. Hinges on portfolio revaluations staying positive." },
+    "bull": { "fv": "$1.15–1.18", "t": "A catalyst fires — a big exit at/above mark, buyback, or renewed corporate-action pressure closes the discount toward NTA." },
+    "bear": { "fv": "$0.80–0.85", "t": "A PE holding marks down on a below-value exit; franking/dividend cut; discount persists or widens." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "$1.17", "pct": "+26%", "driver": "A catalyst fires — big exit at/above mark, buyback, or corporate-action pressure closes the discount to NTA" },
+    { "case": "Base", "fv": "$1.04", "pct": "+12%", "driver": "Marks hold, NTA grinds up ~6–8%/yr, discount compresses modestly" },
+    { "case": "Bear", "fv": "$0.82", "pct": "−11%", "driver": "A PE holding marks down on a below-value exit; franking/dividend cut; discount persists" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 4, "max": 5, "note": "Coherent, anchored to NTA with a mark haircut." },
+    { "m": "M2 · P(+30%) — Q1", "score": 2, "max": 6, "note": "LOW. +30% needs a full NTA re-rate — unprecedented under WAM, no catalyst." },
+    { "m": "M3 · −20% test — Q2", "score": 3, "max": 6, "note": "FAIR. ~37% discount at $0.74 = gift if sentiment, trap if front-running a mark/dividend cut." },
+    { "m": "M4 · Payoff ratio", "score": 3, "max": 5, "note": "Raw ~2.4:1 (bull +26% : bear −11%); EV thinner — the bull rides on an unlikely full re-rate." },
+    { "m": "M5 · Margin of safety / trap", "score": 2, "max": 3, "note": "Discount to haircut-NTA exists, but cheapness is partly justified by structure + fees + illiquidity." }
+  ],
+  "asymFlags": [
+    "Asymmetry Caution (not Build-to-Weakness) — the payoff is positive but modest and catalyst-dependent, M3 isn't a clean GIFT",
+    "No 200WMA confluence — the line is below the lower rungs (flat/falling), so no value + rising-support sweet spot"
+  ],
+  "asymEV": "Raw ~2.4:1 (bull +26% : bear −11%), but EV is thinner — the bull rides on an unlikely full NTA re-rate that has never happened under WAM, and the base (+12%) is modest and catalyst-free. The return driver is the ~6.5% (de-franking) coupon + NAV grind, not a discount close; size it as income/diversification, not a conviction idea.",
+  "ladder": [
+    { "rung": "Now", "price": "$0.925", "val": "~21% disc. to NTA", "vs": "~−7%", "label": "Entry (income)", "tone": "ctx", "note": "Fine for a small yield/diversification starter. Not a conviction size." },
+    { "rung": "−10%", "price": "$0.83", "val": "~29% disc.", "vs": "~−17%", "label": "Accumulate / Watch", "tone": "ctx", "note": "Add only if marks are intact and franking holds; watch if a cut is looming." },
+    { "rung": "−20%", "price": "$0.74", "val": "~37% disc.", "vs": "~−26%", "label": "Deep-Value / Reassess", "tone": "ctx", "note": "High-conviction value only if the drop is sentiment, not a mark/dividend break. Confirm the trigger first." }
+  ],
+  "ladderNote": "The 200WMA is below the lower rungs (flat/falling), so there's no confluence of value + rising technical support — the Munger-patience sweet spot isn't present. The discount is the thesis, and it has never closed under WAM: nibble for the income and asset-class exposure, don't assume the gap to NTA is yours to collect.",
+  "synthesis": "A real ~21% discount to a low-volatility, professionally-run alternatives fund-of-funds (PE 38%, infra 15%, RE 15%, water 11%, ag/debt — +8.9% pa since 2020 at 3.0% std dev) paying ~6.5% — a defensible small income/diversification nibble, not a conviction buy. v3 scores it Watchlist 50 (floor): the discount is real (NTA ~$1.17, haircut-NTA ~$1.05 still above the 93c price) but the quality and structure score poorly — Durable moat FAILs (no moat, just retail access to institutional funds), it's a double-layer fund-of-funds eating the gross return, and the dividend is over-distributed (106% payout, franking cut 100%→60%, paid partly from reserves). APEX 20 and Asymmetry 14 are context only. The knockout: stale private marks written down in a frozen PE exit market erase the apparent discount. The discount has never closed under WAM and the Oct-2025 continuation vote removed the wind-up catalyst — so the return is the coupon + NAV grind, not a re-rate. Nibble for the carry; don't size it like a conviction idea or assume the gap to NTA is yours.",
+  "verify": [
+    { "s": "watch", "t": "November 2026 NTA (not yet published) — confirms whether the de-rate to 93c is front-running a mark change. The whole 'under NTA' case rests on the current NTA being real." },
+    { "s": "watch", "t": "FY26 Annual Report 'Investments at fair value' note — how much of the portfolio is held at cost vs revalued, valuation methodology, any auditor (Pitcher Partners) emphasis on unlisted valuations. The mark-credibility test." },
+    { "s": "watch", "t": "Franking account balance & FY27 outlook — the company flags dividends may go 'partially franked or unfranked'; quantify how long 60% franking lasts and the after-tax yield if it drops." },
+    { "s": "watch", "t": "Full fee stack — the LIC fee (~1.0% + ~0.41% costs) AND the underlying-fund performance fees — the fund-of-funds double layer that erodes net return." },
+    { "s": "watch", "t": "True 200WMA (≥200 weekly closes); discount-closure levers (buyback, DRP-neutralisation, any post-continuation-vote capital-management plan); and average daily turnover (WMA trades thin — exit can be as hard as the underlying)." },
+    { "s": "verified", "t": "At a ~21% discount: price $0.925 vs pre-tax NTA ~$1.17; 6.5% yield (~7.8% grossed-up, 60% franked); FY26 payout 106%, operating cash flow −$24.8m, NPAT $11.2m; portfolio +9.1% FY26, +8.9% pa since 2020 (3.0% std dev); 4% LTV; Wilson ~4.1% (AGM Chair's address / Market Index)." }
+  ],
+  "category": "Alternatives fund-of-funds LIC · income/discount",
+  "coreSub": [
+    "Watchlist 50 — floor",
+    "~21% below NTA ~$1.17",
+    "double-layer fees, opaque marks"
+  ],
+  "apexSub": [
+    "Weak/Adequate 20 — context",
+    "106% payout, de-franking",
+    "no discount-closure catalyst"
+  ],
+  "asymSub": [
+    "Adequate 14 — Asymmetry Caution",
+    "~2.4:1, base +12%",
+    "income carry, not a re-rate"
+  ],
+  "mungerSub": [
+    "1 PASS · 4 PARTIAL · 1 FAIL",
+    "Durable moat FAIL",
+    "fortress PASS (4% LTV)"
+  ]
 }

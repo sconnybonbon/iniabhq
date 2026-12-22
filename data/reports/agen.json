@@ -27,19 +27,141 @@
     "Committed cash only funds to Q3 2027."
   ],
   "whyAsym": [
-    "200WMA ~$7.25 vs ~$9 → ~20% below a falling line; extended vs the 200-day.",
+    "200WMA ~$9 vs price ~$7.25 → ~20% below a falling line; extended vs the 200-day.",
     "−20% reads FAIR, lean cautious — most drops here are dilution/data cracks.",
     "Payoff ~4:1 but lottery-shaped on a ~20%-odds bull; base FV ~$6–9."
   ],
-  "q1": "Moderate — vol + 2027 catalysts make it possible, but it's a bull-case move.",
-  "q2": "FAIR, lean cautious — a fall usually prices a dilution or data crack.",
+  "q1": "Moderate — vol + 2027 catalysts make it possible, but it's a bull-case move (base FV ≈ spot).",
+  "q2": "FAIR, lean cautious — a fall usually prices a dilution or data crack, not a sentiment dip.",
   "knockout": "A Phase-3 miss in MSS colorectal (a checkpoint graveyard) permanently impairs 70–90% of equity.",
   "payoff": "~4:1",
-  "fv": "~$6–9",
+  "fv": "~$6–9 (bull ~$27 / bear ~$2.5)",
   "one": "Real drug signal, speculative equity — the decision is position size, not conviction tier.",
   "ref": 7.3,
-  "fvspine": null,
+  "fvspine": { "bear": 2.5, "base": 7, "bull": 27 },
   "ts": 20261203,
   "entry": "caution",
-  "entryPrice": "— (speculative option)"
+  "entryPrice": "speculative option — size, don't chase",
+  "conviction": "SCREENED OUT",
+  "flags": [
+    { "t": "Screened Out — G2 earnings-quality gate fired", "c": "neutral" },
+    { "t": "HEDGE / option, not a CORE holding — size, don't tier", "c": "neutral" },
+    { "t": "Fragile-to-Weakness — most −20%s were dilution/data cracks", "c": "neutral" }
+  ],
+  "coreNote": "G2 gate fired · Screened Out (31)",
+  "apexNote": "Weak — context only",
+  "asymNote": "Adequate — Asymmetry Caution / Fragile-to-Weakness",
+  "munger": {
+    "pass": 0,
+    "partial": 4,
+    "fail": 2,
+    "note": "No PASS — Returns on Capital and Financial Fortress FAIL (negative real returns, financing-dependent, GAAP profit non-cash-flattered); the rest PARTIAL, contingent on a Phase-3 outcome. On business quality and price, it screens out."
+  },
+  "mktCap": "$330.3M (EV ~$243M cash-adj)",
+  "netDebt": "net cash $86.9M, but committed runway only to Q3 2027; funded by dilution + asset sales",
+  "circle": "EDGE → OUTSIDE",
+  "tech": {
+    "price": "$7.25–7.30",
+    "wma": "~$9",
+    "band": "estimate · LOW",
+    "position": "~20% below",
+    "slope": "Falling",
+    "method": "Estimated off the 5Y chart (T1 #3); no 200 weekly closes",
+    "conf": "LOW",
+    "t2": "Price ~20–30% below a still-falling 200-week line (~$9), yet ~68% above a rising 200-day (~$4.3), RSI low-70s (overbought). A violent multi-year washout (−88% from the high) then a sharp ~170% relief rally off the $2.71 low on financing relief + data flow. Long-term line overhead and declining; medium-term trend turned up hard and now extended.",
+    "t3": "The chart does not corroborate a durable value base — it corroborates a high-beta (1.52) speculative instrument bouncing off capitulation on narrative, not a fundamental re-rating anchored in cash flows. Price is not even cheap vs the long line while being overbought vs the short one.",
+    "vendor": "200WMA ~$9 estimated off the 5Y chart (LOW) — [to verify] with ≥200 weekly closes + the reverse-split ratio/date. 200-day ~$4.3 (rising, price ~+68% above); 52-wk range $2.71–$10.31."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 5, "read": "Differentiated Fc-enhanced CTLA-4+PD-1 + IP = a contingent cornered resource if approved; today no commercial moat, no switching/scale/network; direction unproven", "ev": "Differentiated Fc-enhanced CTLA-4+PD-1 + IP = a contingent cornered resource if approved; today no commercial moat, no switching/scale/network. Direction unproven. Munger box: Durable moat → PARTIAL." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 2, "read": "Underlying returns deeply negative; normalised income −$21.8M TTM; GAAP returns a non-cash mirage — value-destructive on a cash basis", "ev": "Underlying returns deeply negative; normalised income −$21.8M TTM. GAAP returns are a non-cash mirage. Value-destructive on a cash basis. Munger box: Returns on capital → FAIL." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 3, "read": "66% GAAP gross margin is non-cash-royalty optics; real product rev ($17M) is non-promotional, variable country pricing — no demonstrated pricing power", "ev": "66% GAAP gross margin is non-cash-royalty optics; real product rev ($17M) is non-promotional, variable country pricing — no demonstrated pricing power." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 4, "read": "Net cash, but committed runway only to Q3 2027; 'to 2031' needs ~$255M warrants exercised; monetised-royalty liability offsets cash — financing-dependent, not a fortress (G1 watch)", "ev": "Net cash, but committed runway only to Q3 2027; 'to 2031' needs ~$255M warrants exercised (milestone- & price-dependent). Monetised-royalty liability offsets cash. Financing-dependent, not a fortress. No G1 breach (not going-concern). Munger box: Financial fortress (pt 1) → FAIL." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 2, "read": "The EBITDA interrogation — FCF deeply negative, ~83% of revenue non-cash; the EBITDA→NPAT→FCF gap enormous; burn funded by dilution. G2 FIRES", "ev": "The EBITDA interrogation. FCF deeply negative; ~83% of revenue non-cash; the EBITDA→NPAT→FCF gap is enormous (one-time Zydus gain, warrant remeasurements, zero-cash royalties). Burn funded by dilution, not high-ROIC reinvestment. G2 fires — caps the tier at Watchlist (the raw 31 already screens out). Munger box: Financial fortress (pt 2) → FAIL." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 4, "read": "Product rev $0→$17M real but tiny/early; reported royalty revenue eroding ($29.1→$28.1→$25.5M) as the monetised stream winds down; real growth is future optionality", "ev": "Product rev $0→$17M is real but tiny/early; reported royalty revenue is eroding ($29.1→$28.1→$25.5M across 2026 qtrs) as the monetised stream winds down. Real growth is future optionality (HEDGE). Munger box: Runway (pt 1) → PARTIAL." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 3, "read": "Large TAM to redeploy into, but realised incremental return on reinvested capital is negative (clinical burn); long runway, low current return", "ev": "Large TAM to redeploy into, but realised incremental return on reinvested capital is negative (clinical burn). Long runway, low current return. Munger box: Runway (pt 2) → PARTIAL." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 4, "read": "No owner earnings to anchor — intrinsic value is a binary option; at ~$243M cash-adj EV the market already prices meaningful pipeline success; no conservative margin of safety", "ev": "No owner earnings to anchor — intrinsic value is a binary option. At ~$243M cash-adj EV the market already prices meaningful pipeline success (not zero). Analyst targets wildly split ($14.50 vs $27). No conservative margin of safety; you pay ~fair value for a wide distribution. Reused by Part 3." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 3, "read": "Durable, growing IO end-market; MSS colon a genuine 20-yr unmet need (~38k US pts/yr); but brutal competitive structure and MSS CRC a historical graveyard", "ev": "Durable, growing IO end-market; MSS colon a genuine 20-yr unmet need (~38k US pts/yr). But brutal competitive structure (BMS/Merck IO, CTLA-4/PD-1 crowd) and MSS CRC is a historical graveyard." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 1, "read": "Multiple single points of failure: binary Phase 3, FDA/EMA accelerated-path risk, chronic dilution, founder dual/triple-hat + interim CFO, Q3-2027 funding cliff — highly fragile", "ev": "Multiple single points of failure: binary Phase 3, FDA/EMA accelerated-path risk, chronic dilution, founder dual/triple-hat + interim CFO, Q3-2027 funding cliff, single-asset concentration. Highly fragile." }
+  ],
+  "coreGates": "Gate: G2 earnings-quality FIRED — ~83% of revenue is non-cash royalty the company says 'does not generate cash', FCF deeply negative, burn funded by dilution. G2 caps the tier at Watchlist; the raw score (31) independently screens it out, so the quality problem is belt-and-suspenders. The engine working as designed: a pre-approval, dilution-financed single-asset biotech is a categorically different animal whose value is parked in HEDGE.",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PARTIAL", "where": "Intake", "why": "Explainable as a sentence ('a drug that works in Phase 3 or doesn't'), but valuing it means handicapping a binary years out — edge of a sensible circle, arguably outside." },
+    { "box": "Durable moat", "v": "PARTIAL", "where": "CORE #1", "why": "Contingent cornered resource (novel Fc-enhanced MOA + IP) only if approved; no realised competitive advantage today." },
+    { "box": "Returns on capital", "v": "FAIL", "where": "CORE #2", "why": "Negative real returns; GAAP returns are non-cash. Capital destroyed and re-raised repeatedly." },
+    { "box": "Management", "v": "PARTIAL", "where": "APEX B", "why": "Kept the drug alive & funded creatively, but survival-mode dilution, founder Chairman/CEO/interim-CFO concentration, affiliate overlap. No fraud (SEC closed, class action dismissed)." },
+    { "box": "Financial fortress", "v": "FAIL", "where": "CORE #4+#5", "why": "Financing-dependent; $18.7M cash in June before a July rescue; GAAP profit is non-cash-flattered. Not a fortress." },
+    { "box": "Runway", "v": "PARTIAL", "where": "CORE #6+#7", "why": "Enormous TAM (>$7B US neoadjuvant MSS colon), but realised reinvestment returns negative; runway is optionality, not compounding." }
+  ],
+  "invert": [
+    { "t": "Phase 3 miss in MSS CRC (knockout)", "b": "ROBBIN (neoadjuvant, registrational) and/or BATTMAN (late-line) fail or underwhelm. MSS/pMMR colorectal is where checkpoint combos have repeatedly died. A negative EFS/pCR read removes the entire reason the equity exists — permanent impairment of ~70–90% of market cap. The definitive ROBBIN EFS readout is years out; the Q4-2027 interim pCR only partially de-risks it." },
+    { "t": "Dilution grind-down (slow knockout)", "b": "Committed cash funds only to Q3 2027. 'To 2031' requires ~$255M of milestone warrants exercised — contingent on hitting enrollment milestones AND the stock staying above strikes. If milestones slip or price falls, equity is raised at low prices. Shares already went 14M → 44M+ in four years; the scientist can be right and the shareholder still ruined." },
+    { "t": "Regulatory / governance break", "b": "FDA/EMA decline to accept early-access & single-arm data for accelerated approval / CMA, pushing approval out and demanding more capital; or Armenia-only authorisation proves commercially immaterial. Compounded by key-person concentration — founder is Chairman + CEO + interim CFO, no permanent finance chief, Lead Director died Nov 2026, affiliate (MiNK) board overlap." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 5, "max": 18, "read": "Question Mark (high end-market growth, ~zero relative share). The QM bar scores well only when CORE evidences a credible Star path; CORE shows the opposite (weak power, eroding reported revenue, negative reinvestment return). Star path not evidenced by fundamentals (only by HEDGE optionality). Entry: stock up ~170%, RSI low-70s → Entry Range Not Met." },
+    { "p": "B · Management & Board (G4)", "score": 6, "max": 16, "read": "Capital allocation = survival mode (chronic dilution, sold Emeryville/Berkeley plants to Zydus, monetised royalties) ~2/5. Alignment: founder skin-in-game but control concentration ~2/4. Board: weak independence, affiliate (MiNK) overlap, vacancy, no permanent CFO ~1.5/4. Delivery: poor 30-yr shareholder record, −88% from highs ~1/3. G4 clear — SEC investigation concluded May 2026 (no action), class action dismissed Mar 2026 (under appeal); no fraud/restatement." },
+    { "p": "C · Bull / Base / Bear", "score": 3, "max": 6, "read": "Base (FV ~$6–9): milestone-funded capital carries ROBBIN into enrollment; stock range-trades on the data-vs-dilution tug. Bull (FV ~$25–30): strong Q4-27 interim pCR, US accelerated approval / EU CMA advance, warrants fund to 2031 non-dilutively; re-rate. Bear (FV ~$2–3): MSS Phase 3 disappoints or FDA rejects early-access data; forced dilution below strikes." }
+  ],
+  "apexTotalNote": "APEX 14/40 — Weak (<22). CORE < 65, so final tier = CORE tier = Screened Out; APEX context only. Entry Range Not Met carried forward.",
+  "apexCases": {
+    "base": { "fv": "~$6–9", "t": "Milestone-funded capital carries ROBBIN into enrollment; stock range-trades on the data-vs-dilution tug." },
+    "bull": { "fv": "~$25–30", "t": "Strong Q4-27 interim pCR, US accelerated approval / EU CMA advance, warrants fund to 2031 non-dilutively; re-rate." },
+    "bear": { "fv": "~$2–3", "t": "MSS Phase 3 disappoints or FDA rejects early-access data; forced dilution below strikes." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "$27", "pct": "+270%", "driver": "Strong Q4-27 interim pCR, US/EU accelerated approval, warrants fund to 2031 non-dilutively" },
+    { "case": "Base", "fv": "$7", "pct": "≈0%", "driver": "Milestone-funded capital carries ROBBIN into enrollment; range-trades on data-vs-dilution" },
+    { "case": "Bear", "fv": "$2.5", "pct": "−66%", "driver": "MSS Phase 3 disappoints or FDA rejects early-access data; forced dilution below strikes" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 3, "max": 5, "note": "Real bull/base/bear numbers present, but the anchor is a binary option, not owner earnings — base FV ≈ 'current price' with wide error bars. Semi-circular." },
+    { "m": "M2 · P(+30%) — Q1", "score": 3, "max": 6, "note": "Moderate. Base FV doesn't imply +30%; it needs a bull catalyst. But vol + the 2027 catalyst calendar make +30% genuinely possible. A fat-tailed coin-flip, not a base case — and much good news is already priced." },
+    { "m": "M3 · −20% test — Q2", "score": 3, "max": 6, "note": "FAIR (lean cautious). At $5.80 nothing in the cash economics changes. A 20% drop here is as likely a dilution/data crack as a sentiment dip — at AGEN, usually the former. Option intact, but no clean gift." },
+    { "m": "M4 · Payoff ratio", "score": 3, "max": 5, "note": "Raw bull:bear ≈ 4.2:1. Probability-weighted (bull ~20% / base ~45% / bear ~35%) EV ≈ $9.4 vs $7.25 — modestly positive only if you credit ≥20% to the bull. A gorgeous ratio hanging off a low-odds bull is a lottery ticket." },
+    { "m": "M5 · Margin of safety / trap", "score": 1, "max": 3, "note": "Conservative FV (cash + royalty residual + MiNK stake + minimal pipeline credit) ≈ $3–5 — below spot. No MoS; you're paying option premium that decays via dilution/time." }
+  ],
+  "asymFlags": [
+    "Asymmetry Caution — payoff rides on a low-odds bull; EV barely positive and assumption-sensitive",
+    "Fragile-to-Weakness — many historical −20%s were dilution/regulatory cracks; do not plan to average down blindly",
+    "Entry Range Not Met — extended above a rising 200-day, below a falling 200-week, RSI low-70s"
+  ],
+  "asymEV": "Raw bull:bear ≈ 4.2:1, but probability-weighted (bull ~20% / base ~45% / bear ~35%) EV ≈ $9.4 vs $7.25 — modestly positive only if you credit ≥20% to the bull. A gorgeous ratio hanging off a low-odds bull is a lottery ticket; conservative FV (~$3–5) sits below spot, so there's no margin of safety — you pay option premium that decays via dilution/time.",
+  "ladder": [
+    { "rung": "Now", "price": "$7.25", "val": "EV ~$243M; NM on cash flow", "vs": "~20% below", "label": "Entry Range Not Met", "tone": "ctx", "note": "Extended near-term; no fundamental MoS. Patience > chasing." },
+    { "rung": "−10%", "price": "$6.53", "val": "EV ~$210M; still a premium to conservative FV", "vs": "~27% below", "label": "Watch", "tone": "ctx", "note": "Not yet accumulation — still above any conservative anchor." },
+    { "rung": "−20%", "price": "$5.80", "val": "EV ~$178M; closer to, still above, conservative FV", "vs": "~36% below", "label": "Reassess", "tone": "ctx", "note": "Check the trigger first (sentiment vs dilution/data). Guilty-until-proven-innocent at AGEN." }
+  ],
+  "ladderNote": "The confluence to watch is a deeper pullback toward the ~$4.0–4.5 zone, where price would meet the rising 200-day line and approach a conservative sum-of-parts floor — only if the pipeline thesis is intact. That's where a speculatively-sized option becomes interesting on reward-to-risk. Buying the current overbought bounce against a falling 200-week line is the opposite of patience.",
+  "synthesis": "AGEN is not a business you can value on owner earnings — it's a leveraged option on BOT+BAL succeeding in MSS colorectal cancer (a checkpoint graveyard), kept alive by serial dilution and asset sales, wearing a GAAP-profit costume stitched almost entirely from non-cash royalty revenue: $82.7M of $99.7M nine-month revenue is royalty the company itself says 'does not generate cash' (real product revenue only $17.0M; normalised income ≈ −$21.8M TTM). CORE 31 — Screened Out on the raw score, and the G2 earnings-quality gate fires independently. Munger boxes 0 PASS / 4 PARTIAL / 2 FAIL; APEX 14 Weak; Asymmetry 13 Adequate but a lottery ticket (raw 4:1 riding on a ~20%-odds bull, conservative FV ~$3–5 below spot). The committee doesn't screen it out because the science is bad — the neoadjuvant signal is real — but because this engine scores business quality & price, and here both the quality and the margin of safety are absent. The decision is position size on a speculative option (sized off the ~66% bear loss, ideally near the rising 200-day on a thesis-intact pullback), not a conviction tier. The knockout: a Phase-3 miss in MSS CRC permanently impairs 70–90% of the equity.",
+  "verify": [
+    { "s": "watch", "t": "Real cash burn / free cash flow (not GAAP operating income) and the true recurring opex run-rate — sits on the G2 gate and CORE #5. Reconcile the '$50M framework' vs $51.8M of Q1 cash payments." },
+    { "s": "watch", "t": "Monetised-royalty liability + warrant/derivative liabilities (30 Sep 10-Q) — true EV likely exceeds market cap, making valuation worse than the cash-adjusted $243M." },
+    { "s": "watch", "t": "Exact share count + warrant/option overhang + strike prices & milestone triggers — the dilution-cliff math and whether the '$255M to 2031' is realistically in-the-money." },
+    { "s": "watch", "t": "200-week MA exact value (≥200 weekly closes / Barchart) + the reverse-split ratio/date — ~$9 is estimated at LOW confidence; the whole Technical overlay rests on it." },
+    { "s": "watch", "t": "Regulatory status/timing — US accelerated-approval submission & EU CMA for BOT+BAL; FDA's posture on early-access/single-arm data. The near-to-mid-term catalyst most able to re-rate or break the thesis." },
+    { "s": "watch", "t": "ROBBIN vs BATTMAN design detail; sum-of-parts inputs (MiNK/INKT stake, SaponiQx, Zydus contingent up to $50M) for the conservative FV floor; analyst-target reconciliation ($27 chart vs ~$14.50 consensus)." },
+    { "s": "verified", "t": "9M 2026: revenue $99.7M of which $82.7M non-cash royalty (company says 'does not generate cash'), real product rev $17.0M; normalised income ≈ −$21.8M TTM; cash+ST $86.9M (30 Sep, up from $18.7M 30 Jun); shares 14M→44M+ in 4yrs; SEC investigation closed May 2026 (no action) (company Q1/Q3 2026 releases)." }
+  ],
+  "category": "Clinical-stage immuno-oncology · binary option",
+  "coreSub": [
+    "Screened Out 31 — G2 gate fired",
+    "83% of revenue non-cash royalty",
+    "burns ~$50M+/yr, dilution-financed"
+  ],
+  "apexSub": [
+    "Weak 14 — context only",
+    "survival-mode dilution",
+    "Entry Range Not Met"
+  ],
+  "asymSub": [
+    "Adequate 13 — lottery-shaped",
+    "raw 4:1 on a ~20%-odds bull",
+    "conservative FV below spot"
+  ],
+  "mungerSub": [
+    "0 PASS · 4 PARTIAL · 2 FAIL",
+    "Returns + Fortress FAIL",
+    "science real, equity speculative"
+  ]
 }

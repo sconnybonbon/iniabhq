@@ -12,9 +12,9 @@
   "core": 54,
   "apex": 23,
   "asym": 11,
-  "wma": null,
+  "wma": 17,
   "slope": "rising",
-  "conf": "EST",
+  "conf": "LOW",
   "thesis": "A Cohen & Steers global-infrastructure portfolio in a well-run LIC wrapper — but the historic ~14% NTA discount has closed, so there is no margin of safety at today's price.",
   "whyCore": [
     "LIC engine-fit: NTA, not operating metrics. Price $2.67 ≈ pre-tax NTA ~$2.70.",
@@ -27,21 +27,139 @@
     "No G4 governance issues."
   ],
   "whyAsym": [
-    "ASYMMETRY 11/25 Weak — income-skewed, not asymmetric.",
+    "ASYMMETRY 11/25 Weak — income-skewed, not asymmetric (~1.1:1).",
     "Risks: discount re-widening, higher-for-longer de-rating utilities, AUD strength on the unhedged book.",
     "Asymmetry Caution · Entry Range Not Met."
   ],
-  "q1": "Low–Moderate — priced at NTA with no live catalyst.",
-  "q2": "FAIR — a pullback that re-opens the discount is the opportunity.",
-  "knockout": "Prolonged higher rates de-rate the infrastructure holdings and the NTA itself falls.",
-  "payoff": "—",
-  "fv": "~$2.70 (NTA)",
+  "q1": "Low–Moderate — priced at NTA with no live catalyst; +30% (~$3.47) needs a ~30% portfolio rally or an unsustainable premium to NTA.",
+  "q2": "FAIR — a pullback that re-opens the discount is the opportunity; but a LIC price fall usually comes with an NTA fall, so a gift only if it's discount-driven, not an NTA collapse.",
+  "knockout": "No single path permanently impairs a diversified liquid fund — the closest is a multi-year higher-for-longer rate regime de-rating leveraged utilities while the 1.2% fee compounds against you, plus an AUD recovery eroding the ~85% unhedged offshore book.",
+  "payoff": "~1.1:1",
+  "fv": "~$2.75 (≈NTA; bull $3.20 / bear $2.15)",
   "one": "A quality income vehicle bought at full price — wait for the discount to re-open.",
   "ref": 2.67,
-  "fvspine": {
-    "base": 2.7
-  },
+  "fvspine": { "bear": 2.15, "base": 2.75, "bull": 3.20 },
   "ts": 20261203,
   "entry": "patient",
-  "entryPrice": "wait for discount to ~$2.70"
+  "entryPrice": "wait for a discount to NTA (below ~$2.70)",
+  "conviction": "WATCHLIST",
+  "flags": [
+    { "t": "Engine-fit: value on NTA (LIC) — intrinsic value ≈ NTA", "c": "neutral" },
+    { "t": "Entry Range Not Met — at NTA, near the 52-wk high", "c": "neutral" },
+    { "t": "Asymmetry Caution — income-skewed, ~1.1:1 payoff", "c": "neutral" }
+  ],
+  "coreNote": "no gate · Watchlist (NTA lens)",
+  "apexNote": "Adequate — can't promote; Entry Range Not Met",
+  "asymNote": "Weak — Asymmetry Caution, income-skewed",
+  "munger": {
+    "pass": 3,
+    "partial": 2,
+    "fail": 1,
+    "note": "Durable moat FAILs — the 'edge' is franking + manager access, not a Helmer power; switching cost ≈ 0. Management and fortress PASS, but trivially so for a fund. The quality is real and beside the point when you pay full NTA."
+  },
+  "mktCap": "LIC (closed-end fund)",
+  "netDebt": "None — no debt, fully liquid marketable assets",
+  "circle": "IN",
+  "tech": {
+    "price": "$2.67",
+    "wma": "~$2.28",
+    "band": "estimate · LOW",
+    "position": "~+17% above",
+    "slope": "Gently rising",
+    "method": "Eyeballed from the 4yr range + annual closes (T1 #3)",
+    "conf": "LOW",
+    "t2": "Price ~+17% above an estimated ~$2.28 200-week line, gently rising — extended, near the 52-wk high. But for a LIC the 200WMA is a weak tool: the premium/discount to NTA is the real patience gauge, and it currently reads ≈ 0.",
+    "t3": "Chart and fundamentals agree — both say fully valued, not cheap. No divergence to exploit. The technical simply confirms the NTA read; the discount that was the opportunity has closed.",
+    "vendor": "200WMA ~$2.28 eyeballed from the 4-year range + annual closes (LOW) — [to verify] with ≥200 weekly closes. The real LIC gauge is price vs NTA: ≈ 0 (at NTA) vs a ~−14% discount era in 2024–early-2025."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 5, "read": "Weak intrinsic moat — the 'powers' are Argo brand + Cohen & Steers access + the franking/LIC structure (a tax feature, not a Helmer moat); switching cost ≈ 0", "ev": "Weak intrinsic moat. The 'powers': Argo brand + Cohen & Steers access + the franking/LIC structure (a tax feature, not a Helmer moat). One weak–clear power, stable. Switching cost ≈ 0 — sell any day. Munger box: Durable moat → FAIL." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 5, "read": "N/A for a pass-through fund — ROE 7.9% just is the portfolio return ≈ cost of equity; no capital redeployed at high incremental returns", "ev": "N/A for a pass-through fund. ROE 7.9% just is the portfolio return ≈ cost of equity. No capital redeployed at high incremental returns. Munger box: Returns on capital → PARTIAL." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 5, "read": "No customer pricing power; 'margin' = portfolio return − 1.2% fee; the no-performance-fee, scaling-down fee is pro-holder", "ev": "No customer pricing power. 'Margin' = portfolio return − 1.2% fee. The no-performance-fee, scaling-down fee is pro-holder (= less manager pricing power, good for you)." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 11, "read": "No debt, net cash, assets fully liquid & marketable — a fortress, but trivially so for a fund (free points)", "ev": "No debt, net cash, assets fully liquid & marketable. A fortress — but trivially so for a fund; free points, don't let them flatter the thesis. Munger box: Financial fortress (pt 1) → PASS · Gate G1 clear." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 6, "read": "'Earnings' = investment income + mark-to-market gains → volatile; dividends paid ($17.0m) > received ($14.5m), topped up from reserves; mild coverage caveat", "ev": "'Earnings' = investment income + mark-to-market gains → inherently volatile. Dividends paid ($17.0m) > received ($14.5m): the distribution is topped up from realised gains/reserve. Sustainable in normal markets; mild coverage caveat. No burn → no gate. Munger box: Financial fortress (pt 2) → PASS · Gate G2 clear." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 6, "read": "Grows via portfolio appreciation + capital raises — market beta + alpha, not a compounder; but no melting ice cube (durable asset-class tailwinds)", "ev": "Grows via portfolio appreciation + capital raises. Not a compounder — market beta + alpha. But no melting ice cube: the asset class has durable secular tailwinds (electrification, AI power, gas, rail). Munger box: Runway (pt 1) → PARTIAL." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 4, "read": "A LIC returns most income as dividends; little internal high-return reinvestment — fine for an income vehicle, no compounding flywheel", "ev": "A LIC returns most income as dividends; little internal high-return reinvestment. Fine for an income vehicle, but no compounding flywheel. Munger box: Runway (pt 2) → PARTIAL." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 5, "read": "The crux — fair value = NTA. Price $2.67 ≈ pre-tax NTA ~$2.70 → fairly valued, zero margin of safety; the historic discount cushion has closed", "ev": "The crux. Fair value = NTA. Price $2.67 ≈ pre-tax NTA ~$2.70 → fairly valued, zero margin of safety. The historic discount cushion has closed. Any upside must come from the portfolio itself rising. Base FV anchor ~$2.75 (≈NTA) · reused by Part 3." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 4, "read": "Underlying asset class attractive & durable (electrification, AI/data-centre power, gas, rail) — but that's the asset class, available via cheaper vehicles, not ALI-specific", "ev": "Underlying asset class is attractive & durable — electrification, AI/data-centre power, gas, rail, supply-chain rebuild. But that's the asset class, available via many cheaper vehicles, not ALI-specific." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 3, "read": "Diversified, liquid, no debt → no permanent-impairment knockout; risks are rate-sensitivity, unhedged FX and premium/discount swings — painful, not fatal", "ev": "Diversified, liquid, no debt → no permanent-impairment knockout. Risks are rate-sensitivity, unhedged FX, and premium/discount swings — painful, not fatal." }
+  ],
+  "coreGates": "Gates: none breached — G1 (no debt, fortress) and G2 (no burn) trivially clear for a fund. Watchlist on score (54), but the 54 overstates it: #4 (11/12) and #9 (4/5) are 'free' structural points any LIC earns. Strip them and the ALI-specific quality is thin — a fair vehicle, fairly priced. Weight the NTA panel, not the 54.",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PASS", "where": "Intake", "why": "A listed basket of infra stocks — maximally understandable. Circle: IN." },
+    { "box": "Durable moat", "v": "FAIL", "where": "CORE #1", "why": "No real business moat; the 'edge' is franking + manager access, not a Helmer power. Switching cost ≈ 0." },
+    { "box": "Returns on capital", "v": "PARTIAL", "where": "CORE #2", "why": "ROE ≈ portfolio return ≈ cost of equity. Not value-creative compounding." },
+    { "box": "Management", "v": "PASS", "where": "APEX B", "why": "Argo + Cohen & Steers; disciplined (raises at NTA, no perf fee), beats its benchmark." },
+    { "box": "Financial fortress", "v": "PASS", "where": "CORE #4+#5", "why": "No debt, liquid assets — but trivially true for a fund." },
+    { "box": "Runway", "v": "PARTIAL", "where": "CORE #6+#7", "why": "Asset-class tailwinds are real; internal reinvestment runway is limited (an income vehicle)." }
+  ],
+  "invert": [
+    { "t": "Buy at/above NTA, the discount re-widens", "b": "LICs can and do drift to persistent 10–15% discounts. Pay ~100c on the dollar today and a structural re-rating to a 12% discount is an instant ~12% price hit even if the portfolio is flat. Not permanent if you hold to NTA, but a real, open-ended drag with no offsetting upside — you forfeited the entry discount." },
+    { "t": "Higher-for-longer rates de-rate utilities for years", "b": "Electric/water/gas utilities dominate the universe and carry high debt. A multi-year rising/elevated-yield regime stagnates or shrinks NTA while the 1.2% fee compounds against you — the closest thing to genuine capital erosion." },
+    { "t": "AUD recovery on an unhedged, ~85% offshore book", "b": "61.5% US + ~24% other offshore, fully unhedged. A strong AUD rally shrinks the A$ value of the portfolio independent of how the underlying assets perform — a currency loss layered on top of everything else." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 7, "max": 18, "read": "Mature income vehicle (Cash-Cow-ish). Near the 52-wk high and at NTA → Entry Range Not Met. The entry discount that was the opportunity 18 months ago has closed." },
+    { "p": "B · Management & Board (G4)", "score": 12, "max": 16, "read": "Argo + Cohen & Steers; disciplined and shareholder-friendly — raise capital only at/near NTA (June SPP at ~NTA), no performance fee, steadily growing franked dividend (8.0→10.0c). Beats its benchmark over 1/3/5/7yr (1yr +7.9% vs +5.2% before fees). Alignment soft (modest director holdings, retail-heavy register; parent Argo ~6.9%). G4 clear — no material flags." },
+    { "p": "C · Bull / Base / Bear", "score": 4, "max": 6, "read": "Base ($2.75): trades around NTA, total return ≈ asset-class return − 1.2% fee + ~5.7% grossed-up franked yield. Bull ($3.20): rate cuts + AI/data-centre power demand re-rate utilities & midstream, portfolio compounds low-double-digits, NTA → ~$3.20. Bear ($2.15): higher-for-longer yields de-rate leveraged utilities, AUD strengthens, discount re-opens, NTA stalls sub-$2.40." }
+  ],
+  "apexTotalNote": "APEX 23/40 — Adequate (22–29). CORE 54 < 65, so APEX cannot promote: final tier stays Watchlist, Entry Range Not Met carried forward. Pillar B is the genuine strength; Pillar A is capped because you're at NTA near the high.",
+  "apexCases": {
+    "base": { "fv": "$2.75", "t": "Trades around NTA; total return ≈ asset-class return − 1.2% fee + ~5.7% grossed-up franked yield; NTA → ~$2.80." },
+    "bull": { "fv": "$3.20", "t": "Rate cuts + AI/data-centre power demand re-rate utilities & midstream; portfolio compounds low-double-digits; NTA → ~$3.20." },
+    "bear": { "fv": "$2.15", "t": "Higher-for-longer yields de-rate leveraged utilities; AUD strengthens; discount to NTA re-opens; NTA stalls sub-$2.40." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "$3.20", "pct": "+20%", "driver": "Rate cuts + AI power demand re-rate utilities & midstream; portfolio compounds low-double-digits" },
+    { "case": "Base", "fv": "$2.75", "pct": "+3%", "driver": "Trades around NTA; asset-class return − fee + ~5.7% grossed-up franked yield" },
+    { "case": "Bear", "fv": "$2.15", "pct": "−19%", "driver": "Higher-for-longer de-rates utilities; AUD strengthens; discount re-opens; NTA stalls" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 3, "max": 5, "note": "Base is rock-solid (NTA is observable); bull/bear are macro-dependent (rates, AUD) → thin." },
+    { "m": "M2 · P(+30%) — Q1", "score": 2, "max": 6, "note": "LOW. Needs ~$3.47: a ~30% portfolio rally or an unsustainable NTA premium. No idiosyncratic catalyst." },
+    { "m": "M3 · −20% test — Q2", "score": 3, "max": 6, "note": "FAIR. A LIC price drop usually comes with an NTA drop. GIFT only if it's a discount-re-widening, not an NTA collapse." },
+    { "m": "M4 · Payoff ratio", "score": 2, "max": 5, "note": "~1.1:1 — symmetric. EV barely positive, and only via the franked yield, not capital gain. Not an asymmetric bet." },
+    { "m": "M5 · Margin of safety / trap", "score": 1, "max": 3, "note": "MoS ≈ zero at NTA. Not a trap (not cheap-because-broken) — simply fully priced." }
+  ],
+  "asymFlags": [
+    "Asymmetry Caution — quality & defensiveness already in the price; the payoff from here is thin",
+    "Entry Range Not Met — at NTA near the 52-wk high; an income/defensive sleeve, not an asymmetric opportunity"
+  ],
+  "asymEV": "A symmetric ~1.1:1 payoff on a defensive instrument that mean-reverts to NTA means the edge is not in the capital-gain distribution — it's the ~5.7% grossed-up franked income plus whatever the asset class compounds. Treat ALI as an income/defensive sleeve, not an asymmetric opportunity.",
+  "ladder": [
+    { "rung": "Now", "price": "$2.67", "val": "≈ pre-tax NTA ($2.70)", "vs": "~+17%", "label": "Entry Range Not Met", "tone": "ctx", "note": "Full value, near the 52-wk high. Own it for income, not for a bargain." },
+    { "rung": "−10%", "price": "$2.40", "val": "~11% discount if NTA holds ~$2.70", "vs": "~+5%", "label": "Accumulation / Watch", "tone": "ctx", "note": "Interesting only if the fall is discount-driven; if NTA also fell, this is just fair." },
+    { "rung": "−20%", "price": "$2.14", "val": "~21% discount if NTA held (~10% if NTA de-rated)", "vs": "≈ at 200WMA", "label": "Deep-Value / Reassess", "tone": "ctx", "note": "Munger-patience zone — price near the rising line and a real discount to NTA — only if the trigger is sentiment, not an NTA collapse." }
+  ],
+  "ladderNote": "The −20% rung is where the fundamental-value + technical-support confluence would make it genuinely interesting — price near the rising 200WMA and a real discount to NTA — provided the NTA hasn't fallen with the price. This is a name to accumulate on weakness (a discount to NTA), not to chase at NTA near its high.",
+  "synthesis": "A well-run, franked, defensive wrapper around a Cohen & Steers global-infrastructure portfolio — but priced at NTA, so there's no margin of safety to exploit today. The engine-fit matters: ALI is a LIC (closed-end fund), so intrinsic value ≈ NTA and the only durable edge is buying at a discount — and the double-digit discount of 2024–early-2025 has closed to ≈ 0. CORE 54 is Watchlist but quietly inflated by 'free' structural points (no debt; an attractive asset class) that any LIC earns; the ALI-specific quality is thin. Durable-moat FAILs (the edge is franking + manager access, not a Helmer power). APEX 23 (Pillar B genuinely strong — disciplined, raises at NTA, no perf fee, beats its benchmark) and Asymmetry 11 (Weak — ~1.1:1, symmetric) are context only. The return driver here is the ~5.7% grossed-up franked yield + modest NTA growth, not an asymmetric capital-gain bet. A quality income vehicle bought at full price: wait for the discount to re-open.",
+  "verify": [
+    { "s": "watch", "t": "Current pre- and post-tax NTA (latest weekly/November) — the entire valuation verdict pivots on the exact price-vs-NTA gap; the company publishes a weekly NTA." },
+    { "s": "watch", "t": "True 200-week moving average (≥200 weekly closes or a plotted line) — ~$2.28 is eyeballed (LOW confidence)." },
+    { "s": "watch", "t": "NTA per share FY2021–FY2024 — Market Index figures conflict slightly with company figures; company monthly NTA history would plot the discount chart precisely." },
+    { "s": "watch", "t": "Dividend coverage detail — FY26 look-through dividends received ~$14.5m vs ~$17.0m paid; the profit reserve & franking account balance determine how durable the 10c franked dividend is in a down market." },
+    { "s": "watch", "t": "Top portfolio holdings & subsector weights, and the net (after-fee) vs benchmark track record — confirms the utilities/midstream rate-sensitivity and what actually reaches shareholders." },
+    { "s": "verified", "t": "At NTA: price $2.67 vs pre-tax NTA ~$2.70 (≈ 0, vs +0.8% premium 30 Sep); after-tax NTA $2.59 (Oct); ~5.7% grossed-up franked yield; 1.2% mgmt fee / no perf fee; no debt; beats benchmark 1/3/5/7yr before fees (company AGM pack / October NTA update)." }
+  ],
+  "category": "Global-infrastructure LIC · income/defensive",
+  "coreSub": [
+    "Watchlist 54 — no gates",
+    "LIC: value ≈ NTA, at NTA",
+    "the discount has closed"
+  ],
+  "apexSub": [
+    "Adequate 23 — Pillar B strong",
+    "raises at NTA, no perf fee",
+    "Entry Range Not Met"
+  ],
+  "asymSub": [
+    "Weak 11 — ~1.1:1 symmetric",
+    "income-skewed, not asymmetric",
+    "MoS ≈ zero at NTA"
+  ],
+  "mungerSub": [
+    "3 PASS · 2 PARTIAL · 1 FAIL",
+    "Durable moat FAIL",
+    "quality real but beside the point"
+  ]
 }

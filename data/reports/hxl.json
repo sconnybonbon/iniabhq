@@ -3,10 +3,10 @@
   "tk": "NYSE:HXL",
   "name": "Hexcel",
   "sector": "Aerospace · Composites",
-  "date": "Dec 2026 · DRAFT",
-  "price": "~78",
+  "date": "Dec 2026",
+  "price": "78.07",
   "cur": "USD",
-  "status": "draft",
+  "status": "final",
   "tier": "Watchlist",
   "tc": "watch",
   "core": 63,
@@ -14,7 +14,7 @@
   "asym": 14,
   "wma": 8,
   "slope": "rising",
-  "conf": "EST",
+  "conf": "LOW-MED",
   "thesis": "The #1 aerospace-composites maker — a quality-franchise-mid-de-rate, same pattern as Xero. Elite sole-source moat but ROIC ≈ WACC and ~33x forward leave no margin of safety.",
   "whyCore": [
     "Sole-source / qualification lock-in / vertically integrated moat.",
@@ -22,25 +22,144 @@
     "~33x forward EPS: priced for perfection."
   ],
   "whyApex": [
-    "APEX 29/40 — strong, but can't lift a sub-65 CORE.",
-    "Franchise quality real; price is the problem."
+    "APEX 29/40 Adequate — strong entry setup, but can't lift a sub-65 CORE.",
+    "Pillar A 16/18 — Star quadrant, ~30% below the July high (entry bar met).",
+    "Stewardship yellow flag: debt-funded buybacks near the high + insiders net sellers."
   ],
   "whyAsym": [
     "~8% above a rising ~$72 200WMA (est); de-rated ~30% from the Jul-2026 $111.74 high.",
-    "−20% reads FAIR (Asymmetry Caution).",
+    "−20% reads FAIR (Asymmetry Caution); the deep rung sits on the rising line.",
     "Payoff ~1.8:1; base FV ~$86."
   ],
-  "q1": "Moderate — base FV ~$86 vs ~$78.",
-  "q2": "FAIR — accumulate toward ~$70 and below.",
-  "knockout": "Structural permanent de-rate if margins never beat cost of capital.",
+  "q1": "Moderate — base FV ~$86 vs ~$78; +30% ($101.50) needs the build-rate recovery to deliver and a 33× multiple to hold. Target near the prior high.",
+  "q2": "FAIR — at ~$62.50 it's still ~26× guided EPS, not deep value, but that level sits on the rising ~$72 200WMA. A drop would most likely signal a recovery wobble, not a gift.",
+  "knockout": "An elite, sole-source franchise that structurally earns only ~its cost of capital — so a 33× multiple de-rates permanently if margins never step up above WACC.",
   "payoff": "1.8:1",
-  "fv": "~$86",
+  "fv": "~$86 (bull ~$110 / bear ~$60)",
   "one": "Elite moat, mediocre returns — a buy only well below the line.",
-  "ref": 78.0,
-  "fvspine": {
-    "base": 86
-  },
+  "ref": 78.07,
+  "fvspine": { "bear": 60, "base": 86, "bull": 110 },
   "ts": 20261206,
   "entry": "patient",
-  "entryPrice": "~$70 & below"
+  "entryPrice": "~$70 & below",
+  "conviction": "WATCHLIST",
+  "flags": [
+    { "t": "Quality-franchise-mid-de-rate — elite moat, ROIC ≈ WACC", "c": "neutral" },
+    { "t": "Asymmetry Caution — the quality is in the price (~33× fwd)", "c": "neutral" },
+    { "t": "Accumulate on weakness toward the rising 200WMA (~$70 and below)", "c": "neutral" }
+  ],
+  "coreNote": "no gate · Watchlist (top of band, 63)",
+  "apexNote": "Adequate — strong entry, can't promote",
+  "asymNote": "Adequate — Asymmetry Caution, thin MoS",
+  "munger": {
+    "pass": 3,
+    "partial": 2,
+    "fail": 1,
+    "note": "Returns on Capital FAILs — ROIC ~8.9% ≈ WACC ~9%; the best franchise in its niche earns only its cost of capital. A genuine wide moat (Understandable, Durable moat, Runway all PASS) that doesn't yet convert to excess returns, paid for at ~33× forward."
+  },
+  "mktCap": "$5.9B",
+  "netDebt": "net debt $922M, ND/EBITDA ~2.4× (above its own <2× target), ~5× cover",
+  "circle": "IN",
+  "tech": {
+    "price": "$78.07",
+    "wma": "~$72",
+    "band": "reconstructed · LOW-MED",
+    "position": "+8% above",
+    "slope": "Rising",
+    "method": "Reconstructed from chart shape + 200-day crossings + yearly closes (T1 #3)",
+    "conf": "LOW-MED",
+    "t2": "Price ~8% above a rising 200WMA after a sharp round-trip: $111.74 high (27-Jul-2026) → ~$78 now, a ~30% de-rate that accelerated on the 21-Oct Q3 print. Price near a rising long-term line on a quality business reads as long-term support / constructive, not extension; RSI ~47 and negative MACD confirm mid-pullback, not overbought.",
+    "t3": "Chart and fundamentals broadly agree — the market has removed the 2026 blow-off premium (−30%) yet price holds a rising long-term trend, consistent with CORE #8's fairly-to-fully-valued read. No violent divergence; the tension is price level, not trend: the 200WMA says 'supported,' CORE #8 says 'not cheap.' Both true.",
+    "vendor": "200WMA ~$72 reconstructed from chart shape + 200-day crossings + yearly closes (LOW-MED) — [to verify] with ≥200 weekly closes. The widely-quoted ~$88–90 figures are the 200-DAY SMA, not the 200-week. 52-wk high $111.74 (27-Jul-2026); ~30% below it."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 13, "read": "Switching costs (qualification lock-in) + Cornered Resource (qualified carbon-fibre capacity) + Scale + Process Power (vertical integration); multiple durable powers, stable-to-widening — a genuine moat", "ev": "Switching costs (aerospace qualification lock-in) + Cornered Resource (qualified carbon-fibre capacity) + Scale + Process Power from vertical integration (PAN→fibre→prepreg→core). Multiple durable powers, stable-to-widening via secular penetration. A genuine moat. Munger box: Durable moat → PASS." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 5, "read": "The core problem — ROIC ~8.9% (LTM) vs WACC ~9% → ≈ WACC; rising (2.3→8.9%) but still only at the cost of capital", "ev": "The core problem. ROIC ~8.9% (co. disclosed, LTM) vs WACC ~9% → ≈ WACC. Rising trajectory (2.3→6.2→8.1→8.7→7.7→8.9%) but still only at the cost of capital. A moat that doesn't yet convert to excess returns. Munger box: Returns on capital → FAIL." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 7, "read": "Gross margin ~25% (TTM), expanding (Q3 23.3% vs 21.9%); Composite Materials adj op margin 17.2% YTD vs 14.1% — operating leverage real and improving", "ev": "Gross margin ~25% (TTM), expanding (Q3 23.3% vs 21.9%). Composite Materials adj op margin 17.2% YTD vs 14.1%. Operating leverage is real and improving — the heart of the bull case." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 7, "read": "Net debt $922M, ND/EBITDA ~2.4×, cover ~5×; manageable but deteriorating — total debt jumped $700M→$993M in 2025 to fund buybacks, above the <2× target", "ev": "Net debt $922M, ND/EBITDA ~2.4×, cover ~5×, current ratio positive. Manageable but deteriorating: total debt jumped $700M→$993M in 2025 to fund buybacks, pushing leverage above their own <2× target. Not distressed → no gate. Munger box: Financial fortress (pt 1) → PARTIAL." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 9, "read": "Clean — FCF ~$210M TTM, FCF/NI 1.22×, OCF/NI 1.73×; the gap is mostly real D&A + interest; caveat: capex ($87M) < D&A ($126M) flatters FCF", "ev": "Clean. FCF ~$210M TTM; FCF/NI 1.22×, OCF/NI 1.73×. The EBITDA $368M→NPAT $172M→FCF $210M gap is mostly real D&A ($126M) + interest ($47M); add-backs modest. Caveat: capex ($87M) runs below D&A ($126M) — FCF temporarily flattered by under-investment. Munger box: Financial fortress (pt 2) → PARTIAL." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 8, "read": "Revenue $1.58B(22)→$2.02B(TTM), organic; commercial aero +20.5% in Q3; backlog >$11B future Hexcel sales — part cyclical recovery, part secular", "ev": "Revenue $1.58B(22)→$2.02B(TTM), organic, long runway. Commercial aero +20.5% in Q3. Backlog >$11B future Hexcel sales. Part cyclical recovery, part secular — durable either way. Not a melting ice cube. Munger box: Runway (pt 1) → PASS." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 5, "read": "'Growing back into existing capacity' = low capex, high incremental returns near-term; but returning capital via buyback ($750M) rather than reinvesting", "ev": "'Growing back into existing capacity' = low capex, high incremental returns near-term. But they're returning capital via buyback ($750M authorization) rather than reinvesting — a tell that high-return redeployment at scale is limited until the next platform cycle. Munger box: Runway (pt 2) → PASS." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 3, "read": "The other drag — ~33× fwd EPS ($2.35 guide), EV/FCF ~32×; the price assumes FCF roughly doubles over 5–7yrs; no clear MoS. Base FV ~$86 (range $80–92)", "ev": "The other drag. ~33× fwd EPS ($2.35 guide), EV/FCF ~32×. Reverse-DCF: the price already assumes FCF roughly doubles over 5–7yrs (~10–12% CAGR), credible only if build rates fully deliver. Priced for the recovery to largely work; no clear margin of safety. Base FV anchor ~$86 (range $80–92) · reused by Part 3." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 4, "read": "Oligopolistic (few qualified suppliers), durable demand (build-rate recovery + composite penetration + 60%+ content on next-gen); tempered by customer concentration & cyclicality", "ev": "Oligopolistic (few qualified suppliers), durable demand (build-rate recovery + composite penetration + 60%+ content on next-gen). Tempered by customer concentration & aerospace cyclicality." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 2, "read": "Airbus+Boeing ≈ bulk of the 65% commercial mix; defense −8.7% in Q3; rising leverage; build-rate dependency; insiders selling — a deep backlog cushions permanent impairment", "ev": "Airbus+Boeing ≈ bulk of the 65% commercial mix; defense −8.7% in Q3; rising leverage; build-rate dependency; insiders selling. Multiple single-points-of-failure, but a deep backlog cushions permanent impairment. See the Invert." }
+  ],
+  "coreGates": "Gates: none breached — G1 solvency (not distressed, 7), G2 earnings-quality (clean FCF, 9), G3 moat intact. Arithmetic sums to 63 — top of the Watchlist band, one point shy of High Conviction. The two drags are Returns-on-Capital (5/12, ROIC ≈ WACC) and Valuation (3/12, ~33× forward): a wide moat that doesn't yet earn excess returns, at a price that already assumes it will.",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PASS", "where": "Intake", "why": "Makes carbon-fibre composites & engineered core for aircraft. Simple to explain." },
+    { "box": "Durable moat", "v": "PASS", "where": "CORE #1", "why": "Sole-source, qualification lock-in, #1 in aerospace composites, vertical integration." },
+    { "box": "Returns on capital", "v": "FAIL", "where": "CORE #2", "why": "ROIC ~8.9% ≈ WACC ~9%. The best franchise in its niche earns only its cost of capital." },
+    { "box": "Management", "v": "PARTIAL", "where": "APEX B", "why": "Capable new team, but debt-funded buybacks near highs; insiders net sellers (4 sells / 0 buys, 6mo)." },
+    { "box": "Financial fortress", "v": "PARTIAL", "where": "CORE #4+#5", "why": "Net debt/EBITDA ~2.4× (above its own <2× target), 5× cover; strong FCF conversion." },
+    { "box": "Runway", "v": "PASS", "where": "CORE #6+#7", "why": ">16,000-aircraft Airbus/Boeing backlog = >$11B future Hexcel sales + secular penetration." }
+  ],
+  "invert": [
+    { "t": "The quality trap — a moat that never earns its keep (knockout)", "b": "If composite pricing and cost inflation keep ROIC pinned at ~WACC even at peak build rates, the 'wonderful business' thesis is hollow — and a 33× multiple that assumes excess returns de-rates toward 18–22×. Most dangerous because it's structural, not cyclical, and the market is paying in advance for a margin step-up that has to actually arrive." },
+    { "t": "Boeing / Airbus production reset (concentration)", "b": "A sustained narrowbody/widebody rate cut — the aerospace supply chain's recurring failure mode — would hit the lion's share of commercial revenue. The >16,000-aircraft backlog makes this a delay rather than a wipe-out, so it's capital-impairing only if a demand shock turns deferral into cancellation." },
+    { "t": "Debt-funded buybacks at the wrong price", "b": "Levering from $700M→$993M to retire stock near a $111 high, while ROIC ≈ WACC, destroys per-share value if the recovery disappoints — financial engineering that looks like growth until it doesn't. The lifted $750M authorization means more of the same at ~33×." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 16, "max": 18, "read": "Quadrant: STAR (high end-market growth via recovery + secular penetration; #1 relative share in aerospace composites). The Star bar requires ≥20% below the 52-week high: HXL is ~30% below its $111.74 high → entry bar cleanly met, scores in the 15–18 band. The best thing about the setup is the timing." },
+    { "p": "B · Management & Board (G4)", "score": 9, "max": 16, "read": "Capital allocation 2/5 — debt-funded buybacks near the high while ROIC≈WACC (share count 85M→76M is real, but the price paid is the question). Alignment 2/4 — experienced team (CEO Gentile ex-Spirit/GE), but insiders net sellers (4 sales, 0 buys, 6mo). Board 3/4 (deep A&D/materials pedigree, Lead Independent Director). Delivery 2/3 (mostly new team; 2026 guide reaffirmed after a Q3 revenue miss). G4 clear; the debt-funded-buyback-near-highs + insider-selling combination is the stewardship yellow flag." },
+    { "p": "C · Bull / Base / Bear", "score": 4, "max": 6, "read": "Base (~$86): steady rate recovery, operating leverage lifts EPS to ~$2.90–3.20 by '27, compounds mid-single-digits. Bull (~$110): A320neo/787/A350 hit peak rates on schedule, margins to high-teens, EPS →$3.50–4.00 by '28, 33× holds. Bear (~$60): Boeing/Airbus/defense stumble, recovery slips, ROIC stuck at WACC, multiple compresses to ~21×. Base only ~10% above spot — mildly upward-skewed, not the fat asymmetry you want before paying up." }
+  ],
+  "apexTotalNote": "APEX 29/40 — Adequate (22–29). CORE 63 < 65, so APEX is context-only and cannot lift the tier: final = Watchlist. A strong entry setup does not rescue a business whose returns don't yet justify its price.",
+  "apexCases": {
+    "base": { "fv": "~$86", "t": "Steady rate recovery; operating leverage lifts EPS to ~$2.90–3.20 by '27; compounds mid-single-digits." },
+    "bull": { "fv": "~$110", "t": "A320neo/787/A350 hit peak rates on schedule; margins to high-teens; EPS →$3.50–4.00 by '28; 33× holds." },
+    "bear": { "fv": "~$60", "t": "Boeing/Airbus/defense stumble; recovery slips; ROIC stuck at WACC; multiple compresses to ~21×." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "$110", "pct": "+41%", "driver": "A320neo/787/A350 peak rates on schedule; margins to high-teens; EPS →$3.50–4.00; 33× holds" },
+    { "case": "Base", "fv": "$86", "pct": "+10%", "driver": "Steady rate recovery; operating leverage lifts EPS to ~$2.90–3.20 by '27" },
+    { "case": "Bear", "fv": "$60", "pct": "−23%", "driver": "Boeing/Airbus/defense stumble; recovery slips; ROIC stuck at WACC; multiple compresses to ~21×" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 4, "max": 5, "note": "Coherent base/bull/bear with real numbers from #8 & Pillar C. Base/bull a touch compressed vs the demanding multiple." },
+    { "m": "M2 · P(+30%) — Q1", "score": 3, "max": 6, "note": "MODERATE. $101.50 target sits near the prior high & below the $98 Street PT. Requires EPS growth AND no multiple compression. Live catalysts (build rates, Boeing LTA, 27-Jan print)." },
+    { "m": "M3 · −20% test — Q2", "score": 4, "max": 6, "note": "FAIR. At $62.50 it's still ~26× guided EPS — not deep value — but that level coincides with the rising ~$72 200WMA. Trigger decides: a rate/defense wobble = warning; a market de-rate = opportunity." },
+    { "m": "M4 · Payoff ratio", "score": 2, "max": 5, "note": "~1.8:1 (bull +41% : bear −23%), and the base offers only +10%. The ratio leans on the bull case; probability-weighted it's thin — not a lottery ticket, but not compelling from $78." },
+    { "m": "M5 · Margin of safety / trap", "score": 1, "max": 3, "note": "Tangible book ~$13/sh gives no asset floor; normalized owner-earnings FV ≈ spot. Thin MoS. Not a value trap (quality intact), but cheapness simply isn't present here." }
+  ],
+  "asymFlags": [
+    "Asymmetry Caution — payoff from $78 is thin (M4 2/5); the quality is in the price",
+    "200WMA confluence — the −20% rung (~$62.50) sits below a rising long-term line, the Munger-patience sweet spot"
+  ],
+  "asymEV": "~1.8:1 (bull +41% : bear −23%), with the base only +10% above spot — the ratio leans on the bull case and probability-weighted it's thin. Not a lottery ticket, but not compelling from $78: the quality is in the price. The payoff improves materially at the −20% rung, where price meets the rising 200WMA.",
+  "ladder": [
+    { "rung": "Now", "price": "$78.07", "val": "~33× fwd P/E", "vs": "+8% above", "label": "Entry Range (watch)", "tone": "ctx", "note": "On a rising trend but full on price; no margin of safety." },
+    { "rung": "−10%", "price": "$70.26", "val": "~30× fwd P/E", "vs": "~at the line", "label": "Accumulation", "tone": "hc", "note": "Price meeting a rising 200WMA — first genuinely constructive add." },
+    { "rung": "−20%", "price": "$62.47", "val": "~26× fwd P/E", "vs": "~11% below", "label": "Deep-Value Range", "tone": "hc", "note": "Below a rising line on an elite franchise = the sweet spot — provided the drop is sentiment, not a broken build-rate thesis." }
+  ],
+  "ladderNote": "The −20% rung (~$62.50) sits below a rising long-term trend line — the Munger-patience sweet spot where fundamental value and technical support meet. That, not the headline multiple, is what makes the deep rung interesting. Accumulate into weakness toward ~$70 and below, not chase at $78 — but each lower rung demands you re-check why it fell before adding (M3: trigger first).",
+  "synthesis": "Best-in-class aerospace-composites monopolist — sole-source, qualification lock-in, vertically integrated (PAN→fibre→prepreg→core), a >16,000-aircraft backlog worth >$11B of future Hexcel sales — 30% off its July high and on a rising long-term trend. But v3 scores the quality-vs-price tension cold: Returns-on-Capital FAILs (ROIC ~8.9% ≈ WACC ~9% — the best franchise in its niche earns only its cost of capital) and Valuation is the other drag (~33× forward EPS, priced for FCF to roughly double). CORE 63 — Watchlist, top of the band, one point shy of High Conviction; APEX 29 (Adequate — a Star entry setup ~30% below the high, but it can't lift a sub-65 CORE) and Asymmetry 14 (Adequate — ~1.8:1, base only +10%, thin MoS). The same pattern as Xero: a quality franchise mid-de-rate where the quality call and the payoff call point in opposite directions, and the engine says the price wins the tie. Elite moat, mediocre returns — accumulate into weakness toward the rising ~$72 200WMA (~$70 and below), not chase at $78.",
+  "verify": [
+    { "s": "watch", "t": "True 200WMA — ≥200 weekly closes or a plotted line; the ~$72 figure is reconstructed (LOW–MED) and the entire ladder + M3 confluence hinge on it. (The ~$88–90 figures are the 200-DAY SMA.)" },
+    { "s": "watch", "t": "WACC / ROIC confirmation — CORE #2 (the FAIL box) and base-case FV turn on ROIC ≈ WACC; if ROIC is structurally stepping above 11–12%, the whole verdict moves up." },
+    { "s": "watch", "t": "Normalized / mid-cycle EPS — base FV ~$86 assumes ~$2.90–3.20 by 2027; pin peak-rate shipset math (A320neo 75/mo, 787 10/mo, A350 12/mo × Hexcel shipset $)." },
+    { "s": "watch", "t": "Defense trajectory (Q3 D&S −8.7% — divestiture vs organic?), leverage path (pro-forma ND/EBITDA after the $750M buyback), and maintenance vs growth capex (capex $87M < D&A $126M flatters FCF)." },
+    { "s": "watch", "t": "Insider ownership % and the nature of recent sales (10b5-1 vs discretionary); Boeing LTA economics (the July 2026 enterprise supply framework + acoustic-core extension)." },
+    { "s": "verified", "t": "FY/TTM: revenue ~$2.02B, gross margin ~25%, ROIC ~8.9% vs WACC ~9%, FCF ~$210M (FCF/NI 1.22×), net debt $922M (ND/EBITDA ~2.4×); price $78.07, mkt cap $5.9B, ~30% below the $111.74 Jul-2026 high; ~33× fwd EPS ($2.35 guide) (company decks / Q3 2026 print)." }
+  ],
+  "category": "Aerospace composites · wide-moat / full-price",
+  "coreSub": [
+    "Watchlist 63 — no gates (top of band)",
+    "ROIC ~8.9% ≈ WACC (Returns FAIL)",
+    "~33× fwd — priced for perfection"
+  ],
+  "apexSub": [
+    "Adequate 29 — strong entry",
+    "Star, ~30% below the high",
+    "buybacks near highs + insider selling"
+  ],
+  "asymSub": [
+    "Adequate 14 — Asymmetry Caution",
+    "~1.8:1, base +10%",
+    "sweet spot at the −20% rung"
+  ],
+  "mungerSub": [
+    "3 PASS · 2 PARTIAL · 1 FAIL",
+    "Returns FAIL (ROIC ≈ WACC)",
+    "wide moat, no excess returns yet"
+  ]
 }
