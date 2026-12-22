@@ -2,9 +2,9 @@
   "id": "msif",
   "tk": "NYSE:MSIF",
   "name": "MSC Income Fund",
-  "sector": "Financials · BDC",
-  "date": "Dec 2026",
-  "price": "—",
+  "sector": "Private-credit BDC",
+  "date": "3 Dec 2026",
+  "price": "11.79",
   "cur": "USD",
   "status": "final",
   "tier": "Watchlist",
@@ -13,35 +13,153 @@
   "apex": 26,
   "asym": 15,
   "wma": null,
-  "slope": null,
+  "slope": "n/a",
   "conf": "N/A",
-  "thesis": "A Main Street–advised externally-managed BDC — cheap, asset-backed deep-value income carry, not a compounder. The cheapness is only sector-normal; the real clock is a SOFR cliff into 2027.",
+  "thesis": "A BBB-, first-lien, 2.16×-covered BDC at 0.73× NAV paying ~12%, now with a verified-deep spillover and confirmed insider buying — a legitimate deep-value income carry on a SOFR clock, not a compounder and not idiosyncratically cheap.",
   "whyCore": [
-    "BDC engine-fit: value on price-to-NAV, NII coverage and asset coverage.",
-    "Trades ~0.73x NAV (~27% discount) — but dead on the 47-BDC average 0.72x.",
-    "Fortress-ish: 0.86x D/E, 2.16x coverage, 99% first-lien, BBB-."
+    "0.73× NAV ($11.79 vs $16.56) = the 47-BDC average — real absolute MoS to a secured book, no idiosyncratic gap.",
+    "Fortress BDC: D/E 0.86× vs the 2:1 cap, 2.16× asset coverage, 99%+ first-lien, BBB-, $0.57/sh spillover.",
+    "But NII/share −9% YoY and 95% floating-rate — asset-sensitive into a cutting cycle."
   ],
   "whyApex": [
-    "APEX 26/40 — insider buying confirmed (Pillar B 10→11).",
-    "Externally managed; fee-waiver tail matters to coverage.",
-    "Income floor firm: ANII covers the regular div ~103%."
+    "APEX 26/40 Adequate — CORE <65 cannot be promoted.",
+    "Pillar B upgraded: SEC Form 4 confirms recurring 2026 insider buying, zero post-listing selling.",
+    "External management + a Dog/Cash-Cow deep-value profile; no G4."
   ],
   "whyAsym": [
-    "No computable 200WMA (listed Jan 2025, ~97 weeks).",
-    "−20% reads FAIR — carry > re-rate.",
-    "Payoff ~2.3:1; base FV ~$13.50."
+    "No 200WMA (listed Jan 2025) — ladder anchored to price-to-NAV, the tape shows no base.",
+    "−20% ($9.43) ≈ 0.57× NAV, ~14% yield; spillover defends the payout near-term → leans gift.",
+    "Payoff ~2.3:1, carried by the ~12% yield; base FV $13.50 (bull $15.75 / bear $10.00)."
   ],
-  "q1": "Moderate — needs a sector re-rate, no idiosyncratic gap.",
-  "q2": "FAIR — a carry trade, not a re-rating one.",
-  "knockout": "SOFR squeeze cutting NII below the dividend while LMM equity marks reverse.",
+  "q1": "Moderate — needs the sector to re-rate, not just itself. +30% (≈$15.33) ≈ 0.93× NAV, but at 0.73× MSIF already sits on the 47-BDC average (0.72×) — no idiosyncratic gap to close. A +30% move requires a sector-wide re-rate off a 5½-year-wide discount; no dated catalyst forces it.",
+  "q2": "FAIR — at ~$9.43 → 0.57× NAV, ~14% yield. The $0.57/sh spillover + improving non-accruals defend the payout, so a drop is more likely sentiment than an imminent cut → leans gift. Held back: you'd still only be as cheap as peers, and the 2027 SOFR cliff is real.",
+  "knockout": "A SOFR-driven NII squeeze (−100 bps ≈ −$0.12/sh/yr) that outruns the three-lever bridge AND a reversal of the LMM equity marks (held ~2× cost) — cutting the dividend and the book together. The deep spillover delays it, it doesn't cancel it.",
   "payoff": "2.3:1",
-  "fv": "~$13.50",
-  "one": "~12% yield, deep spillover cushion, but only sector-cheap with a rate clock.",
-  "ref": null,
-  "fvspine": {
-    "base": 13.5
-  },
+  "fv": "$13.50 (bull $15.75 / bear $10.00)",
+  "one": "A BBB-, first-lien, 2.16×-covered BDC at 0.73× NAV paying ~12% — a deep-value income carry on a SOFR clock, not a compounder.",
+  "ref": 11.79,
+  "fvspine": { "bear": 10, "base": 13.5, "bull": 15.75 },
   "ts": 20261203,
   "entry": "patient",
-  "entryPrice": "— (income carry)"
+  "entryPrice": "Income carry; accumulate below the sector (confirm no cut)",
+  "conviction": "WATCHLIST",
+  "flags": [
+    { "t": "Carry > Re-rate", "c": "neutral" },
+    { "t": "SOFR cliff into 2027", "c": "bad" },
+    { "t": "Deep spillover buffer · ~12% yield", "c": "good" }
+  ],
+  "coreNote": "no gates · Watchlist (BDC / NAV basis)",
+  "apexNote": "Adequate — cannot promote; insider buying confirmed",
+  "asymNote": "Adequate — Carry > Re-rate, on a SOFR clock",
+  "munger": {
+    "pass": 2,
+    "partial": 4,
+    "fail": 0,
+    "note": "Four PARTIALs — moat (external-BDC commoditised), returns (12.3% ROE trending down), management (external fees/conflicts vs insider buying), runway (below-NAV blocks accretive growth)"
+  },
+  "mktCap": "~$540M",
+  "netDebt": "D/E 0.86×, 2.16× asset coverage (BDC)",
+  "circle": "IN",
+  "tech": {
+    "price": "$11.79",
+    "wma": "N/A",
+    "band": "no 200WMA — listed Jan 2025",
+    "position": "below since-listing mean",
+    "slope": "Downtrend, no base",
+    "method": "Insufficient history (~97 weeks)",
+    "conf": "N/A",
+    "t2": "No true 200-week average exists (MSIF listed 29 Jan 2025 — ~97 weeks of public history). Proxy (LOW confidence): a since-listing mean sits mid-$13s–$14s; at $11.79 the stock trades below it, in a persistent downtrend — from a ~7% premium to NAV at listing (Mar 2025) to a ~27–29% discount, widening almost every quarter. No multi-month base.",
+    "t3": "Fundamentals say 'cheap vs NAV'; the tape says 'falling knife, no base.' They disagree — and the market hasn't yet validated the value call. No reliable patience-support line exists here, so the ladder is anchored to price-to-NAV, not a 200WMA.",
+    "vendor": "A true 200-week moving average cannot be computed — MSIF (formerly the non-traded HMS Income Fund) listed on the NYSE on 29 Jan 2025, only ~97 weeks of history. Proxy since-listing mean mid-$13s–$14s (LOW confidence). Price fell from a ~7% premium to NAV to a ~27% discount. NAV/share $16.56 (30 Sep); P/NAV 0.71–0.73×."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 7, "read": "Scale + cornered resource via the Main Street origination platform; else a commoditised external BDC; stable", "ev": "Scale + cornered resource via the Main Street origination platform; otherwise an externally-managed, fee-dragged, commoditised BDC with weak switching costs. Direction: stable. Munger box: Durable moat → PARTIAL." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 7, "read": "ROE 9.7% ann Q3, 12.3% TTM — modestly > cost of equity, down from 14.6%; at 0.71× NAV the return on market price ~17%", "ev": "ROE 9.7% annualised Q3, 12.3% TTM — modestly above cost of equity but down from 14.6% a year ago. Buying at 0.71× NAV lifts the return on market price to ~17%." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 6, "read": "Yields 10.5% (private loan) / 12.7% (LMM); opex 1.9%; 95% floating-rate → compresses as SOFR falls", "ev": "Yields 10.5% (private loan) / 12.7% (LMM); opex-to-assets a lean 1.9%. But 95% of the private-loan book is floating-rate — pricing compresses as SOFR falls. Solid and fading." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 10, "read": "D/E 0.86× vs the 2:1 cap; asset coverage 2.16×; KBRA BBB- stable; 99%+ first-lien; $224.7M liquidity", "ev": "D/E 0.86× gross / 0.83× net vs the 2:1 cap; asset coverage 2.16×; KBRA BBB- stable; laddered 2029 notes; Oct-26 notes refinanced; 99%+ first-lien; $224.7M liquidity. Sturdy. Gate not breached (G1)." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 6, "read": "ANII $0.34 covers the $0.33 regular at 103% (~99% ex-waiver); $0.57/sh spillover; non-accruals improved 5.9%→5.2%", "ev": "Upgraded on verification. ANII $0.34 covers the $0.33 regular at 103% (~99% stripping the $0.013 waiver), backed by a deep $0.57/sh spillover (~19 qtrs of the supplemental). Non-accruals improved QoQ (5.9%→5.2% cost; ~⅔ already written down). Still dinged for ~$0.02 non-recurring income + the SOFR cliff. Real cash interest → no burn-gate (G2)." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 4, "read": "NAV +4.5% YTD to $16.56, but NII/share −9% YoY and the private-loan book shrank $10.5M this quarter", "ev": "NAV +4.5% YTD to $16.56, but NII/share −9% YoY and the private-loan book shrank $10.5M in cost basis this quarter. On income this is a melting ice cube; maturity floor applies." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 4, "read": "Constrained: below-NAV price makes equity issuance dilutive; growth leans on leverage + recycling + buyback", "ev": "Constrained: a below-NAV price makes equity issuance dilutive, so growth leans on leverage (room 0.86×→~1.05×) + recycling repayments into lower-yield loans + buyback. Fine for a value name." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 8, "read": "0.73× NAV = the 47-BDC average (0.72×) — real absolute MoS, no idiosyncratic cheapness vs peers", "ev": "Verified sector-normal. 0.73× NAV sits dead on the 47-BDC average (0.72×) — real absolute MoS to a secured book, but no idiosyncratic cheapness vs peers (OBDC 0.76×, BBDC 0.78×). Fair + modest upside, not a bargain." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 3, "read": "Private credit a structurally growing end-market, but BDC-land is crowded (spread compression)", "ev": "Private credit is a structurally growing end-market, but BDC-land is crowded — spread compression, more capital chasing the same sponsor deals. Demand durable; structure competitive." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 2, "read": "SOFR cliff; LMM equity marked ~2× cost; external-mgmt conflicts; legacy-holder overhang", "ev": "SOFR cliff now quantified (sharp); LMM equity marked ~2× cost; external-mgmt conflicts; legacy-holder overhang. Partly offset by improving/written-down non-accruals + the spillover cushion. First-lien security keeps it off the floor." }
+  ],
+  "coreGates": "Gates: none breached. Tier: Watchlist (57). Engine-fit: MSIF is a BDC (regulated leveraged credit fund), not an operating company — 'earnings' = NII/ANII not EPS, 'fortress' = asset coverage/non-accruals/leverage vs the 2:1 cap not ND/EBITDA, 'value' = price vs NAV + yield + coverage. Aggregator 'negative FCF/EBITDA' lines are an artifact of loan originations.",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PASS", "where": "Intake", "why": "Borrow cheap (~6%), lend secured first-lien (~10.5–12.7%), pay the net spread out monthly. Circle: IN." },
+    { "box": "Durable moat", "v": "PARTIAL", "where": "CORE #1", "why": "Platform scale real; the external-BDC structure is commoditised." },
+    { "box": "Returns on capital", "v": "PARTIAL", "where": "CORE #2", "why": "12.3% TTM ROE above cost of equity, trending down from 14.6%." },
+    { "box": "Management", "v": "PARTIAL", "where": "APEX B", "why": "Respected platform + confirmed recurring insider buying, offset by external fees and related-party conflicts with MAIN." },
+    { "box": "Financial fortress", "v": "PASS", "where": "CORE #4+#5", "why": "0.86× D/E, 2.16× coverage, 99% first-lien, BBB-, a deep $0.57/sh spillover." },
+    { "box": "Runway", "v": "PARTIAL", "where": "CORE #6+#7", "why": "A below-NAV price blocks accretive equity growth." }
+  ],
+  "invert": [
+    { "t": "SOFR squeeze + credit double-hit (the knockout)", "b": "Floating-rate NII compresses ~$0.12/sh per −100 bps; if the three-lever bridge (loan rotation, leverage, buyback) can't offset, ANII slips under the $0.33 dividend into 2027. Pair that with any LMM equity mark reversal (held ~2× cost) and the dividend and NAV fall together. The $0.57 spillover buys ~a year of defence, not a cure." },
+    { "t": "NAV marks were optimistic", "b": "A sector-wide ~27% discount is the public market's referendum that private marks may be stale. MSIF's $95M net unrealised gain sits overwhelmingly in a ~$107M LMM-equity cost base carried at ~2×. If those true down, the '0.73× book' cushion is thinner than it looks. Mitigant: the non-accrual book is already ~⅔ written down." },
+    { "t": "The discount never closes", "b": "As a former non-traded fund, MSIF carries a legacy-holder exit overhang; add external-mgmt fee leakage and it can sit at/below the sector discount indefinitely. Total return decays to a shrinking yield minus credit losses — a value trap by attrition." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 11, "max": 18, "read": "A small (~$540M) yield vehicle — a Dog / Cash-Cow hybrid (low growth, low relative share vs ARCC/MAIN). Clears the deep-value Dog bar: discount to tangible value (NAV = tangible book, −27%), capital returned (~12% yield + buyback), fortress-ish balance sheet. A return-of-capital case, not a Star path." },
+    { "p": "B · Management & Board (G4)", "score": 11, "max": 16, "read": "Upgraded — insider buying confirmed. SEC Form 4 shows recurring 2026 open-market buys (Code P) by Hyzak, Magdol, Meserve & Marks and zero insider selling post-listing. Plus voluntary fee waivers, buying stock ~27% below NAV, no equity issuance below NAV, 80% independent board. Against: external management = base fee + two incentive fees + related-party co-invests with MAIN. No fraud/restatement → G4 not triggered." },
+    { "p": "C · Bull / Base / Bear", "score": 4, "max": 6, "read": "Base ~$13.50 (spillover + buyback hold NAV, discount closes toward ~0.82×, return mostly the yield). Bull ~$15.75 (rates stabilise, bridge delivers self-funded $0.36, sector re-rates to ~0.95×). Bear ~$10.00 (SOFR cuts push NII under the payout → dividend cut, LMM marks reverse)." }
+  ],
+  "apexTotalNote": "APEX 26/40 — Adequate. CORE 57 (<65) → APEX cannot promote. Final tier stays Watchlist. The re-rate case isn't 'close an idiosyncratic gap' (there isn't one) — it's 'the externally-managed mid-cap BDC cohort re-rates off a 5½-year-wide discount.' A different, lower-probability bet.",
+  "apexCases": {
+    "base": { "fv": "~$13.50", "t": "Spillover + buyback hold NAV, the discount partly closes toward ~0.82×, NII drifts down — return mostly the yield. Hinges on credit + SOFR." },
+    "bull": { "fv": "~$15.75", "t": "Rates stabilise, the bridge delivers a self-funded $0.36, the sector re-rates, the discount closes toward 0.95×." },
+    "bear": { "fv": "~$10.00", "t": "SOFR cuts push NII under the payout → dividend cut; LMM marks reverse; the discount persists." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "$15.75", "pct": "+34%", "driver": "Rates stabilise, bridge delivers, sector re-rate to ~0.95× NAV" },
+    { "case": "Base", "fv": "$13.50", "pct": "+15%", "driver": "Spillover+buyback hold NAV, discount to ~0.82×, return = yield" },
+    { "case": "Bear", "fv": "$10.00", "pct": "−15%", "driver": "SOFR cuts → dividend cut, LMM marks reverse, discount persists" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 4, "max": 5, "note": "Bear $10.00 / Base $13.50 / Bull $15.75 vs $11.79, anchored to a tangible-book NAV of $16.56. Real, coherent." },
+    { "m": "M2 · P(+30%) — Q1", "score": 3, "max": 6, "note": "Moderate. +30% ≈ 0.93× NAV, but at 0.73× there's no idiosyncratic gap — it needs a sector-wide re-rate off a 5½-year-wide discount. No dated catalyst forces it." },
+    { "m": "M3 · −20% test — Q2", "score": 3, "max": 6, "note": "FAIR. At ~$9.43 → 0.57× NAV, ~14% yield. The spillover + improving non-accruals defend the payout, so a drop is more likely sentiment → leans gift; held back because you'd still only be sector-cheap and the SOFR cliff is real." },
+    { "m": "M4 · Payoff ratio", "score": 3, "max": 5, "note": "Raw (bull +34% : bear −15%) ≈ 2.3:1. The bull leg needs a sector re-rate, but the ~12% dividend carry tilts expected value positive even if the re-rate is slow." },
+    { "m": "M5 · Margin of safety / trap", "score": 2, "max": 3, "note": "A real absolute MoS to a first-lien, 2.16×-covered book — but it's sector-normal, not idiosyncratic, and the LMM equity at ~2× cost is the soft spot. Not a clean trap, not robust safety." }
+  ],
+  "asymFlags": [
+    "Carry > Re-rate — payoff leans on the ~12% yield, not a forced catalyst",
+    "Entry: no base — downtrend, no 200WMA anchor (insufficient history)"
+  ],
+  "asymEV": "The ratio is only ~2.3:1 and the bull leg needs a sector re-rate — but the ~12% dividend carry (now better-protected by the $0.57 spillover) tilts expected value positive even if the re-rate is slow. A carry play with a re-rate option, not a re-rate play.",
+  "ladder": [
+    { "rung": "Now", "price": "$11.79", "val": "0.71× NAV · ~11.2% yield", "vs": "N/A", "label": "Entry Range", "tone": "ctx", "note": "Sector-normal discount; paid to wait, but no base & a SOFR clock." },
+    { "rung": "−10%", "price": "$10.61", "val": "0.64× NAV · ~12.4% yield", "vs": "N/A", "label": "Accumulation", "tone": "hc", "note": "Below sector; attractive if the trigger is sentiment, not a dividend cut." },
+    { "rung": "−20%", "price": "$9.43", "val": "0.57× NAV · ~14.0% yield", "vs": "N/A", "label": "Deep-Value / Reassess", "tone": "ctx", "note": "Asset-covered cushion real — but re-underwrite the dividend & LMM marks first." }
+  ],
+  "ladderNote": "No 200WMA exists (MSIF listed Jan 2025, only ~97 weeks of history), so the ladder is anchored to price-to-NAV, not a long-term line. Yields assume the $1.32 regular holds — the very assumption the −20% rung exists to test. Labels follow M3 = FAIR: 'Reassess,' not an automatic 'buy more.'",
+  "synthesis": "Verification firmed the income floor and the alignment — earnings-quality (#5) and management (Pillar B) both tick up on a deep $0.57/sh spillover (~19 quarters of the supplemental) and confirmed, recurring insider buying with zero post-listing selling — but it confirmed the cheapness is sector-normal (0.73× NAV = the 47-BDC average) and put a sharp clock on the dividend via the 2027 SOFR cliff (−100bps ≈ −$0.12/sh/yr). A BBB-, first-lien, 2.16×-covered BDC at 0.73× NAV paying ~12% — a legitimate deep-value income carry on a SOFR clock, not a compounder and not idiosyncratically cheap. CORE 57 caps it; APEX 26 is Adequate and can't lift a sub-65 name. Own it as income with a re-rate option and a SOFR-shaped risk, not as conviction. Size off the bear case, not the yield.",
+  "verify": [
+    { "s": "verified", "t": "Dividend coverage — ANII covers the regular at 103% (~99% ex-waiver); $0.57/sh spillover ≈ 19 quarters of the supplemental. Near-term cut risk low." },
+    { "s": "verified", "t": "LMM marks & non-accruals — $95M net unrealised sits in a ~$107M LMM-equity base at ~2× cost; non-accruals improved 5.9%→5.2% cost, ~⅔ already written down (Volusion, Harris Preston)." },
+    { "s": "verified", "t": "Peer P/NAV — 0.73× = the 47-BDC average (0.72×); OBDC 0.76×, BBDC 0.78×, CGBD 0.68×. Sector-normal confirmed. Insider buying confirmed via Form 4." },
+    { "s": "verified", "t": "SOFR sensitivity — ~$650–700M net floating gap; −100 bps ≈ −$0.12/sh/yr NII. The single biggest driver of the coverage math." },
+    { "s": "watch", "t": "Residual — line-by-line non-accrual footnotes, the durability of the voluntary waiver (discretionary, not contractual), and whether the Q4 pipeline reverses the book's contraction." },
+    { "s": "watch", "t": "Next print — Q4 FY26 (~early Feb 2027): the live test of coverage, the bridge, non-accruals and NAV." }
+  ],
+  "category": "Private-credit BDC · NAV-discount income",
+  "coreSub": [
+    "Watchlist (57) · BDC/NAV basis",
+    "no gates breached",
+    "income floor firm, growth melting"
+  ],
+  "apexSub": [
+    "Adequate — cannot promote",
+    "insider buying confirmed (Form 4)",
+    "deep-value Dog/Cash-Cow"
+  ],
+  "asymSub": [
+    "Adequate (15)",
+    "payoff ~2.3:1, carried by yield",
+    "Carry > Re-rate, SOFR clock"
+  ],
+  "mungerSub": [
+    "2 PASS · 4 PARTIAL",
+    "fair business, fair-to-cheap price",
+    "external-BDC structure"
+  ]
 }
