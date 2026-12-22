@@ -2,32 +2,163 @@
   "id": "cat",
   "tk": "ASX:CAT",
   "name": "Catapult Sports",
-  "sector": "Technology · Sports SaaS",
-  "date": "Watch",
-  "price": "~2",
+  "sector": "Software & Services",
+  "date": "8 Dec 2026",
+  "price": "2.465",
   "cur": "AUD",
-  "status": "watch",
-  "tier": "Not yet run",
-  "tc": "pending",
-  "core": null,
-  "apex": null,
-  "asym": null,
-  "wma": null,
-  "slope": null,
-  "conf": "N/A",
-  "thesis": "Sports-performance SaaS on the watchlist for a buy-on-weakness nibble around A$2 — a new name, not yet run through the committee.",
-  "whyCore": [],
-  "whyApex": [],
-  "whyAsym": [],
-  "q1": "—",
-  "q2": "—",
-  "knockout": "—",
-  "payoff": "—",
-  "fv": "—",
-  "one": "On deck — awaiting a full committee run.",
-  "ref": null,
-  "fvspine": null,
-  "ts": 0,
-  "entry": "watch",
-  "entryPrice": "~A$2 (nibble)"
+  "status": "final",
+  "tier": "High Conviction",
+  "tc": "high",
+  "core": 65,
+  "apex": 29,
+  "asym": 13,
+  "wma": -12,
+  "slope": "rising",
+  "conf": "LOW",
+  "thesis": "Best-in-class, sticky, net-cash sports-tech compounder whose adjusted 'profit' flatters negative owner cash. The moat widens every season (96% recurring, sub-5% churn) — but the 30% 'Management EBITDA' doesn't convert to real FCF, and the downside is reflexive: VWAP-priced earnouts mean a lower price mechanically adds shares.",
+  "whyCore": [
+    "Switching costs (8.0yr lifetime, <5% churn) + a 15yr/5PB cornered-resource dataset; moat widening (attach 14%→36%).",
+    "Fortress: US$61.9M cash, nil drawn debt; but ~US$25–35M earmarked for VWAP earnouts.",
+    "The hole is returns/quality: economic ROIC ~3% vs 11.5% WACC (FAIL); owner FCF negative after SBP+leases."
+  ],
+  "whyApex": [
+    "APEX 29/40 Adequate (top) — Star quadrant, ~48% below the 52-wk high.",
+    "G4 clean; flags: reflexive VWAP earnouts, heavy SBP, a metric-definition drift.",
+    "Stays High Conviction — needs APEX Strong (30+) to promote."
+  ],
+  "whyAsym": [
+    "200WMA ~A$2.80, price ~12% below; RSI(14) 11 (deeply oversold).",
+    "−20% (A$1.97) ≈ 2.2× EV/ACV — but a lower price mechanically worsens dilution.",
+    "Payoff ~1.6:1; base FV A$2.70 (bull A$3.85 / bear A$1.60)."
+  ],
+  "q1": "Moderate — base FV only ~+9%; +30% needs the margin ramp to convert to cash and a full re-rate. Hard catalyst = FY27 results (~18–21 May 2027); guidance qualitative only.",
+  "q2": "FAIR — at A$1.97 → ~2.2× EV/ACV, cheap if thesis intact, but a lower price mechanically worsens dilution (VWAP-priced earnouts), so the drop part-feeds on itself. Not a clean gift.",
+  "knockout": "The 30% 'Management EBITDA' margin never converts to real cash (owner FCF already negative after SBP) → the market reprices it as an accounting artefact and de-rates to ~2× ACV.",
+  "payoff": "1.6:1",
+  "fv": "A$2.70 (bull A$3.85 / bear A$1.60)",
+  "one": "Best-in-class, sticky, net-cash sports-tech compounder whose adjusted 'profit' flatters negative owner cash — own the quality, buy the dips carefully.",
+  "ref": 2.465,
+  "fvspine": { "bear": 1.6, "base": 2.7, "bull": 3.85 },
+  "ts": 20261208,
+  "entry": "patient",
+  "entryPrice": "~A$2.00–2.20 (toward the rising line; confirm trigger)",
+  "conviction": "HIGH CONVICTION (at the floor)",
+  "flags": [
+    { "t": "Asymmetry: Fair", "c": "neutral" },
+    { "t": "Reflexive-dilution caveat", "c": "bad" },
+    { "t": "Moat widening · net cash", "c": "good" }
+  ],
+  "coreNote": "no gates · High Conviction at the floor",
+  "apexNote": "Adequate (top) — stays High Conviction",
+  "asymNote": "Adequate (floor) — Fair, reflexive-dilution caveat",
+  "munger": {
+    "pass": 3,
+    "partial": 2,
+    "fail": 1,
+    "note": "Returns-on-capital FAIL — full-cycle economic ROIC ~3% vs 11.5% WACC; management & fortress PARTIAL on earnings-quality + earmarked cash"
+  },
+  "mktCap": "A$789.9M",
+  "netDebt": "US$61.9M cash, nil drawn debt",
+  "circle": "IN",
+  "tech": {
+    "price": "A$2.465",
+    "wma": "~A$2.80",
+    "band": "est · TradingView",
+    "position": "~12% below",
+    "slope": "Rising",
+    "method": "Estimated (T1 #3)",
+    "conf": "LOW",
+    "t2": "Price A$2.465 sits just below a still-rising 200WMA (~A$2.80) and ~25% below the 200-day line (A$3.29) — a clean downtrend, but RSI(14) at 11 is a stretched-to-the-downside reading that often precedes a reflex bounce. Near-term resistance ~A$2.71 then ~A$3.20.",
+    "t3": "Divergence. The chart says capitulation (fresh low below the June A$2.77 trough, RSI 11, −31% since the 11-Nov pivot) while the fundamental read (CORE #8) says 'fair, modest upside' and sell-side sits at A$5.57. That tension is information: a deeply oversold tape can bounce without the thesis being resolved. A cheap chart does not rescue a maturing-growth, negative-owner-FCF read — let the line flatten and the lower-lows stop before treating A$2.80 as support rather than overhead.",
+    "vendor": "200WMA estimated ~A$2.80 (price ~12% below) — [to verify] live on TradingView (ASX:CAT, Weekly, SMA 200); public text feeds don't expose it. 200DMA A$3.29 (~25% above), 50DMA A$3.18, RSI(14) 11 (deeply oversold). 52-wk A$2.50–4.75; ~67% below the all-time high."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 13, "read": "Switching costs (8.0yr LTD, <5% churn), scale, cornered resource (15yr/5PB data); widening (attach 14%→36%)", "ev": "Switching costs (8.0-yr lifetime duration, <5% churn), scale economies (global performance & health leader), cornered resource (15-year / 5-petabyte athlete dataset). Direction widening — multi-solution attach 14%→36%. Munger box: Durable moat → PASS." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 4, "read": "WACC 11.5%; statutory ROIC −13.3%; economic ROIC ~3% (−850bps); tangible ex-goodwill ~10.3%", "ev": "WACC 11.5%. Statutory ROIC −13.3%; economic ROIC incl. goodwill ~3.0% (−850bps vs WACC); tangible ex-goodwill ~10.3% (nearing WACC). Full-cycle returns on the ~US$110M deployed into Perch/Impect are well below cost of capital. Munger box: Returns on capital → FAIL." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 7, "read": "GM 80.7% (software-like), contribution 52.9%, ACV/team +10% pricing power; statutory op-margin still negative", "ev": "Gross margin 80.7% (software-like), contribution 52.9%, ACV/team +10% = real pricing power; statutory operating margin still negative." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 10, "read": "US$61.9M cash, nil drawn debt + US$50M undrawn; fortress — G1 not triggered", "ev": "US$61.9M cash, nil drawn debt + US$50M undrawn facility. Contract liabilities US$71M (healthy deferred revenue). Fortress — G1 not triggered. Caveat: ~US$25–35M may be needed to cash-settle VWAP earnouts (see Invert)." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 5, "read": "Reported FCF +US$9.3M (no gate) but conversion 85%→58%, FY27 FCF ~US$7–8.5M, owner FCF negative after SBP+leases", "ev": "The EBITDA→NPAT→FCF gap is the whole story. Reported FCF +US$9.3M (positive → no gate) but conversion fell 85%→58%, FY27 FCF only ~US$7–8.5M, and owner FCF is negative after ~US$14.8M/yr SBP + AASB16 leases. Plus a definitional sweetener (SBP payroll tax dropped from the metric this half). Treated with Munger's contempt for add-backs." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 8, "read": "Durable & organic: ex-acquisition ACV +18% CC, recurring 96%, churn 4.5%", "ev": "Durable and organic: ex-acquisition ACV +18% constant-currency, recurring 96% of revenue, churn 4.5%. Long-duration compounding, not a melting ice cube." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 6, "read": "1-in-5 of a 20K pro-team TAM + adjacencies; 31% incremental margin; US$200M+ ACV target", "ev": "1-in-5 of a defined 20K pro-team TAM + adjacencies; 31% incremental-profit margin; US$200M+ ACV medium-term target. But runway partly bought (Perch, Impect), not purely organic." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 6, "read": "~3.15× EV/ACV, ~2.7× fwd EV/rev, ~13× fwd Mgmt-EBITDA; perfection premium gone; modest MoS", "ev": "~3.15× EV/ACV, ~2.7× fwd EV/rev, ~13× fwd Management-EBITDA, ~1–3% FCF yield. Perfection premium gone after a 67% fall; priced as a competent compounder. Modest MoS — and fully-diluted per-share FV is ~5–8% lower." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 4, "read": "Sports-tech ~13–16% CAGR, durable embedded demand; but finite 20K pro-team TAM, T&C contested", "ev": "Sports-tech market growing ~13–16% CAGR; demand durable and embedded. But the pro-team TAM is a finite, defined 20K set and tracking & coaching is contested." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 2, "read": "Reflexive VWAP-dilution, acquisition integration, finite TAM, hardware-supply wobble; net cash cushions but earmarked", "ev": "Multiple single-points: reflexive VWAP-dilution, acquisition integration, finite TAM, hardware-supply wobble (US$4M receivables slipped). Net cash cushions but is earmarked for earnouts." }
+  ],
+  "coreGates": "Gates: none (G1✓ G2✓ G3✓). Tier: High Conviction (65) — at the floor. A moat-widening, net-cash franchise pulled to the floor by two honest objections: the 30% 'Management EBITDA' never converts to real cash (owner FCF negative after SBP + leases), and the downside is reflexive — VWAP-priced earnouts mean a lower price mechanically adds shares.",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PASS", "where": "Intake", "why": "Clear land-and-expand SaaS model — sell athlete-tracking hardware/software to pro teams, expand across solutions. Circle: IN." },
+    { "box": "Durable moat", "v": "PASS", "where": "CORE #1", "why": "Switching costs + a 15yr/5PB data cornered resource, widening with every product and season." },
+    { "box": "Returns on capital", "v": "FAIL", "where": "CORE #2", "why": "Full-cycle economic ROIC ~3% vs 11.5% WACC; the ~US$110M into Perch/Impect earns below cost of capital." },
+    { "box": "Management", "v": "PARTIAL", "where": "APEX B", "why": "Good delivery and founder ownership; dilutive, acquisitive, and a Management-EBITDA definitional drift this half." },
+    { "box": "Financial fortress", "v": "PARTIAL", "where": "CORE #4+#5", "why": "Balance sheet is a fortress (PASS), but earnings quality is muddied (negative owner FCF) and ~US$25–35M of cash is optioned against VWAP earnouts." },
+    { "box": "Runway", "v": "PASS", "where": "CORE #6+#7", "why": "1-in-5 pro teams, adjacencies and product attach — a long reinvestment runway." }
+  ],
+  "invert": [
+    { "t": "The accounting mirage (the knockout)", "b": "'Management EBITDA' (19.7%) climbs toward 30% while owner FCF stays negative after ~US$14.8M/yr employee SBP and leases. Verification showed the metric was even sweetened this half (SBP payroll tax removed from the definition). The market concludes the margin is an adjustment artefact and de-rates to ~2× ACV." },
+    { "t": "Reflexive dilution trap", "b": "Half of Impect's €28M deferred equity and Perch's up-to-US$10M earnout price off future 30-day VWAP. At A$2.50 the Impect VWAP half alone ≈ 10M shares; Perch ≈ 6M. A lower price mechanically increases dilution unless management burns ~US$25–35M of the US$62M cash buffer to cash-settle. Shares 316M → 355–375M by FY29–30 if the stock stays depressed. The downside feeds on itself." },
+    { "t": "Growth matures faster than hoped", "b": "Already 1-in-5 of a finite 20K pro-team TAM; churn creeps over 5%; organic ACV decelerates from 18% to low-teens. The compounder narrative breaks → value trap." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 15, "max": 18, "read": "Star in performance & health (SaaS multiples of its nearest competitor), Question-Mark → Star in tracking & coaching. Entry bar: price ~48% below the 52-wk high (A$4.75) and ~67% below the all-time high → clears the '≥20% below high' Star discount comfortably." },
+    { "p": "B · Management & Board (G4)", "score": 10, "max": 16, "read": "Capital allocation 5/5? — acquisitive + dilutive with a definitional metric drift (mixed). Alignment 4 (founders hold stock — van de Griendt ~17.3M, Holthouse ~14M). Board 4 (credible). Delivery 3 (strong recent margin ramp). Flags: reflexive VWAP earnouts, heavy SBP, metric change. No fraud/restatement → G4 clean." },
+    { "p": "C · Bull / Base / Bear", "score": 4, "max": 6, "read": "Falsifiable, FV attached. Base A$2.70 solid but upside only mildly skewed once dilution is modelled; payoff ~1.6:1. Bull A$3.85, Bear A$1.60." }
+  ],
+  "apexTotalNote": "APEX 29/40 — Adequate (22–29), top of range. CORE 65–77 + APEX Adequate → stays High Conviction (needs APEX Strong 30+ to promote). The reflexive-dilution structure is the live stewardship flag.",
+  "apexCases": {
+    "base": { "fv": "A$2.70", "t": "ACV compounds ~18% organic; Management-EBITDA margin drifts to mid-20s; owner FCF turns slightly positive by FY28; modest re-rate, offset by dilution. Hinges on margin-to-cash conversion." },
+    "bull": { "fv": "A$3.85", "t": "Multi-solution attach + T&C re-accelerate ACV >25% to the US$200M+ target; margin hits 30% and converts to cash; re-rates to ~4× ACV." },
+    "bear": { "fv": "A$1.60", "t": "Growth fades to low-teens; owner FCF stays negative; VWAP dilution expands the count / drains cash; multiple compresses to ~2× ACV." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "A$3.85", "pct": "+56%", "driver": "ACV >25%, margin to cash, re-rate to ~4× ACV" },
+    { "case": "Base", "fv": "A$2.70", "pct": "+9%", "driver": "~18% organic ACV, margin to mid-20s, owner FCF turns positive FY28" },
+    { "case": "Bear", "fv": "A$1.60", "pct": "−35%", "driver": "Growth to low-teens, owner FCF negative, VWAP dilution, ~2× ACV" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 4, "max": 5, "note": "Bull A$3.85 / Base A$2.70 / Bear A$1.60 vs A$2.465 → +56% / +9% / −35%. Coherent, real numbers, diluted-aware." },
+    { "m": "M2 · P(+30%) — Q1", "score": 3, "max": 6, "note": "Base FV implies only ~+9%; +30% needs the full bull re-rate. Consensus A$5.57 supports it, but the market has ignored those targets all year and there's no catalyst before May. Moderate (low end)." },
+    { "m": "M3 · −20% test — Q2", "score": 3, "max": 6, "note": "At A$1.97 → ~2.2× EV/ACV, cheap if intact. But a lower price mechanically worsens dilution via VWAP earnouts, and a fresh low likely signals an ACV/FCF crack. FAIR, leaning cautious." },
+    { "m": "M4 · Payoff ratio", "score": 2, "max": 5, "note": "Bull +56% : Bear −35% ≈ ~1.6:1, and the upside leg rides on multiple expansion while the downside leg self-reinforces. Probability-weighted, only mildly positive." },
+    { "m": "M5 · Margin of safety / trap", "score": 1, "max": 3, "note": "Thin MoS vs a conservative (owner-FCF) fair value that is currently negative; cheapness partly justified by that + reflexive dilution. Not a clean trap, not robust safety." }
+  ],
+  "asymFlags": [
+    "Patience-on-Entry (primary)",
+    "Partial Fragile-to-Weakness — reflexive dilution means lower prices add shares"
+  ],
+  "asymEV": "A ~1.6:1 ratio whose upside needs both margin-to-cash and a re-rate to 4× ACV, against a downside that part-engineers its own dilution, is not the asymmetry that justifies sizing up today. Payoff from here is fair; it improves lower only if the drop is sentiment-driven and the board cash-settles the earnouts.",
+  "ladder": [
+    { "rung": "Now", "price": "A$2.465", "val": "~3.15× EV/ACV", "vs": "−12%", "label": "Entry — watch", "tone": "ctx", "note": "RSI 11 may bounce; quality in reach but payoff fair and owner FCF negative." },
+    { "rung": "−10%", "price": "A$2.22", "val": "~2.7× EV/ACV", "vs": "−21%", "label": "Accumulation — conditional", "tone": "hc", "note": "Nears the rising long-term line; better R/R — but check the drawdown trigger." },
+    { "rung": "−20%", "price": "A$1.97", "val": "~2.2× EV/ACV", "vs": "−30%", "label": "Deep-value — reassess", "tone": "ctx", "note": "Munger-patience zone only if the drop is sentiment, not a broken print — and watch reflexive dilution." }
+  ],
+  "ladderNote": "Reflexivity caveat: unlike an ordinary falling-knife value name, buying lower here does not cleanly improve the per-share claim — the VWAP-priced Impect/Perch earnouts mean a weaker price adds shares (or drains the cash buffer). So the lower rungs are 'accumulate only if the ACV/FCF thesis is intact and the board signals cash settlement,' not automatic adds.",
+  "synthesis": "Catapult is the real thing: global leader, a moat that widens with every product and season, 96% recurring revenue, sub-5% churn, net cash, and a margin profile that has nearly doubled in two years — on the business it earns High Conviction and clears every gate. But verification hardened the two honest objections rather than flattering them. First, the headline profitability is an adjusted number the cash does not yet back: statutory NPAT −US$19.1M, reported FCF converts only 58% of Management EBITDA, FY27 FCF ~US$7–8.5M, and on a true owner basis — after ~US$14.8M/yr of SBP and leases — free cash flow is still negative (the metric was even sweetened this half by dropping SBP payroll tax). Second, the capital structure makes the downside self-reinforcing: the Impect and Perch earnouts price off future VWAP, so a weaker share price enlarges the count or drains the cash buffer. A wonderful business whose margin of safety got thinner on inspection, not thicker. The quality is genuinely ownable; the asymmetry only becomes compelling into weakness toward the rising 200WMA (~A$2.00–2.20), and only if the drop is sentiment rather than a broken ACV/cash-flow print — and even then you add deliberately, not automatically. The one number that resolves the whole debate is positive owner FCF at the 18–21 May 2027 result.",
+  "verify": [
+    { "s": "verified", "t": "Shares 313.2M basic (315.98M issued) / FX 0.6567; EV/ACV 3.15×; cash US$61.9M, nil drawn debt (results pack + verification)." },
+    { "s": "verified", "t": "Catalyst — FY27 results ~18–21 May 2027 (possible Analyst Day late-March); guidance qualitative only." },
+    { "s": "watch", "t": "Live 200WMA — confirm on TradingView (ASX:CAT, Weekly, SMA 200); estimated ~A$2.80. Only affects the context-only ladder anchor." },
+    { "s": "watch", "t": "Forward ACV & margin assumptions — the FV spine uses ~18% organic ACV and a mid-20s→30% margin path (analyst estimates, not guidance)." },
+    { "s": "watch", "t": "Board's earnout settlement intent — Impect/Perch VWAP tranches in scrip or cash (the swing between ~355–375M shares and a ~US$30M cash draw). Likely clarified around the Oct-2027 first tranche." }
+  ],
+  "category": "Sports-tech SaaS · athlete performance data",
+  "coreSub": [
+    "High Conviction at the floor (65)",
+    "no gates breached",
+    "Returns FAIL · owner FCF negative"
+  ],
+  "apexSub": [
+    "Adequate (top) — stays High Conviction",
+    "Star, ~48% below 52-wk high",
+    "reflexive-dilution stewardship flag"
+  ],
+  "asymSub": [
+    "Adequate at the floor (13)",
+    "payoff ~1.6:1",
+    "patience-on-entry, don't average down"
+  ],
+  "mungerSub": [
+    "3 PASS · 2 PARTIAL · 1 FAIL",
+    "Returns-on-capital FAIL",
+    "moat the standout"
+  ]
 }

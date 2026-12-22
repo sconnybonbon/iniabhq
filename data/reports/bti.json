@@ -2,8 +2,8 @@
   "id": "bti",
   "tk": "ASX:BTI",
   "name": "Bailador Technology Investments",
-  "sector": "Financials · LIC",
-  "date": "Dec 2026",
+  "sector": "Listed Investment Company",
+  "date": "3 Dec 2026",
   "price": "0.855",
   "cur": "AUD",
   "status": "final",
@@ -14,34 +14,153 @@
   "asym": 16,
   "wma": -25,
   "slope": "falling",
-  "conf": "LOW",
-  "thesis": "A growth-tech LIC trading ~45% below NTA — cheap, well-aligned private assets leaking value inside a discount-prone wrapper with an entrenched, catalyst-less structure.",
+  "conf": "LOW-MED",
+  "thesis": "Half-price, fortress-balance-sheet, ~9.5%-franked exposure to a decent growth-tech book — where the discount is real and stress-tests fine on assets, but is structurally welded shut by an external-manager fee leak, a ~15%-of-NTA termination poison pill, and no buyback. A patient-capital / income holding, not a re-rate trade.",
   "whyCore": [
-    "LIC engine-fit: valued on NTA, not ROIC/EBITDA. Net cash, no debt.",
-    "~$0.855 vs ~$1.56 post-tax NTA — ~45% discount, 9.5% franked yield.",
-    "82% unlisted, manager-marked book — DASH already raised 23% below carry."
+    "Trades −44% to post-tax NTA ($0.855 vs $1.53) — survives a 25% haircut on every internal mark and is still ~42% cheap.",
+    "Fortress: ~$13m net cash, no debt; ~9.5% grossed-up franked yield to wait.",
+    "But net-of-fee portfolio return (5yr 6.5%pa) trails cost of capital, and the discount is structurally trapped."
   ],
   "whyApex": [
-    "APEX 20/40 Weak — can't promote a sub-65 CORE.",
-    "Strong realisation skill (SiteMinder out +63% above carry) but external fees + self-marks.",
-    "No buyback; a ~15%-of-NTA manager-termination poison pill blocks activists."
+    "APEX 20/40 Weak — CORE <65 cannot be promoted.",
+    "The structural finding: ~15%-of-NTA termination poison pill + no buyback remove the usual discount-closers.",
+    "Strong alignment & mark discipline, undercut by the NTA-based fee and entrenchment."
   ],
   "whyAsym": [
-    "200WMA ~$0.855 vs ~$1.14 → ~25% below, flat→falling (triangulated).",
-    "−20% reads FAIR — gift if SiteMinder/sentiment, caution if a fresh mark-down.",
-    "Payoff ~2.6:1; base FV ~$1.05."
+    "200WMA ~$1.14, price ~25% below a flat/falling line — the discount widening, visualised.",
+    "−20% ($0.684) ≈ ~55% discount to a stress-tested $1.35 post-tax NTA — gift if SiteMinder-driven, caution if a fresh mark true-down.",
+    "Payoff ~2.6:1; base FV $1.05 (bull $1.33 / bear $0.68)."
   ],
-  "q1": "Moderate — easy maths below NTA, but no buyback and a poison pill block the closers.",
-  "q2": "FAIR — a fall more likely signals a write-down than a sentiment wobble.",
-  "knockout": "The private marks prove too high and the book re-bases down 15–40%, collapsing the discount.",
+  "q1": "Moderate — +30% ($1.11) sits well below NTA, so the maths is easy. But the discount-closers are gone: no buyback, and a poison pill blocks wind-up/internalisation. A SiteMinder re-rating (it moved NTA +4c in Oct alone) or a private exit above carry is the real swing factor.",
+  "q2": "FAIR — gift if the trigger is SiteMinder. At $0.684 → ~55% discount to a stress-tested NTA of ~$1.35 post-tax. A SiteMinder/sentiment-driven drop with private marks intact = genuine deep value; a fresh internal-mark true-down (PropHero/Updoc) = caution.",
+  "knockout": "The discount never closes — no buyback, a ~15%-of-NTA termination poison pill blocks activist wind-up/internalisation, and the manager earns ~3.5% of market cap a year regardless. Death by structure, not by crash.",
   "payoff": "2.6:1",
-  "fv": "~$1.05",
-  "one": "Cheap, well-protected assets you can't easily access, behind a fee-leaking, catalyst-less wrapper.",
+  "fv": "$1.05 (bull $1.33 / bear $0.68)",
+  "one": "Half-price, fortress, ~9.5%-franked growth-tech book whose discount is real but structurally welded shut — a patient-capital income holding, not a re-rate trade.",
   "ref": 0.855,
-  "fvspine": {
-    "base": 1.05
-  },
+  "fvspine": { "bear": 0.68, "base": 1.05, "bull": 1.33 },
   "ts": 20261203,
   "entry": "patient",
-  "entryPrice": "~$0.85 (below NTA)"
+  "entryPrice": "Deep-value income; no re-rate catalyst (watch realisations)",
+  "conviction": "WATCHLIST",
+  "flags": [
+    { "t": "Discount Entrenched — poison pill", "c": "bad" },
+    { "t": "No buyback (confirmed)", "c": "bad" },
+    { "t": "Asset floor stress-tests OK · ~9.5% franked", "c": "good" }
+  ],
+  "coreNote": "no gates · Watchlist (LIC / NTA basis)",
+  "apexNote": "Weak — cannot promote; stays Watchlist",
+  "asymNote": "Adequate (top half) — Asymmetry Caution",
+  "munger": {
+    "pass": 1,
+    "partial": 4,
+    "fail": 1,
+    "note": "Durable moat FAIL — no vehicle-level moat, commodity capital in an unloved LIC shell; four PARTIALs (returns, management, runway, understandable)"
+  },
+  "mktCap": "A$131m",
+  "netDebt": "~$13m net cash, no debt",
+  "circle": "EDGE",
+  "tech": {
+    "price": "$0.855",
+    "wma": "~$1.14",
+    "band": "$1.13–1.16 · triangulated",
+    "position": "~25% below",
+    "slope": "Flat → falling",
+    "method": "Reconstructed from documented anchors (T1 #3)",
+    "conf": "LOW-MED",
+    "t2": "Price ~25% below a flat/falling 200WMA (~$1.14), making fresh lows. For a LIC, the 200-week distance is really the discount widening, drawn out over four years. 2026 lows are rolling in — no base forming.",
+    "t3": "The chart confirms the trap, not the value. CORE #8 says '−44% to NTA = cheap'; the 200-week technical says 'no base, still de-rating.' That divergence feeds Q2 and the ladder — not the score. A cheap chart does not rescue a structurally leaking vehicle.",
+    "vendor": "200WMA ~$1.13–1.16 reconstructed from BTI's documented trading anchors (~155 weeks in the $1.15–1.28 band 2023–25 + ~45 weeks trending $1.15→$0.81 in 2026) — LOW–MED confidence, [to verify] on a weekly chart. Post-tax NTA $1.53 / pre-tax $1.67 (31 Oct-26); trades −44% to post-tax NTA. 52-wk $0.805–1.280 (−28.75% 1yr)."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 5, "read": "No vehicle-level moat; commodity capital in an unloved LIC shell; stable → eroding (discount widening)", "ev": "No vehicle-level moat; commodity capital in an unloved LIC shell. Weak cornered-resource in the Kirk/Wilson network. Direction stable → eroding (discount widening). One weak power (3) + stable (2). Munger box: Durable moat → FAIL." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 4, "read": "Net portfolio return 5yr 6.5%pa, 3yr 4.3%, 1yr −8.0% — all trailing a ~9.5–11% CoC", "ev": "Verified below cost of capital: net portfolio return 5yr 6.5%pa, 3yr 4.3%pa, 1yr −8.0% (to Oct-26). Gross realisation record strong (3.5× MOIC, 23.2% IRR) but shareholder net-of-fee return is the metric, and it's sub-hurdle." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 4, "read": "N/A at vehicle level (engine-fit); underlying portfolio ~63% GM, 82% recurring", "ev": "N/A at the vehicle level (LIC engine-fit). Underlying portfolio ~63% gross margin, 82% recurring (scored via NTA, not double-counted)." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 11, "read": "Fortress: ~$13m net cash, no borrowings; $28m DTL on unrealised gains, not leverage", "ev": "Fortress. ~$12.6–14m net cash, no borrowings, no maturity wall. $28m deferred-tax liability is on unrealised gains, not leverage. Gate clear (G1)." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 5, "read": "LIC Munger gap: 'profit' mostly unrealised marks, OCF structurally negative, dividend from realisations; mark quality mixed with discipline", "ev": "Munger gap, LIC-style: no EBITDA — 'profit' is mostly unrealised marks; OCF structurally negative; dividend funded from realisations/retained profit. Mark quality mixed with real discipline (Nosto −100%, DASH −23% on an external round, Rosterfy held flat) offsetting aggressive internal step-ups (PropHero ×2, MOSH +49.5%). Net-cash + realisation record keeps it off the gate (G2)." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 5, "read": "Underlying revenue +32% weighted, 82% recurring; per-share NTA fell $1.76→$1.50 before a SiteMinder tick to $1.53", "ev": "Underlying revenue growth 32% weighted, 82% recurring — good. Per-share NTA fell $1.76→$1.50 (Dec-25→Sep-26) before a SiteMinder-led tick up to $1.53. Melting-ice-cube risk at the vehicle, not the investees." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 5, "read": "Realisation recycling a genuine edge (14 exits, avg 39% uplift); but capital leaks to dividend + DRP below NTA", "ev": "Realisation recycling is a genuine edge (14 exits, avg 39% uplift to carry). But capital also leaks to the 4%-of-NTA dividend and a DRP that issues stock below NTA." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 10, "read": "−44% to post-tax NTA, −49% pre-tax; survives a 25% haircut on all internal marks (→ still −42%)", "ev": "Strengthened by the haircut test. −44% to post-tax NTA, −49% pre-tax; survives a 25% haircut on all internal marks (→ still −42%). The discount exceeds any plausible mark error — a large residual structural/sentiment discount. Capped below 12 only by the no-catalyst/poison-pill trap. Anchor reused by Part 3." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 3, "read": "Durable demand for ANZ growth capital; discount-prone, sub-scale LIC industry", "ev": "Durable demand for ANZ growth capital; discount-prone, sub-scale LIC industry (~$131m cap, ~4,567 holders). Neutral." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 2, "read": "Level-3 valuation risk, concentration in ~8 private marks, key-person, illiquidity, entrenched discount", "ev": "Level-3 valuation risk, concentration in ~8 private marks, key-person (Kirk/Wilson), illiquidity (~90–120k shares/day), and a structurally entrenched discount (poison pill). Scored inversely." }
+  ],
+  "coreGates": "Gates: none breached. Tier: Watchlist (54). Engine-fit: LIC / funds-manager — ROIC-vs-WACC, operating margin, EBITDA and FCF conversion don't map, so valuation is routed to NTA, discount and realisation record. #2 ▼1 (sub-CoC net return) offset by #8 ▲1 (the 25%-haircut test strengthened the asset floor). The composition moved; the tier held.",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PARTIAL", "where": "Intake", "why": "Simple wrapper, but an 81% unlisted, self-marked book is opaque. Edge of circle." },
+    { "box": "Durable moat", "v": "FAIL", "where": "CORE #1", "why": "No moat — commodity capital in an unloved LIC shell." },
+    { "box": "Returns on capital", "v": "PARTIAL", "where": "CORE #2", "why": "5yr 6.5%pa net — below cost of capital; the gross realisation record is strong." },
+    { "box": "Management", "v": "PARTIAL", "where": "APEX B", "why": "Strong alignment + mark discipline, undercut by fee extraction, no buyback, and the termination poison pill." },
+    { "box": "Financial fortress", "v": "PASS", "where": "CORE #4+#5", "why": "Net cash, no debt." },
+    { "box": "Runway", "v": "PARTIAL", "where": "CORE #6+#7", "why": "Recycling runway good; per-share NTA growth negative over 1yr." }
+  ],
+  "invert": [
+    { "t": "The marks were too high (bounded)", "b": "81% unlisted, ~55% on internal marks stepped up in 2025–26; DASH proved internal marks overshot (−23% on an external round), PropHero stepped up twice internally without a new lead round. But a 25% haircut on all internal marks still leaves a ~42% discount — this impairs NTA, it doesn't wipe out the margin of safety. A knockout only if the haircut needs to be 40%+ and the discount closes to zero simultaneously." },
+    { "t": "The discount never closes (the knockout)", "b": "No buyback; a ~15%-of-NTA termination poison pill blocks activist wind-up/internalisation; the manager earns ~3.5% of market cap a year whether or not the discount narrows, and the DRP issues stock below NTA. You collect ~9% franked while capital compounds at a sub-CoC net rate behind an illiquid gate — the most probable path to a permanent real-return shortfall. Death by structure, not by crash." },
+    { "t": "Key-person / bad vintage", "b": "The one genuine edge — realising above carry — sits with Kirk & Wilson. Departure, a succession stumble, or a run of PropHero/Updoc-style internal marks that never validate externally turns the fund into a slowly-liquidating pool of stale holdings." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 7, "max": 18, "read": "Quadrant: Question Mark shading to Dog — moderate-high end-market growth, small scale, falling NTA, wide discount. Entry: near the 52-wk low, ~44% below NTA. Deep discount helps; no catalyst + entrenchment hurt. Entry Range Not Met." },
+    { "p": "B · Management & Board (G4)", "score": 9, "max": 16, "read": "Capital allocation 2/5 — refuses to buy back stock at a ~44% discount (the textbook accretive move) while the DRP issues stock below NTA, both feeding the manager's NTA-based fee base. Alignment 3/4 (Kirk ~8.3%, Wilson ~3.8%, directors buy on-market). Board 2/4 (Exec-Chair is also the manager's Managing Partner — related-party conflict). Delivery 2/3. G4 not triggered; governance flags: external-manager conflict + ~15% NTA termination poison pill + no buyback." },
+    { "p": "C · Bull / Base / Bear", "score": 4, "max": 6, "read": "Bull ~$1.33 (a private exit above carry + SiteMinder re-rate; marks validated; discount to ~20%). Base ~$1.05 (discount stays ~30–35%; ~9% franked collected; NTA sideways). Bear ~$0.68 (internal marks true down ~15–20% + SiteMinder re-weakens)." }
+  ],
+  "apexTotalNote": "APEX 20/40 — Weak. CORE 54 (<65) → APEX cannot promote. Final tier stays Watchlist. Overlays: Entry Range Not Met; governance/poison-pill flagged.",
+  "apexCases": {
+    "base": { "fv": "~$1.05", "t": "Discount stays ~30–35%; ~9% franked collected; NTA drifts sideways as fees offset gains. Hinges on marks holding." },
+    "bull": { "fv": "~$1.33", "t": "A private exit lands above carry + SiteMinder re-rates; marks validated; discount narrows to ~20%." },
+    "bear": { "fv": "~$0.68", "t": "Internal marks true down ~15–20% + SiteMinder re-weakens; discount stays wide." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "$1.33", "pct": "+56%", "driver": "Private exit above carry + SiteMinder re-rate, discount to ~20%" },
+    { "case": "Base", "fv": "$1.05", "pct": "+23%", "driver": "Discount stays ~30–35%, ~9% franked collected, NTA sideways" },
+    { "case": "Bear", "fv": "$0.68", "pct": "−20%", "driver": "Internal marks true down ~15–20% + SiteMinder weakens" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 5, "max": 5, "note": "Spine stress-tested with the full revaluation audit + a 25% haircut floor. Real, coherent, anchored to a monthly-reported NTA." },
+    { "m": "M2 · P(+30%) — Q1", "score": 3, "max": 6, "note": "Moderate. +30% ($1.11) is below NTA → easy maths. But no buyback and the poison pill block wind-up. A SiteMinder re-rate or a private exit above carry is the live swing factor." },
+    { "m": "M3 · −20% test — Q2", "score": 3, "max": 6, "note": "FAIR. $0.684 → ~55% discount to a stress-tested $1.35 post-tax NTA. Gift if the trigger is SiteMinder/sentiment with private marks intact; caution if a fresh internal true-down. Trigger-dependent." },
+    { "m": "M4 · Payoff ratio", "score": 3, "max": 5, "note": "Raw (bull +56% : bear −20%) ≈ 2.6:1. Prob-weighted: the bull needs a catalyst that's structurally impeded; the bear is bounded by the haircut floor. EV modestly positive; relies on a realisation." },
+    { "m": "M5 · Margin of safety / trap", "score": 2, "max": 3, "note": "The 25% haircut test shows a robust asset-level MoS (~42% to stress-tested NTA). Docked 1 because the MoS may be unrealisable (illiquidity, no catalyst, poison pill) — a liquidity/time problem, not an asset problem." }
+  ],
+  "asymFlags": [
+    "Asymmetry Caution — asset MoS robust but payoff needs a realisation (no mechanical closer)",
+    "Discount Entrenched — poison pill + no buyback remove the usual catalysts",
+    "Entry Range Not Met — extended below a flat/falling 200WMA"
+  ],
+  "asymEV": "Raw (bull +56% : bear −20%) ≈ 2.6:1. Prob-weighted, the bull needs a catalyst that's structurally impeded (no buyback, poison pill) and the bear is bounded by the 25%-haircut floor. EV modestly positive but relies on a realisation above carry — this is a structurally discounted, income-paying, patient-capital holding, not a mechanical re-rate.",
+  "ladder": [
+    { "rung": "Now", "price": "$0.855", "val": "~44% disc to post-tax NTA", "vs": "−25%", "label": "Entry Range Not Met", "tone": "ctx", "note": "Extended below a flat/falling line; ~9.5% franked is the carry while you wait." },
+    { "rung": "−10%", "price": "$0.770", "val": "~50% disc to NTA", "vs": "−32%", "label": "Watch — verify no fresh write-down", "tone": "ctx", "note": "Deeper discount — but confirm the drawdown trigger first." },
+    { "rung": "−20%", "price": "$0.684", "val": "~55% disc · near 25%-haircut floor", "vs": "−40%", "label": "Reassess the trigger first", "tone": "ctx", "note": "Gift if the trigger is SiteMinder/sentiment; caution if a fresh internal mark true-down." }
+  ],
+  "ladderNote": "No rung coincides with a rising 200WMA (the line is flat/falling), so the Munger 'value + long-term support' confluence is absent — patience here is on the realisation calendar, not the chart. The asset MoS stress-tests fine (survives a 25% haircut), but it may be unrealisable behind illiquidity and the poison pill.",
+  "synthesis": "The DRAFT asked 'are the marks fake?' Verification answers: mostly no — and even if partly, the discount is wider than the error. This is half-price, fortress-balance-sheet, ~9.5%-franked exposure to a decent growth-tech book where the discount is real and stress-tests fine on assets (a ~42% discount survives a brutal 25% haircut on every internal mark), but is structurally welded shut by an external-manager fee leak (~3.5% of market cap/yr), a ~15%-of-NTA termination poison pill, and no buyback. The real problem isn't asset value — it's access to it. A legitimate deep-value income holding for patient capital that accepts illiquidity and a structural discount, not a catalyst-driven re-rate. Size it from the bear case, not the NTA; the clearest single thing to watch is a private realisation above carry (Access Telehealth, Rosterfy, Updoc are the mature candidates) — that, not the chart, would re-rate it.",
+  "verify": [
+    { "s": "verified", "t": "Oct-26 NTA $1.53 post-tax / $1.67 pre-tax (found a Sep trough $1.50, ticked up on SiteMinder); 25% internal-mark haircut floor ≈ $1.48 pre-tax; no buyback + ~15%-of-NTA termination poison pill (FY26 AR)." },
+    { "s": "watch", "t": "November 2026 monthly NTA — to confirm whether the Oct SiteMinder-led tick-up held or reversed." },
+    { "s": "watch", "t": "Updoc Dec-26 formal review — the single largest mark ($44.8m, internal, last moved Dec-25). A flat/down mark would be the most material NTA event of H2 FY27." },
+    { "s": "watch", "t": "PropHero external validation — two internal step-ups in 16 months without a new lead round; a Series B is the test." },
+    { "s": "watch", "t": "Any flagged realisation (Access Telehealth, Rosterfy, Updoc) — a binding divestment/IPO is the only near-term discount catalyst; none announced." },
+    { "s": "watch", "t": "SiteMinder (ASX:SDR) trajectory — the marked-to-market ~14% is the NTA's short-term swing factor." }
+  ],
+  "category": "Tech growth LIC · NTA-discount income",
+  "coreSub": [
+    "Watchlist (54) · LIC/NTA basis",
+    "no gates breached",
+    "#8 ▲ (haircut test) offsets #2 ▼"
+  ],
+  "apexSub": [
+    "Weak — cannot promote",
+    "Entry Range Not Met",
+    "poison pill + no buyback"
+  ],
+  "asymSub": [
+    "Adequate (top half, 16)",
+    "payoff ~2.6:1, asset MoS robust",
+    "needs a realisation to close"
+  ],
+  "mungerSub": [
+    "1 PASS · 4 PARTIAL · 1 FAIL",
+    "Durable moat FAIL",
+    "fortress the one clean PASS"
+  ]
 }
