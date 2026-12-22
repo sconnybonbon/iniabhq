@@ -3,45 +3,163 @@
   "tk": "NASDAQ:CRDO",
   "name": "Credo Technology",
   "sector": "Semiconductors",
-  "date": "Dec 2026",
-  "price": "~99",
+  "date": "4 Dec 2026",
+  "price": "102.25",
   "cur": "USD",
   "status": "final",
   "tier": "Highest Conviction",
   "tc": "hi",
-  "core": 73,
+  "core": 75,
   "apex": 31,
-  "asym": 13,
-  "wma": 25,
+  "asym": 20,
+  "wma": 29,
   "slope": "rising",
-  "conf": "MED",
-  "thesis": "Elite AI-connectivity compounder (active cables, SerDes) with a fortress balance sheet — priced full, and customer concentration is the sword of Damocles.",
+  "conf": "HIGH",
+  "thesis": "Elite AI-connectivity compounder (AEC leadership, pricing power intact, fortress balance sheet) that fell ~67% from its high — now ~10% cheaper again after the 10-Q. The risk/reward has genuinely improved, but the whole thesis reduces to one fact: a single customer (xAI) is 51% of revenue and 55% of receivables.",
   "whyCore": [
-    "AI-connectivity franchise riding the hyperscaler build-out; fortress balance sheet.",
-    "~40x GAAP, and a market that keeps selling the beat caps the re-rate.",
-    "Munger boxes 3 PASS · 2 PARTIAL — quality real, price full."
+    "Q2 FY27 revenue $540.2M (+101.5% YoY); non-GAAP GM 67.6%; pricing power confirmed intact.",
+    "Fortress: $872.6M cash, zero debt, current ratio 6.4×; ROIC ~24%+ ≫ ~11% WACC.",
+    "But fragility 1/4 — xAI 51% of revenue / 55% of AR; top-3 ~82%."
   ],
   "whyApex": [
-    "APEX 31/40 Strong — mechanically promotes CORE to Highest Conviction.",
-    "But the promote leans on the ≥20%-below-high entry bar.",
-    "−64% off a $308 bubble is not the same as cheap."
+    "APEX 31/40 Strong — Star in AECs, serial beat-and-raise, optical guide raised.",
+    "Promotes CORE 75 to Highest Conviction.",
+    "Flag: SBC ~19% of revenue; ~11.9M unvested awards (dilution + retention watch)."
   ],
   "whyAsym": [
-    "Price sits well above a rising ~$79 200WMA — extended, Entry Range Not Met.",
-    "−20% reads FAIR (~$88 reasonable, not a gift).",
-    "Payoff ~4.6:1 after a ~10% drop; base FV ~$105–125."
+    "200WMA $79.47 exact; price +29% above a steeply rising line.",
+    "The ~10% drop to $102 lifted Asymmetry to Strong (20/25), payoff ~4.6:1.",
+    "Base FV ~$140 (+37%); bull $215 / bear $78 (on the 200WMA floor)."
   ],
-  "q1": "Moderate (lower) — momentum huge, but valuation caps it.",
-  "q2": "FAIR — a sentiment dip is opportunity, a concentration crack is a falling knife.",
-  "knockout": "~51% of revenue from one hyperscaler (xAI); a single order cut flatlined growth in 2023.",
+  "q1": "High (lower end) — base FV ~$140 implies +37% from spot, so the base case alone clears +30% (→~$133), with the raised optical guide and ~$9.76 FY28 EPS behind it. Concentration and the habit of selling the beat keep it off 'High (strong)'.",
+  "q2": "FAIR → approaching GIFT — $82 sits below the 52-wk low ($86.49) and only ~+3% above the exact $79.47 200WMA, essentially on the multi-year trend floor. A gift if the drop is sentiment; a warning if xAI is the cause. Diagnose first.",
+  "knockout": "xAI is 51% of revenue and ~55% of receivables; the top three are ~82%. A single-owner (SpaceX/Musk) buyer whose orders cluster around discrete mega-cluster builds — if xAI's surge normalizes before the base broadens, over half of sales and receivables move at once.",
   "payoff": "4.6:1",
-  "fv": "~$105–125",
-  "one": "Wonderful AI-connectivity compounder, full price, concentration is the sword of Damocles.",
-  "ref": 99.0,
-  "fvspine": {
-    "base": 115
+  "fv": "~$140 (bull $215 / bear $78)",
+  "one": "Elite AI-connectivity compounder, pricing power intact, now ~10% cheaper — the risk/reward has genuinely improved, but it remains a bet that two customers keep buying.",
+  "ref": 102.25,
+  "fvspine": { "bear": 78, "base": 140, "bull": 215 },
+  "ts": 20261204,
+  "entry": "build",
+  "entryPrice": "$79–86 band (−20% sweet spot)",
+  "conviction": "HIGHEST CONVICTION",
+  "flags": [
+    { "t": "Knockout — xAI 51% (confirmed) · top-3 ~82%", "c": "bad" },
+    { "t": "AR concentration 81% (A 55% / B 26%)", "c": "bad" },
+    { "t": "Asymmetry Strong — payoff ~4.6:1", "c": "good" },
+    { "t": "Pricing intact · optical guide raised", "c": "good" }
+  ],
+  "coreNote": "no gates · +1 on the price drop (#8)",
+  "apexNote": "Strong — promotes to Highest Conviction",
+  "asymNote": "STRONG (↑ from 17) — payoff ~4.6:1",
+  "munger": {
+    "pass": 3,
+    "partial": 3,
+    "fail": 0,
+    "note": "Three PARTIALs — understandable (edge-of-circle), moat (widening but contested), management (elite execution, heavy SBC)"
   },
-  "ts": 20261207,
-  "entry": "patient",
-  "entryPrice": "toward ~$80 (200WMA)"
+  "mktCap": "$19.3B",
+  "netDebt": "$872.6M net cash, zero debt",
+  "circle": "EDGE",
+  "tech": {
+    "price": "$102.25",
+    "wma": "$79.47",
+    "band": "floor $79–86",
+    "position": "+29% above",
+    "slope": "Rising steeply",
+    "method": "Exact (computed, 4 Dec)",
+    "conf": "HIGH",
+    "t2": "Price $102.25 sits ~+29% above a steeply rising 200-week line (exact $79.47, 4 Dec), converging to ~$84 by Q1'27 (~+$1/wk). Drawdown ~−67% from the 52-wk high ($308.67 → $102). Less extended than the earlier ~$72 estimate implied — but not yet in the value band.",
+    "t3": "The drop narrows the gap. Even after Street PT cuts (~$216 avg, from ~$269), the sell-side still models ~2× from here, while the tape de-rated the multiple from ~25–30× to ~18–21× FY28 — multiple compression, not EPS cuts. That divergence is the whole debate: the sell-side prices the optical TAM; the tape prices the xAI-concentration risk. The Munger-patience sweet spot is the $79–86 band (trend floor → 52-wk low).",
+    "vendor": "200WMA $79.47 exact (computed, 4 Dec), converging ~$84 by Q1'27. 200-DAY SMA $180.49 (Barchart). 52-wk range $86.49–$308.67 (~−67% from high). Street avg PT ~$216 (cut from ~$269); recent cuts Stifel/Mizuho $200, SIG $170, Cowen $175. The bear-case FV ($78) sits on the 200-week floor."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 12, "read": "AEC leadership; process power + switching costs; widening into SiPho optical", "ev": "AEC leadership; process power + switching costs; widening into SiPho optical. Pricing power confirmed intact (GM bridge). Contested by Astera/Marvell/Broadcom." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 10, "read": "NOPAT ~$520M on ~$2.2B invested capital ≈ 24%+, ≫ ~11% WACC; ex-goodwill core >50%", "ev": "NOPAT ~$520M on ~$2.2B invested capital ≈ 24%+, well above ~11% WACC; ex-goodwill core >50%. Wide spread; ~2-year track record." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 8, "read": "Non-GAAP GM 67.6% (+10bps YoY); GAAP drop 100% amort + SBC", "ev": "Non-GAAP GM 67.6% (+10 bps YoY); the GAAP drop is 100% acquisition amortization + SBC. Q3 non-GAAP GM dips ~160 bps on the ZeroFlap optical ramp, not AEC erosion." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 12, "read": "Net cash $872.6M, zero debt, current ratio 6.4× — fortress", "ev": "Net cash $872.6M, zero debt, current ratio 6.4×. Fortress. Offsetting note: $302M foundry purchase commitments vs lumpy demand. Gate clear (G1)." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 9, "read": "TTM OCF $591.3M, FCF $521.8M (FCF/NI ~0.97); FCF less SBC ~$230M", "ev": "TTM OCF $591.3M, FCF $521.8M (FCF/NI ~0.97). FCF less SBC ~$230M. Inventory build is raw+WIP ($245M), not finished goods — forward-production, not stockpile. AR up on 2-customer concentration (81%). No burn → no G2." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 7, "read": "+101.5% YoY; product base broadening (3 optical legs, OmniConnect → $1B FY28)", "ev": "+101.5% YoY; product base broadening (3 optical legs, OmniConnect → $1B FY28). Offset: the customer base re-concentrated in Q2 (51% single customer). Product durability up, customer durability down." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 7, "read": "Fabless; R&D ~24% of rev; optical + OmniConnect + ALC TAM expanding", "ev": "Fabless; R&D ~24% of revenue; optical + OmniConnect + ALC TAM expanding. Blended down by goodwill-heavy M&A." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 6, "read": "At $102: EV/Rev 9.9× · ~28× GAAP FY27 · ~10.5× FY28 non-GAAP · PEG 0.20", "ev": "At $102: EV/Rev 9.9× · ~28× GAAP FY27 · ~10.5× FY28 non-GAAP · PEG 0.20. A ~27% discount to base FV $140 opening up. Froth further out; the forward case is defensible if FY28 lands. Up 1 on the price drop." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 3, "read": "Fast-growing AI-connectivity TAM; hyperscaler/neocloud oligopsony = severe buyer power", "ev": "Fast-growing AI-connectivity TAM; hyperscaler/neocloud oligopsony = severe buyer power (one buyer = half of sales). Growing demand, unfriendly structure." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 1, "read": "Single-customer 51% (55% of AR), capex cyclicality, SBC dilution, $302M locked foundry commitments", "ev": "Single-customer 51% (55% of AR), capex cyclicality, SBC dilution (~11.9M unvested), $302M locked foundry commitments. Multiple single points of failure — see the Invert." }
+  ],
+  "coreGates": "Gates: none (G1/G2/G3 clear). Tier: High Conviction (75). Business scores 1–7, 9, 10 are untouched from the 3 Dec FINAL; only #8 (valuation) moved +1 as price fell to $102 — the market got cheaper on the same facts. #10 (fragility 1/4) is the whole story: a single customer (xAI) is 51% of revenue and 55% of receivables.",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PARTIAL", "where": "Intake", "why": "Clear market (AI-connectivity silicon) with deep analog IP at the edge — but AEC / optical DSP is genuinely technical. Circle: edge." },
+    { "box": "Durable moat", "v": "PARTIAL", "where": "CORE #1", "why": "Pricing intact and widening into optical, but contested by Astera / Marvell / Broadcom." },
+    { "box": "Returns on capital", "v": "PASS", "where": "CORE #2", "why": "ROIC ~24%+ well above ~11% WACC; ex-goodwill core >50%." },
+    { "box": "Management", "v": "PARTIAL", "where": "APEX B", "why": "Elite execution and serial beat-and-raise, offset by heavy SBC (~19% of revenue) and ~11.9M unvested awards." },
+    { "box": "Financial fortress", "v": "PASS", "where": "CORE #4+#5", "why": "Net cash $872.6M, zero debt, real cash generation (FCF/NI ~0.97)." },
+    { "box": "Runway", "v": "PASS", "where": "CORE #6+#7", "why": "Long AI-connectivity runway — optical, OmniConnect, ALC TAM expanding." }
+  ],
+  "invert": [
+    { "t": "xAI concentration shock (the knockout)", "b": "51% of revenue, 55% of AR from xAI — an AEC pre-deployment surge for a mega-cluster build (mgmt sees no 3PL stockpiling). A slip, pause or dual-source hits over half of sales and a premium multiple together. Precedent: a 2023 largest-buyer cut flatlined growth two quarters. The mitigant — ZeroFlap Optics (qualified at 4, pending 6) + OmniConnect (Q4 FY27) → guided 3–5 ≥10% customers — is a plan, not yet realized." },
+    { "t": "AI-capex cycle turns", "b": "A front-loaded build meeting digestion decelerates growth; ~28× GAAP FY27 on falling estimates compresses hard. The $308 → $102 move is the mechanic. $302M of locked foundry commitments add operating leverage to a downturn." },
+    { "t": "Commoditization + dilution", "b": "Astera / Marvell / Broadcom erode AEC/optical share and ASPs while SBC (~$400M+/yr, ~11.9M unvested awards) compounds dilution — and peak-priced RSUs underwater raise a retention risk. The $1.38B of optical M&A answers this but adds integration risk." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 15, "max": 18, "read": "Star in AECs (challenger in broader optical). Now ~67% below the 52-wk high — the entry-vs-high bar is maxed, and the raised optical guide strengthens the Star path. Caveat: off-a-bubble ≠ cheap, and share leadership is niche-specific → 15, not top-band." },
+    { "p": "B · Management & Board (G4)", "score": 12, "max": 16, "read": "Capital allocation 3/5 (~$1.38B across 3 optical deals; dilutive, thesis ramping). Alignment 3/4 (founder stakes vs heavy SBC). Board/delivery 3/4 · 3/3 (serial beat-and-raise; optical guide raised). G4: none. Flag: SBC ~19% of revenue; ~11.9M unvested awards, many granted near the $200–220 peak (now underwater) — a live dilution and retention watch." },
+    { "p": "C · Bull / Base / Bear", "score": 4, "max": 6, "read": "Base FV ~$140 (optical >$600M, FY28 EPS ~$9.76, concentration eases). Bull ~$215 (OmniConnect + optical compound, FY28 beats). Bear ~$78 (Customer A surge rolls over, multiple compresses to the 200WMA)." }
+  ],
+  "apexTotalNote": "APEX 31/40 — Strong. CORE High Conviction × APEX Strong → Promote → Highest Conviction.",
+  "apexCases": {
+    "base": { "fv": "~$140", "t": "Optical >$600M; FY28 non-GAAP EPS ~$9.76; concentration eases to 3–5 customers; ~14–15× normalizes." },
+    "bull": { "fv": "~$215", "t": "OmniConnect + optical compound; FY28 beats; multiple holds — meets the trimmed Street average." },
+    "bear": { "fv": "~$78", "t": "Customer A surge rolls over / capex digestion; FY28 misses; multiple compresses to the rising 200WMA." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "$215", "pct": "+111%", "driver": "OmniConnect + optical compound, FY28 beats, multiple holds" },
+    { "case": "Base", "fv": "$140", "pct": "+37%", "driver": "Optical >$600M, FY28 EPS ~$9.76, concentration eases" },
+    { "case": "Bear", "fv": "$78", "pct": "−24%", "driver": "xAI surge rolls over, FY28 miss, multiple to the 200WMA" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 4, "max": 5, "note": "Bear $78 / Base $140 / Bull $215 vs $102 — anchored to 10-Q-verified inputs + FY28 consensus." },
+    { "m": "M2 · P(+30%) — Q1", "score": 5, "max": 6, "note": "HIGH (lower). Base FV already +37% from spot → the base case alone clears +30%, with a live catalyst (optical ramp). Concentration + 'sells on beats' cap the top." },
+    { "m": "M3 · −20% test — Q2", "score": 4, "max": 6, "note": "FAIR → GIFT edge. $82 is below the 52-wk low and ~+3% above the exact $79.47 200WMA — on the trend floor. Gift if sentiment; warning if xAI cracks." },
+    { "m": "M4 · Payoff ratio", "score": 5, "max": 5, "note": "Bull:Bear ≈ 4.6:1 — ≥3:1 with a plausible base. EV clearly positive after weighting; the price drop did this." },
+    { "m": "M5 · Margin of safety / trap", "score": 2, "max": 3, "note": "~27% discount to base FV; thin but real cushion to a conservative anchor. Not a value trap — growth real, margins intact. Caution: concentration." }
+  ],
+  "asymFlags": [
+    "Approaching Build-to-Weakness — Asymmetry Strong, payoff ~4.6:1, base +37%",
+    "Dominant risk — single customer 51% / 55% of AR; diagnose any drawdown before averaging down"
+  ],
+  "asymEV": "The ~10% drop to $102 widened the upside (+111% to bull) and shrank the downside (−24% to bear) at once — payoff ~4.6:1, EV clearly positive after weighting. But the whole position rides on two customers continuing to buy: on any further fall, identify the trigger (sentiment vs xAI) before acting.",
+  "ladder": [
+    { "rung": "Now", "price": "$102", "val": "~28× GAAP FY27 · 9.9× EV/Rev · ~10.5× FY28 non-GAAP", "vs": "+29%", "label": "Accumulation Range", "tone": "hc", "note": "Froth further out; ~27% to base FV. Re-check the top-customer % every print." },
+    { "rung": "−10%", "price": "$92", "val": "~25× GAAP FY27 · near 52-wk low", "vs": "+16%", "label": "Accumulation / Deep-Value", "tone": "hc", "note": "MoS improving if the thesis holds." },
+    { "rung": "−20%", "price": "$82", "val": "~22× GAAP FY27 · ~8.4× FY28 non-GAAP · below 52-wk low", "vs": "+3%", "label": "Deep-Value / Reassess", "tone": "hc", "note": "$82 ≈ the exact 200WMA ($79.47) — the trend floor. Gift if sentiment; warning if xAI is the cause — diagnose first." }
+  ],
+  "ladderNote": "Approaching Build-to-Weakness. The bear-case FV ($78) sits on the computed 200-week floor ($79.47), so the −20% rung ($82) and long-term support coincide. The Munger-patience sweet spot is the tight $79–86 band. The one gate on 'buy weakness': confirm any drop is sentiment, not xAI.",
+  "synthesis": "Verification is complete from the Q2 call and 10-Q. The thesis reduces to a timing race: can ZeroFlap Optics (qualified at 4 customers, 6 pending) and OmniConnect (pulled to Q4 FY27) broaden the base to the guided 3–5 ≥10% customers before xAI's surge — 51% of revenue, 55% of receivables, confirmed — normalizes? The business thesis is unchanged; the ~10% drop to $102 improved the risk/reward (payoff ~4.6:1, Asymmetry Strong), base FV ~$140 (+37%). An elite AI-connectivity compounder with pricing power intact and a fortress balance sheet ($872.6M cash, zero debt), now ~10% cheaper — but it remains a bet that two customers keep buying. I did not get more bullish on Credo; the market got cheaper on the same facts.",
+  "verify": [
+    { "s": "verified", "t": "Customer A = xAI (confirmed on the Q2 call) — a single-owner (SpaceX/Musk) buyer; 51% of revenue, 55% of AR. More air-pocket risk than a diversified hyperscaler." },
+    { "s": "watch", "t": "Diversification path (THE CRUX) — ZeroFlap Optics qualified at 4, pending 6; OmniConnect pulled to Q4 FY27; guided 3–5 ≥10% customers. A realized-vs-promise watch; Q3's +20% QoQ is the first test." },
+    { "s": "watch", "t": "FY28 consensus durability — non-GAAP EPS ~$9.67–$9.87; PT cuts were multiple compression (25–30× → 18–21×), not EPS cuts. Models assume ~$930M/qtr by Q2 FY28." },
+    { "s": "verified", "t": "Exact 200-week SMA $79.47 (4 Dec), converging ~$84 by Q1'27; the bear-case FV ($78) sits right on this floor." },
+    { "s": "verified", "t": "Q2 FY27 10-Q (filed 2 Dec 2026): revenue $540.2M (+101.5%), GAAP/non-GAAP GM 63.9%/67.6%, cash $872.6M zero debt, concentration 51%/21% (top-3 ~82%), AR 55%/26%." }
+  ],
+  "category": "AI connectivity · AEC + optical DSP",
+  "coreSub": [
+    "High Conviction (75) · no gates",
+    "+1 on the price drop (#8)",
+    "fragility 1/4 — xAI 51%"
+  ],
+  "apexSub": [
+    "Strong — promotes to Highest",
+    "Star in AECs, ~67% off high",
+    "SBC ~19% of rev flag"
+  ],
+  "asymSub": [
+    "STRONG (↑ from 17)",
+    "payoff ~4.6:1, base +37%",
+    "the drop did the work"
+  ],
+  "mungerSub": [
+    "3 PASS · 3 PARTIAL",
+    "understandable / moat / mgmt",
+    "contested + heavy SBC"
+  ]
 }

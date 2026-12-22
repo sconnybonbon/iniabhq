@@ -3,7 +3,7 @@
   "tk": "LSE:WISE",
   "name": "Wise",
   "sector": "Fintech · Payments",
-  "date": "Oct 2026",
+  "date": "24 Oct 2026",
   "price": "822p",
   "cur": "GBP",
   "status": "final",
@@ -14,34 +14,153 @@
   "asym": 16,
   "wma": -2,
   "slope": "rising",
-  "conf": "LOW",
-  "thesis": "A wonderful, widening-moat cross-border payments compounder at a fair price — but today's earnings are flattered by interest income on a $39bn float, and management guides margins down.",
+  "conf": "LOW-MED",
+  "thesis": "A genuinely wonderful, widening-moat cross-border payments compounder at a fair price — but in FY26 ~100% of operating profit came from interest on customer float, the transfer business ran break-even by design, and EPS fell. Quality is not in doubt; a bargain entry is.",
   "whyCore": [
-    "Customers +21% to 19M, volume +31% to $243.5bn, holdings +40% to $39bn.",
-    "Fortress balance sheet (~£1.4bn net cash, ~98% FCF conversion), widening infra moat.",
+    "Customers +21%, volume +31%, holdings +40% — all organic, huge under-penetrated TAM.",
+    "Fortress balance sheet (~£1.4bn own net cash, ~98% FCF conversion), widening infra/scale moat.",
     "But net interest income ~$609M ≈ 100% of operating profit — the transfer business ran ~break-even."
   ],
   "whyApex": [
-    "APEX 30/40 Strong — mechanically promotes CORE 77 to Highest Conviction.",
-    "Governance flag: CEO regulatory-conduct issue + dual-class voting extension.",
-    "The promote is marginal — quality and payoff verdicts diverge."
+    "APEX 30/40 Strong (just) — mechanically promotes CORE 77 to Highest Conviction.",
+    "Governance flag: CEO FCA/HMRC conduct issue + dual-class voting to ~2035.",
+    "The promote is marginal and mechanical — quality and payoff verdicts diverge."
   ],
   "whyAsym": [
-    "200WMA ~822p vs ~840p → ~2% below a rising line.",
+    "200WMA ~840p, price 822p → ~2% below a rising line (LOW–MED conf).",
     "−20% (~658p) is the Munger-patience sweet spot — gift if technical, warning if an NII crack.",
-    "Payoff ~3.0:1; base FV ~920p."
+    "Payoff ~3.0:1, prob-weighted EV ~968p (+18%); base FV ~920p."
   ],
-  "q1": "Moderate — base FV ~+12%; +30% needs an EPS re-accel or re-rate vs a falling-rate drag.",
-  "q2": "FAIR — ~658p ≈ 15–17x fwd is a gift if technical, a warning if an NII/elasticity crack.",
-  "knockout": "Rates fall and gut interest income (~100% of operating profit) while price cuts fail to buy volume.",
+  "q1": "Moderate — base FV implies only ~+12%; +30% (≈1,069p) needs EPS re-acceleration or a re-rate, against a falling-rate NII drag. Street avg target ~1,157p sees it.",
+  "q2": "FAIR — ~658p ≈ 15–17× fwd is cheap for a ~17% compounder: a gift if the drop is technical/sentiment, a warning if it is an NII / price-elasticity crack. The trigger decides.",
+  "knockout": "Rates fall and gut net interest income (≈100% of operating profit) at the same time the aggressive price cuts fail to buy offsetting volume elasticity — plausible 40–60% permanent impairment.",
   "payoff": "3.0:1",
-  "fv": "~920p",
-  "one": "Wonderful widening-moat compounder, fair price, rate-flattered earnings, founder-controlled.",
+  "fv": "~920p (bull 1,350p / bear 650p)",
+  "one": "Wonderful widening-moat compounder — fair price, rate-flattered earnings, founder-controlled. Patience on entry beats chasing.",
   "ref": 8.22,
-  "fvspine": {
-    "base": 9.2
-  },
+  "fvspine": { "bear": 6.5, "base": 9.2, "bull": 13.5 },
   "ts": 20261024,
   "entry": "patient",
-  "entryPrice": "~658p (−20% sweet spot)"
+  "entryPrice": "~658p (−20% sweet spot)",
+  "conviction": "HIGHEST CONVICTION (promoted, marginal)",
+  "flags": [
+    { "t": "Governance flag — CEO conduct + dual-class", "c": "bad" },
+    { "t": "Asymmetry Adequate — entry fair, not a gift", "c": "neutral" },
+    { "t": "Rate-flattered earnings", "c": "neutral" }
+  ],
+  "coreNote": "no gates · top of band (65–77)",
+  "apexNote": "Strong (just) — mechanically promotes to Highest",
+  "asymNote": "Adequate — payoff fair, entry-sensitive",
+  "munger": {
+    "pass": 4,
+    "partial": 2,
+    "fail": 0,
+    "note": "Two PARTIALs — moat durability vs deliberate price erosion, and management governance (dual-class + CEO conduct flag)"
+  },
+  "mktCap": "£8.4bn / ~$11bn",
+  "netDebt": "~£1.4bn own net cash",
+  "circle": "IN (edge)",
+  "tech": {
+    "price": "822p",
+    "wma": "~840p",
+    "band": "835–845p · reconstructed",
+    "position": "~2% below",
+    "slope": "Rising (modestly)",
+    "method": "Reconstructed from monthly closes (T1 #3)",
+    "conf": "LOW-MED",
+    "t2": "Price ~822p sits ~2% below a modestly rising 200-week line (sub-600p 2022–23 prints rolling off, replaced by 820–900p). Price is ~25–33% below its 2025 highs (~1,100–1,225p). Pulling back to a rising long-term line on a quality business is the classic Munger-patience value-entry setup — but a dear chart doesn't condemn and this one doesn't rescue: it reads near fair, not deeply discounted.",
+    "t3": "Corroborates the fundamental read. Crucially, much of the de-rate from ~1,100p to ~820p is technical — FTSE / UK-tracker ejection on the move to a secondary LSE listing — rather than fundamental deterioration, which is what makes the pullback interesting rather than alarming. The confluence worth waiting for: a further leg toward the rising 200-week line / sub-760p driven by sentiment, not by a broken Nov print.",
+    "vendor": "200WMA ≈ 835–845p estimated from reconstructed monthly closes — LOW–MED confidence, [to verify] with ≥200 weekly GBp closes. Price ~25–33% below the 2025 high (~1,100–1,225p); 52-wk range ~754–1,101p. Much of the drawdown is technical (index-tracker ejection on the listing move)."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 12, "read": "Scale / process / counter-positioning, widening — but take-rate self-erosion & crowded fintech cap it", "ev": "Scale economies (lowest-cost provider), Process Power (direct domestic-rail integrations — Brazil, Japan), Counter-Positioning vs banks, growing switching costs. Direction widening — but deliberate take-rate self-erosion and a crowded fintech space cap it." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 11, "read": "ROE ~27% (was ~41%); capital-light ROIC very high & consistent vs ~9–10% WACC", "ev": "ROE ~27% (was ~41%); capital-light, so ROIC on operating capital is very high, wide and consistent vs ~9–10% WACC. Trim: part of the spread is rate-driven, not operational." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 6, "read": "GM ~84%; has pricing power but deliberately cuts price; IBT margin falling by design (37%→26%)", "ev": "Gross margin ~84%; has pricing power but deliberately cuts price (take rate 0.58→0.52→0.50). IBT margin falling by design (37%→26%, heading to 20–25% then 15–20%)." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 11, "read": "Own net cash ~£1.4bn, negligible debt, interest cover >20× — fortress; no gate breach", "ev": "Own net cash ~£1.4bn, negligible real debt, interest cover >20×, no maturity wall. Fortress on its own capital. No gate breach (G1)." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 8, "read": "Underlying FCF conversion ~98%; but ~all op profit is NII, transfer business ~breakeven", "ev": "Underlying FCF conversion ~98% (genuinely cash-generative). Quality caveat: ~all operating profit is net interest income; the transaction business ≈ breakeven; stock-comp real (~$72m), masked by EST buybacks. Conversion strong → no burn, no gate breach (G2)." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 9, "read": "Customers +21%, volume +31%, holdings +40% — organic, huge TAM; near-term EPS muted", "ev": "Customers +21%, volume +31%, holdings +40% — all organic, huge under-penetrated TAM. Not a melting ice cube. Trim: near-term EPS growth muted by margin normalization." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 7, "read": "Long capital-light runway, high incremental returns; ROI on price-cut-funded volume unproven in earnings", "ev": "Long runway, capital-light, high incremental returns; marketing +62%, infra build. Open question: the ROI on price-cut-funded volume isn't yet proven in earnings." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 7, "read": "~22× trailing / ~19.6× fwd / ~18× ex-cash; fair with modest upside — not cheap", "ev": "~22× trailing / ~19.6× fwd / ~18× ex-cash. Reverse-DCF implies ~12–15% sustainable EPS growth — credible but requires margin stabilization. Fair, with modest upside — not cheap." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 4, "read": "Large, structurally growing cross-border payments; competitive + heavy regulation", "ev": "Cross-border payments: large, structurally growing, durable demand. Trim: competitive (Revolut, Airwallex, Remitly, banks, stablecoin rails) + heavy multi-jurisdiction regulation." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 2, "read": "Rate-dependence of profit, take-rate over-cut, safeguarding, founder control", "ev": "Multiple real single-points-of-sensitivity: rate-dependence of profit, take-rate over-cut, regulatory/safeguarding, founder control. None an immediate knockout; balance sheet robust." }
+  ],
+  "coreGates": "Gates: none breached (G1 ok · G2 ok · G3 ok). Tier after gates: High Conviction (65–77), top of band. The whole bear case lives in two soft scores — #5 (earnings quality) and #8 (valuation). If you believe NII is a durable, growing pillar (balances +40%/yr), 77 is fair; if it's a rate-cycle gift masking a breakeven core, #5 should be a 6–7 and CORE drifts to 75.",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PASS", "where": "Intake", "why": "Move money across borders cheaper than banks, earn interest on the balances left behind, sell the rails to banks. Only the NII rate-sharing mechanics are complex. Circle: IN (edge)." },
+    { "box": "Durable moat", "v": "PARTIAL", "where": "CORE #1", "why": "Real, widening infra / scale / counter-positioning moat — self-limited by the deliberate low-margin model and a crowded field." },
+    { "box": "Returns on capital", "v": "PASS", "where": "CORE #2", "why": "High, consistent ROE/ROIC well above WACC — but partly rate-flattered now." },
+    { "box": "Management", "v": "PARTIAL", "where": "APEX B", "why": "Elite execution + high skin-in-the-game, offset by dual-class control to ~2035 and the CEO's prior FCA/HMRC conduct flag." },
+    { "box": "Financial fortress", "v": "PASS", "where": "CORE #4+#5", "why": "Own net cash ~£1.4bn, no real debt, >20× interest cover, ~98% FCF conversion." },
+    { "box": "Runway", "v": "PASS", "where": "CORE #6+#7", "why": "Multi-trillion TAM, ~$240bn handled, long capital-light reinvestment runway." }
+  ],
+  "invert": [
+    { "t": "Rate-and-reinvestment double hit (the knockout)", "b": "A sustained global easing cycle collapses net interest income (≈ the entire operating profit) at the same time the aggressive price cuts fail to produce offsetting volume elasticity. The transaction business stays breakeven while its interest crutch shrinks; earnings reset structurally lower; the growth multiple compresses to low-teens on lower earnings. Plausible 40–60% permanent impairment — the single most dangerous path." },
+    { "t": "Commoditization / moat-erosion", "b": "Cross-border transfer becomes a race to zero as banks close the gap, Revolut/Airwallex/Remitly compete on price, and stablecoin/on-chain rails undercut. Take rate keeps falling but volume growth decelerates — the flywheel stops compounding value and Wise becomes a low-margin utility rather than a compounder." },
+    { "t": "Governance / regulatory shock", "b": "A safeguarding or customer-funds rule change forces more capital or more interest pass-through, structurally lowering returns; or a key-person/governance event (CEO controls ~50% of votes to ~2035, carries a prior FCA/HMRC 'deliberate defaulter' conduct history) triggers a de-rate. Lower probability, real tail given concentrated control." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 14, "max": 18, "read": "Star (high-growth market, leader in the digital-transparent niche), leaning Question-Mark on absolute share. Entry bar: price ~25–33% below its 52-week high clears the ≥20%-below rule. Trimmed for the Star/QM share ambiguity." },
+    { "p": "B · Management & Board (G4)", "score": 12, "max": 16, "read": "Capital allocation 3.5 · Alignment 4 (founder 18% econ, insiders ~36%) · Board independence 2 (dual-class to ~2035, co-founder Hinrikus opposed the bundling, proxy-adviser concern) · Delivery 2.5. GATE G4 not triggered — the CEO's FCA/HMRC 'deliberate defaulter' matter is a conduct flag, not fraud/restatement — but the flag stands and holds Board independence at 2/4." },
+    { "p": "C · Bull / Bear / Base", "score": 4, "max": 6, "read": "Solid, balanced, modest upside skew. Base ~920p (+12%), Bull ~1,350p (+64%), Bear ~650p (−21%) — FVs attached for the payoff math." }
+  ],
+  "apexTotalNote": "APEX 30/40 — Strong, just clearing the 30 threshold. CORE 77 (High Conviction) × APEX Strong → matrix = Promote → Highest Conviction. The promote is marginal and mechanical (CORE one point off the band ceiling; APEX exactly on the Strong line), so it is reported with the Chair's restraint and the Asymmetry overlay — not as an unqualified upgrade.",
+  "apexCases": {
+    "base": { "fv": "~920p", "t": "Volume compounds mid-teens as price cuts drive elasticity; margins stabilize 20–25%; NII holds on balance growth; EPS re-accelerates by FY28." },
+    "bull": { "fv": "~1,350p", "t": "Platform/infra adoption inflects, transaction economics turn profitable, rates hold; EPS compounds 20%+; re-rates to ~28–30×." },
+    "bear": { "fv": "~650p", "t": "Rate cuts gut NII while elasticity disappoints; margins reset toward 15%; multiple compresses; EPS flat-to-down." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "1,350p", "pct": "+64%", "driver": "Platform inflects, economics turn profitable, rates hold, re-rate" },
+    { "case": "Base", "fv": "920p", "pct": "+12%", "driver": "Mid-teens volume, margins stabilize 20–25%, NII holds" },
+    { "case": "Bear", "fv": "650p", "pct": "−21%", "driver": "Rate cuts gut NII, elasticity disappoints, multiple compresses" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 4, "max": 5, "note": "Coherent: 650 / 920 / 1,350p anchored on fwd P/E & owner earnings." },
+    { "m": "M2 · P(+30%) — Q1", "score": 3, "max": 6, "note": "Moderate. +30% ≈ 1,069p; base gives only +12%. Needs EPS re-accel or re-rate vs an NII rate drag. Street avg target ~1,157p sees it; muted near-term EPS tempers it." },
+    { "m": "M3 · −20% test — Q2", "score": 4, "max": 6, "note": "FAIR. At ~658p ≈ 15–17× fwd, cheap for a ~17% compounder — gift if sentiment/technical, warning if an NII/elasticity crack. The trigger decides." },
+    { "m": "M4 · Payoff ratio", "score": 4, "max": 5, "note": "Raw bull:bear ≈ 3.0:1. Prob-weighted EV ≈ 968p (~+18%). But the 3:1 rides a ~30% bull." },
+    { "m": "M5 · Margin of safety / trap", "score": 1, "max": 3, "note": "Thin. Conservative/normalized-NII FV ≈ 780–850p ≈ today's price → little cushion. Not a value trap; just no margin of safety here." }
+  ],
+  "asymFlags": [
+    "Payoff-Fair / Entry-sensitive — quality largely in the price",
+    "No Build-to-Weakness (needs Strong + GIFT); no Fragile-to-Weakness (needs M3 TRAP)"
+  ],
+  "asymEV": "Weights ~30% bull / 40% base / 30% bear. Math leans positive (+18% EV) but a fat 3:1 ratio hangs off a bull that needs rates to hold and elasticity to work. Strip the bull and base+bear is roughly balanced — this is a quality hold at a fair price, not a coiled-spring mispricing.",
+  "ladder": [
+    { "rung": "Now", "price": "822p", "val": "~22× TTM / ~19.6× fwd", "vs": "−2%", "label": "Entry Range — fair", "tone": "ctx", "note": "Quality call met; payoff only adequate. Acceptable, not a gift." },
+    { "rung": "−10%", "price": "~740p", "val": "~20× TTM / ~17.5× fwd", "vs": "−12%", "label": "Accumulation — watch trigger", "tone": "hc", "note": "Below a rising 200WMA. Attractive if driven by sentiment, not a broken Nov print." },
+    { "rung": "−20%", "price": "~658p", "val": "~17.5× TTM / ~15.5× fwd", "vs": "−22%", "label": "Deep-Value — reassess", "tone": "hc", "note": "The Munger-patience sweet spot — confluence of value & a rising support line. Gift on a technical drop; reassess if NII/elasticity cracked." }
+  ],
+  "ladderNote": "The lower rungs line up with a rising 200-week line — the confluence of value and long-term support. But much of the de-rate from ~1,100p was technical (FTSE/UK-tracker ejection on the listing move), so the −20% rung is a gift only if the next leg is sentiment, not the Nov H1 FY27 print breaking.",
+  "synthesis": "The numbers promote it to Highest Conviction and the arithmetic stands — but reported with both hands visible. This is a wonderful, widening-moat business at a fair price, whose current earnings are flattered by rates and controlled by a founder with a conduct asterisk. The quality verdict (Highest Conviction) and the payoff verdict (Adequate — fair entry) genuinely diverge: in FY26 ~100% of operating profit came from net interest income on customer float, the transfer business ran ~breakeven by design, and EPS fell on +19% revenue. You are not paid much to be early at 822p. Patience on entry — toward the rising 200-week line, if the Nov H1 FY27 print holds — is where this thesis is actually won.",
+  "verify": [
+    { "s": "watch", "t": "True 200-week MA from ≥200 actual weekly GBp closes (current is reconstructed from monthly; LOW–MED). Firms the entry read and the ladder." },
+    { "s": "watch", "t": "FY26 statutory vs underlying split — exact NPAT, underlying PBT/FCF, and the precise own net-cash figure (~£1.4bn used). Anchors #5, #8 and the spine." },
+    { "s": "watch", "t": "NII rate-sensitivity disclosure — the company's £/$ earnings impact per 100bp move, and the balance-growth offset. This is the knockout variable." },
+    { "s": "watch", "t": "Price-elasticity evidence — H1 FY27 (12 Nov 2026): is the 0.50% take rate converting to volume above the ~17.5% revenue guide? Direct test of the bull case." },
+    { "s": "watch", "t": "US index / passive-flow eligibility given the Jersey holdco (Nasdaq-100 / MSCI USA) — the 'US re-rate' catalyst is softer than headlines imply." },
+    { "s": "watch", "t": "Exact share count & buyback mechanics (>$500m programme; reconcile the £8.4bn vs £8.0bn cap discrepancy)." },
+    { "s": "verified", "t": "FY26 (y/e 31 Mar 2026): net revenue $2,502.8m (+19%), IBT $660.4m, NII $609.2m ≈ 100% of operating income; diluted EPS down ~8% YoY (company results)." }
+  ],
+  "category": "Cross-border payments · fintech",
+  "coreSub": [
+    "High Conviction — top of band (77)",
+    "no gates breached",
+    "#5 & #8 carry the bear case"
+  ],
+  "apexSub": [
+    "Strong (just) — promotes to Highest",
+    "marginal & mechanical promote",
+    "G4 conduct flag raised, not triggered"
+  ],
+  "asymSub": [
+    "Adequate — payoff fair here",
+    "3.0:1 raw, EV +18%",
+    "no MoS at 822p (M5 1/3)"
+  ],
+  "mungerSub": [
+    "4 PASS · 2 PARTIAL",
+    "moat (price erosion) + management",
+    "rate-flattered returns"
+  ]
 }
