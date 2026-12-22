@@ -3,8 +3,8 @@
   "tk": "ASX:YAL",
   "name": "Yancoal Australia",
   "sector": "Energy · Coal",
-  "date": "Dec 2026 · DRAFT",
-  "price": "~5.80",
+  "date": "6 Dec 2026",
+  "price": "5.81",
   "cur": "AUD",
   "status": "draft",
   "tier": "High Conviction",
@@ -14,34 +14,152 @@
   "asym": 15,
   "wma": 0,
   "slope": "flat",
-  "conf": "EST",
-  "thesis": "Elite low-cost (A$92/t) scarce-asset miner, fortress net cash, ~0.86x NTA — but priced for structural decline. Fair not cheap, not a compounder. Prompted by a Porcupine Capital bull thread I judged directionally right but overreaching.",
+  "conf": "LOW",
+  "thesis": "A genuinely elite, scarce, low-cost miner with a fortress balance sheet — priced roughly fairly for a business the market treats as a melting ice cube, not a compounder. Real optionality on coal prices; not the +50% layup the bull thread implies.",
   "whyCore": [
-    "Lowest-quartile cost curve; cornered-resource / permit scarcity widening.",
-    "Fortress net-cash balance sheet, trades ~0.86x NTA.",
-    "But trough ROIC ~3–6% < WACC; 85%-thermal melting ice cube."
+    "Cornered resource (irreplaceable permits), bottom-of-curve A$92/t cost, net cash ~A$2.0bn, below NTA.",
+    "But pure price-taker, 85% thermal (secular decline), 62% SOE control.",
+    "CORE 66 — the very bottom of the High Conviction band; treat the tier as borderline."
   ],
   "whyApex": [
-    "APEX 25/40 Adequate — can't promote past the CORE.",
-    "Governance flag: 62% Chinese SOE parent + related-party coal sales.",
-    "Capital returns real but SOE control under-disclosed."
+    "APEX 25/40 Adequate — cannot promote. Cash Cow with an interrupted ROIC record.",
+    "Governance flag: 62% Yankuang/Shandong SOE parent + related-party coal sales.",
+    "Management operationally excellent; minorities are passengers, not principals."
   ],
   "whyAsym": [
-    "200WMA ~A$5.80 and flat, price sitting on it — the market's four-year verdict.",
-    "−20% reads FAIR (coal-price drop = repricing, not a gift).",
-    "Payoff ~1.7:1; base FV ~A$6.00–6.50."
+    "Price sits essentially on a flat four-year 200WMA (~A$5.80, LOW conf) — the market's standing verdict.",
+    "−20% (A$4.65) is most likely coal prices rolling over — which cuts the earnings too.",
+    "Payoff 1.7:1; base FV A$6.25 (bull A$8.50 / bear A$4.25)."
   ],
-  "q1": "Moderate — needs a coal-price or sentiment re-rate.",
-  "q2": "FAIR — a fall is the cycle repricing, not a mispricing.",
-  "knockout": "SOE minority value extraction or accelerated thermal demand destruction.",
+  "q1": "Moderate — base FV implies only ~+8%. +30% (A$7.55) needs the coal-price deck to stay firm and a re-rate. Live catalysts: realised-price lag catching spot, HVO federal approval, Kestrel earnings commencing.",
+  "q2": "FAIR — not a clean gift. A 20% fall in YAL is most likely coal prices rolling over, which cuts the earnings too. Net cash + bottom-of-curve costs cushion it, but a cheap chart doesn't rescue a cracked commodity.",
+  "knockout": "62% SOE parent (Yankuang/Shandong) extracts minority value via related-party deals — or thermal demand destruction strands 85% of volume.",
   "payoff": "1.7:1",
-  "fv": "A$6.00–6.50",
-  "one": "Cheap, armed balance sheet, but a decaying asset under SOE control.",
-  "ref": 5.8,
-  "fvspine": {
-    "base": 6.25
-  },
-  "ts": 20261205,
+  "fv": "A$6.25 (bull A$8.50 / bear A$4.25)",
+  "one": "Elite low-cost scarce-asset miner, fortress balance sheet, priced for structural decline — a fair-value cash machine with a free option on coal prices.",
+  "ref": 5.81,
+  "fvspine": { "bear": 4.25, "base": 6.25, "bull": 8.5 },
+  "ts": 20261206,
   "entry": "patient",
-  "entryPrice": "~A$5.80 (on the line)"
+  "entryPrice": "Fair at ~A$5.80; lower rungs are Watch (confirm prices)",
+  "conviction": "HIGH CONVICTION (low end) · Governance-flagged",
+  "flags": [
+    { "t": "DRAFT pass", "c": "neutral" },
+    { "t": "Governance flag — 62% SOE control", "c": "bad" },
+    { "t": "Asymmetry — payoff moderate / entry-sensitive", "c": "neutral" }
+  ],
+  "coreNote": "no gates · bottom of band (borderline)",
+  "apexNote": "Adequate — cannot promote; governance-flagged",
+  "asymNote": "Adequate — payoff moderate, entry-sensitive",
+  "munger": {
+    "pass": 2,
+    "partial": 4,
+    "fail": 0,
+    "note": "Four PARTIALs — moat (shrinking pond), returns (cyclical), management (SOE control), runway (flat volumes). A good cyclical at a fair price, not a compounder."
+  },
+  "mktCap": "A$7.67bn",
+  "netDebt": "~A$2.0bn net cash (pre-Kestrel)",
+  "circle": "IN",
+  "tech": {
+    "price": "A$5.81",
+    "wma": "~A$5.80",
+    "band": "A$5.75–5.90 · est",
+    "position": "~0% (on line)",
+    "slope": "Flat",
+    "method": "Estimated off year-end closes (T1 #3)",
+    "conf": "LOW",
+    "t2": "Price A$5.81 sits ~0% from the line (dead on it), and the line is ~flat. Neither a rising-line value entry nor a falling-line value trap — the most neutral possible read: the market's four-year clearing price is exactly where YAL trades today.",
+    "t3": "The chart contradicts the bull's valuation, and that tension is the finding. CORE #8 lands fair value modestly above spot (~A$6.00–6.50 base); the Porcupine bull lands A$8.72 (+50%). Through a full super-cycle — including the A$3.6bn-NPAT blow-off of 2022 — the market has repeatedly re-anchored YAL to ~A$5.80. A business the market genuinely believed compounded would not sit flat on its own four-year mean. The flat line is the market pricing cyclical, decaying cash flows.",
+    "vendor": "200WMA ~A$5.75–5.90 estimated off year-end closes (FY22 A$6.06 · FY23 A$4.95 · FY24 A$6.50 · FY25 A$4.96 · now A$5.81), inside a ~A$4.31–7.52 range — LOW confidence, [to verify] with ≥200 weekly closes or a plotted chart. NTA A$6.73 (trades 0.86× NTA). 2025 cash cost A$92/t (bottom of curve); net cash ~A$2.0bn pre-Kestrel."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 11, "read": "Cornered resource (irreplaceable permits) + scale + cost power; scarcity widening but thermal eroding → net stable", "ev": "Cornered resource (irreplaceable permits — a new mine takes years, few make it), scale (44.2Mt, largest pure-play, NCIG/PWCS infrastructure equity), process/cost power (A$92/t, bottom decile). Direction: scarcity widening but thermal demand eroding → net stable. A widening moat over a shrinking pond." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 8, "read": "Wildly cyclical: trough ROIC ~3–6% (<WACC), mid 17–26%, peak >50%; above WACC through cycle but inconsistent", "ev": "Wildly cyclical: trough ROIC ~3–6% (2025, below WACC), mid-cycle 17–26%, peak >50% (2022). Above WACC through the cycle but inconsistent, and the trough dips below. A buyer must decide which part of the cycle they're underwriting." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 6, "read": "EBITDA margin 65%(22)→24%(25); pure price-taker, zero pricing power; low-cost base holds trough margins", "ev": "Operating EBITDA margin 65% (2022) → 24% (2025/1H26). A pure price-taker — sells at index, zero pricing power. But the low-cost base holds margins at the trough better than peers." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 11, "read": "Net cash A$2.03bn at 1H26; post-Kestrel ~net-neutral; covenants huge headroom", "ev": "Net cash A$2.03bn at 1H26 (only A$60m leases). Post-Kestrel: drew ~US$1.2bn → ~net-cash-neutral/modest net debt, still <0.5× EBITDA. Covenants (gearing <45%, cover >5×, net worth >A$6.5bn) have huge headroom. −1 for Kestrel debt + US$550m contingent. Gate clear (G1)." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 9, "read": "FY25 OCF A$1,257m vs NPAT A$440m (>100% conversion); clean audit; EBITDA→NPAT gap is real D&A", "ev": "FY25 OCF A$1,257m vs NPAT A$440m (conversion >100% via D&A add-back); FCF ~A$506m; unqualified audit, no aggressive accruals. The gap is the story: EBITDA A$1,416m → NPAT A$440m is driven by real D&A (A$778m, reserve depletion you literally cannot replace) + capex A$751m. No gate breach (G2)." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 5, "read": "Volume flat ~43Mt; one-off Kestrel step-up + met mix; 85% thermal = secular decline; maturity floored", "ev": "Volume flat ~43Mt post-Kestrel (44.2→43.0 to 2031E). One-off Kestrel step-up + mix shift to met; long reserve life (HVO +19yr, OC3 +30Mt, Kestrel 164Mt/25yr) — but 85% thermal is secular decline. Maturity floored, not penalised." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 4, "read": "Structurally limited — can't build new mines; brownfield + dividends; Kestrel a full-price inorganic redeploy", "ev": "Structurally limited — can't build new mines; brownfield extensions (good economics, small scale) + return capital via dividends. Kestrel was a big inorganic redeploy at a full price (US$1.85bn + US$550m contingent). Fine for a value name, thin for a compounder." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 7, "read": "Base normalised NPAT ~A$1.0bn → ~7.7× with net-cash support; 0.86× NTA; prices decline, not perfection", "ev": "Method: normalised owner-earnings / NPAT (Munger-compliant, not EV/EBITDA). Base normalised NPAT ~A$1.0bn at current (3Q26) realised prices → ~7.7× with net-cash support; trades below NTA (0.86×, NTA A$6.73). Reverse read: price embeds flat ~A$0.70–0.80/sh earnings at ~11–12% — the market prices decline, not perfection. Modest MoS, real downside if prices revert." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 3, "read": "Supply attractive (can't add capacity) but demand secular headwind + policy risk; met more durable; net neutral", "ev": "Supply attractive (consolidating, near-impossible to add capacity) but demand-side secular headwind + policy risk (Safeguard Mechanism, carbon, approvals). Met more durable than thermal. Net neutral." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 2, "read": "Extreme cyclicality, single-commodity, policy/approval risk, 62% SOE control, FX; net cash the one mitigant", "ev": "Multiple single-points-of-failure: extreme commodity cyclicality, single-commodity concentration, policy/approval risk (HVO federal pending), 62% SOE control, USD/AUD. Net cash is the one big mitigant. Fragile." }
+  ],
+  "coreGates": "Gates: none breached. Tier: High Conviction (66) — the very bottom of the band (65–77). A genuinely high-quality operator pulled down by no pricing power, extreme cyclicality, SOE control and only modest valuation upside. Two points either way is the difference between Watchlist and High Conviction; treat the tier as borderline.",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PASS", "where": "Intake", "why": "Dig coal, ship to Asia, sell at an index. As simple as a business gets. Circle: IN." },
+    { "box": "Durable moat", "v": "PARTIAL", "where": "CORE #1", "why": "Cost + cornered-resource moat is real and widening on scarcity — but it fortifies a structurally shrinking end-market." },
+    { "box": "Returns on capital", "v": "PARTIAL", "where": "CORE #2", "why": "Clears WACC over the cycle, dips below at the trough, swings violently. Not consistent." },
+    { "box": "Management", "v": "PARTIAL", "where": "APEX B", "why": "Excellent operators and disciplined dividends — but a 62% Chinese SOE parent and related-party coal sales mean minorities aren't the principal." },
+    { "box": "Financial fortress", "v": "PASS", "where": "CORE #4+#5", "why": "Net cash through a US$1.85bn acquisition; strong, clean cash generation." },
+    { "box": "Runway", "v": "PARTIAL", "where": "CORE #6+#7", "why": "Long reserve life but flat volumes and almost no organic reinvestment runway — leans weak." }
+  ],
+  "invert": [
+    { "t": "Thermal demand destruction outruns the harvest", "b": "85% of volume is thermal. If renewables+storage, Chinese/Indian domestic substitution or policy accelerate the demand decline faster than YAL can mine and dividend out the reserves, the terminal value — which is most of any DCF — is permanently impaired. The slow, existential one." },
+    { "t": "Controlling-shareholder value extraction", "b": "Yankuang/Shandong (Chinese SOE) owns 62.3% and already buys coal from YAL via related parties. A dilutive related-party deal, off-market related-party pricing, a low-ball minority buyout, or geopolitical/sanction action on the parent transfers value away from minority holders — regardless of how well the mines run. The most actionable knockout for a minority holder." },
+    { "t": "Sustained coal-price trough below sustaining economics", "b": "Earnings have swung from −A$1.0bn (2020) to +A$3.6bn (2022). A multi-year trough (oversupply / demand shock / recession) impairs reserves and tenements. YAL's bottom-of-curve cost position makes this less likely for YAL specifically than for peers — but it is the dominant swing variable." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 11, "max": 18, "read": "BCG placement: Cash Cow (low end-market growth × high relative share). The Cash-Cow bar rewards a 7+ consecutive-year record of ROIC > cost of capital — YAL has a strong but interrupted record (above in 2021–24, below in the 2020 and 2025 troughs), a ~4-year clean run → 11/18. Entry context: price ~0% from the flat 200WMA, inside its 52-week range — neither stretched nor a standout low." },
+    { "p": "B · Management & Board (G4)", "score": 10, "max": 16, "read": "Capital allocation 3/5 (disciplined ≥50% dividend, opportunistic M&A, near-zero debt — but Kestrel at a full price, capital ultimately serves the parent). Alignment 2/4 (CEO owns 0.036%; the 62% SOE is aligned with itself). Board 2/4 (dominated by Yankuang/Shandong nominees). Delivery 3/3 (operationally excellent). G4 not breached — but a governance flag is raised; the SOE-control discount is the central APEX issue." },
+    { "p": "C · Bull / Base / Bear", "score": 4, "max": 6, "read": "Base A$6.25 (coal prices hold, Kestrel met mix, franked dividends). Bull A$8.50 (thermal >A$180/t, HVO approved, China steel; NPAT ~A$1.4bn + re-rate). Bear A$4.25 (thermal to 2025 trough + demand erosion, or an SOE event; NPAT ~A$450m)." }
+  ],
+  "apexTotalNote": "APEX 25/40 — Adequate (22–29). CORE 66 (High Conviction) × APEX Adequate → stays High Conviction (Adequate cannot promote to Highest). Independent overlay: Governance flag (62% SOE, related-party sales) — a live discount, not a G4 cap. Net: High Conviction (low end), governance-flagged.",
+  "apexCases": {
+    "base": { "fv": "A$6.25", "t": "Coal prices hold near current (3Q26) levels; Kestrel lifts met mix; FCF funds big franked dividends. Hinges on seaborne price staying above mid-cycle." },
+    "bull": { "fv": "A$8.50", "t": "Thermal realised sustains >A$180/t, HVO extension approved, China steel lifts met — normalised NPAT ~A$1.4bn and a modest re-rate." },
+    "bear": { "fv": "A$4.25", "t": "Thermal reverts to 2025 trough + demand erosion accelerates, or an SOE governance event — NPAT back to ~A$450m, terminal discount widens." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "A$8.50", "pct": "+46%", "driver": "Firm deck >A$180/t, HVO approved, China steel, re-rate" },
+    { "case": "Base", "fv": "A$6.25", "pct": "+8%", "driver": "Prices hold near 3Q26, Kestrel met mix, franked dividends" },
+    { "case": "Bear", "fv": "A$4.25", "pct": "−27%", "driver": "Thermal to trough + demand erosion, or an SOE event" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 4, "max": 5, "note": "Coherent, real numbers carried from CORE #8 + Pillar C; bull/bear hang on the price deck." },
+    { "m": "M2 · P(+30%) — Q1", "score": 3, "max": 6, "note": "Moderate. Base implies only +8%; +30% needs the higher deck and a re-rate. Coal is volatile and the price-lag catalyst is live, so not Low — but it's not in the base case." },
+    { "m": "M3 · −20% test — Q2", "score": 3, "max": 6, "note": "FAIR. At A$4.65: if the fall is sentiment/sector de-rating with prices intact → gift (~6× mid-cycle, net cash). But the most likely trigger of a 20% YAL drop is coal prices rolling over — which cuts the earnings simultaneously. The market would be learning something." },
+    { "m": "M4 · Payoff ratio", "score": 3, "max": 5, "note": "Bull +46% : Bear −27% ≈ 1.7:1. Prob-weighted (Base 45% / Bull 25% / Bear 30%) → EV ≈ A$6.21 (~+7%). Leans modestly positive but rides on the price deck — not a fat-tail bargain." },
+    { "m": "M5 · Margin of safety / trap", "score": 2, "max": 3, "note": "Trades 0.86× NTA (A$6.73) with net-cash backing — a real asset floor. But NTA includes mining tenements exposed to impairment if prices fall, so the discount is partly warranted by decline. MoS present, trap signal present." }
+  ],
+  "asymFlags": [
+    "Asymmetry — payoff moderate / entry-sensitive",
+    "−20% trigger is coal-price-driven → repricing, not gift"
+  ],
+  "asymEV": "Bull +46% : Bear −27% ≈ 1.7:1. Prob-weighted (Base 45% / Bull 25% / Bear 30%) → EV ≈ A$6.21 (~+7%). Leans modestly positive but rides on the price deck — not a fat-tail bargain. Not Build-to-Weakness (M3 is FAIR, not GIFT); not Fragile-to-Weakness (not a TRAP). A wonderful operator at a fair price — which is a wonderful operator and an ordinary entry.",
+  "ladder": [
+    { "rung": "Now", "price": "A$5.81", "val": "~7.7× base NPAT · 0.86× NTA", "vs": "~0%", "label": "Entry Range — fair", "tone": "ctx", "note": "Fair value, not a bargain. Franked yield + optionality is the carry." },
+    { "rung": "−10%", "price": "A$5.23", "val": "~0.78× NTA", "vs": "−10%", "label": "Watch", "tone": "ctx", "note": "Only an accumulation rung if coal prices are intact — confirm the trigger first." },
+    { "rung": "−20%", "price": "A$4.65", "val": "~0.69× NTA · toward bear FV", "vs": "−20%", "label": "Reassess", "tone": "ctx", "note": "Most likely driven by falling coal prices = earnings fall too. Not a reflexive 'average down.'" }
+  ],
+  "ladderNote": "The ladder earns Watch/Reassess labels (not Accumulation/Deep-Value) because M3 read FAIR, not GIFT. The 200WMA is flat under spot — so a lower price is as likely to mark deterioration as opportunity. Across a full super-cycle (NPAT −A$1.0bn 2020 → +A$3.6bn 2022) the market keeps re-anchoring YAL to ~A$5.80.",
+  "synthesis": "A genuinely elite, scarce, low-cost miner with a fortress balance sheet — priced roughly fairly for a business the market treats as a melting ice cube, not a compounder. The flat 200-week line under the spot is the whole finding: across four years and a full super-cycle the market keeps re-anchoring YAL to ~A$5.80, banking the windfall as dividends rather than re-rating the shares. Against the Porcupine bull (A$8.72, +50%), the committee's base is ~A$6.00–6.50 — modestly above spot: the +50% leans on an aggressive price deck (A$188/t thermal vs A$160 realised), an EBITDA-flavoured cheapness (owner earnings ≈ half of EBITDA once you charge real reserve-depletion D&A), a generous terminal value for an 85%-thermal asset, and silence on the 62% SOE parent. A quality cyclical at a fair price with a free option on firm coal prices and a real asset/net-cash floor — not a 50%-undervalued layup.",
+  "verify": [
+    { "s": "watch", "t": "P1 — The forward coal-price deck. The whole valuation hinges on realised thermal/met prices; the gap between 3Q26 realised (A$160 thermal) and the bull's A$188 is the +50%." },
+    { "s": "watch", "t": "P1 — Post-Kestrel pro-forma balance sheet & net debt (the CORE #4 gate): cash drawn vs the US$1.2bn facility, resulting net cash/debt, and the US$550m contingent schedule." },
+    { "s": "watch", "t": "P1 — True 200WMA from ≥200 weekly closes or a plotted chart. The ~A$5.80 'flat line under spot' read is central and estimated (LOW conf)." },
+    { "s": "watch", "t": "P2 — Normalised owner earnings post-Kestrel (attributable volume ~4.7Mt, realised price/cost, group D&A run-rate) to pin base NPAT between ~A$1.0bn and the bull's A$1.4bn." },
+    { "s": "watch", "t": "P2 — Related-party terms: coal sales to Yankuang/Shandong (~A$300m/yr) genuinely at arm's-length — the biggest governance-discount swing factor." },
+    { "s": "watch", "t": "P3 — HVO federal approval (expected Nov/Q4 2026) — a dated binary that confirms the 19-year life extension or becomes a drawdown trigger." }
+  ],
+  "category": "Thermal + met coal · pure-play miner",
+  "coreSub": [
+    "High Conviction (66) — borderline",
+    "no gates breached",
+    "quality pulled down by cyclicality/SOE"
+  ],
+  "apexSub": [
+    "Adequate — cannot promote",
+    "Cash Cow, interrupted ROIC record",
+    "governance flag (62% SOE)"
+  ],
+  "asymSub": [
+    "Adequate — payoff moderate",
+    "1.7:1, EV ~+7%",
+    "−20% is repricing, not gift"
+  ],
+  "mungerSub": [
+    "2 PASS · 4 PARTIAL",
+    "good cyclical, fair price",
+    "not a compounder"
+  ]
 }
