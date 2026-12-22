@@ -3,10 +3,10 @@
   "tk": "ASX:DXS",
   "name": "Dexus",
   "sector": "REIT",
-  "date": "Dec 2026 · DRAFT",
-  "price": "~6.1",
+  "date": "Dec 2026",
+  "price": "6.165",
   "cur": "AUD",
-  "status": "draft",
+  "status": "final",
   "tier": "Watchlist",
   "tc": "watch",
   "core": 57,
@@ -14,12 +14,12 @@
   "asym": 16,
   "wma": -17,
   "slope": "falling",
-  "conf": "EST",
+  "conf": "LOW",
   "thesis": "Australia's largest diversified REIT + real estate funds manager — a cheap, asset-backed value/income re-rating play on the office cap-rate cycle and the APAC litigation outcome. Not a compounder.",
   "whyCore": [
-    "REIT engine-fit: scored on AFFO / NTA / look-through gearing.",
+    "REIT engine-fit: scored on AFFO / NTA / look-through gearing, not EV/EBITDA.",
     "Returns-on-capital FAIL — levered AFFO RoE ~4.9% ≈ WACC; NTA destroyed $12.16→$8.92.",
-    "Trades ~0.69x NTA with the $36bn funds platform ascribed ~zero."
+    "Trades 0.69× NTA with the $36bn funds platform ascribed ~zero."
   ],
   "whyApex": [
     "APEX 19/40 Weak, capped by a governance flag.",
@@ -27,21 +27,139 @@
     "FY27 a guided down-year; distribution covered only ~96%."
   ],
   "whyAsym": [
-    "200WMA est ~$7.40 and falling, price ~17% below (eyeballed, to verify).",
-    "−20% reads FAIR — substance-driven downside (APAC / NTA / distribution).",
-    "Payoff ~2.3:1; base FV ~$7.40."
+    "Spine $5.00/$7.40/$8.90; payoff ~2.3:1, base +20%.",
+    "200WMA ~$7.40 and falling, price ~17% below — value-trap posture.",
+    "−20% reads FAIR — substance-driven downside (APAC / NTA / distribution)."
   ],
-  "q1": "Moderate — needs cap-rate compression + APAC cleared.",
-  "q2": "FAIR — soft Fragile-to-Weakness; NTA isn't a floor if marks are wrong.",
-  "knockout": "Office cap-rate re-widening making the NTA discount illusory.",
+  "q1": "Moderate — needs office cap-rate compression + APAC cleared; base case is only ~+20%.",
+  "q2": "FAIR — probable triggers (APAC loss, NTA write-down, distribution cut) are fundamental, so the cushion is conditional, not automatic.",
+  "knockout": "Office cap-rate re-widening makes the '31% discount to NTA' illusory — in a REIT the NTA is not a floor if the marks are wrong.",
   "payoff": "2.3:1",
-  "fv": "~$7.40",
+  "fv": "~$7.40 (bull $8.90 / bear $5.00)",
   "one": "Cheap on paper, but the discount is doing real work. Live APAC catalyst.",
-  "ref": 6.1,
-  "fvspine": {
-    "base": 7.4
-  },
+  "ref": 6.165,
+  "fvspine": { "bear": 5.00, "base": 7.40, "bull": 8.90 },
   "ts": 20261208,
   "entry": "caution",
-  "entryPrice": "— (caution)"
+  "entryPrice": "value, but wait for the trend + APAC",
+  "conviction": "WATCHLIST",
+  "flags": [
+    { "t": "Governance flag — APAC conduct, KPMG audit, CFO exit (blocks promotion)", "c": "neutral" },
+    { "t": "Entry below a falling 200WMA — not Build-to-Weakness", "c": "neutral" },
+    { "t": "Value/income re-rating play on the office cycle + APAC, not a compounder", "c": "neutral" }
+  ],
+  "coreNote": "no gate · Watchlist on merit",
+  "apexNote": "Weak — governance flag, can't promote",
+  "asymNote": "Adequate — soft Fragile-to-Weakness",
+  "munger": {
+    "pass": 2,
+    "partial": 3,
+    "fail": 1,
+    "note": "Survival (fortress) and comprehension pass; the Returns-on-capital FAIL is the one that caps the quality verdict — a business that doesn't reliably out-earn its cost of capital is an asset play, not a compounder."
+  },
+  "mktCap": "~A$6.6bn",
+  "netDebt": "look-through gearing 33.4% (A-/A3 rated), WADM 4.2yrs, 91% hedged — a fortress REIT balance sheet",
+  "circle": "IN (edge on infra/APAC)",
+  "tech": {
+    "price": "$6.165",
+    "wma": "~$7.40",
+    "band": "chart-estimate · LOW-MED",
+    "position": "~17% below",
+    "slope": "Falling",
+    "method": "Chart-image estimate (T1 #3)",
+    "conf": "LOW-MED",
+    "t2": "Price ~17% below a 200WMA (~$7.40) that is falling — the value-trap-risk posture, not the bullish 'near/below a rising line' value-entry. The market's four-year verdict is still de-rating. 52-wk range $5.30–$7.27.",
+    "t3": "The chart corroborates the fundamental read — a value situation, not a compounder. The divergence: NTA says ~$8.92 (≈31% discount) but the falling 200WMA says the market does not yet believe the NTA is real. Wait for the line to flatten/turn as confirmation.",
+    "vendor": "200WMA ~$7.40 eyeballed off the chart image (LOW–MED) — [to verify] with weekly closes or a published figure + the slope. 52-wk range $5.30–$7.27."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 8, "read": "Scale ($51.4bn platform, $36.1bn FUM) + cornered trophy CBD assets + brand; but the funds-management moat (client trust) is being tested; stable-to-eroding", "ev": "Scale economies (largest Australian diversified REIT; $51.4bn platform, $36.1bn third-party FUM) + cornered resource (irreplaceable prime CBD trophy assets — Quay Quarter Tower, 1 Bligh, 80 Collins, Atlassian Central) + brand. The erosion: the funds-management moat runs on switching costs / trust, which is precisely what's being tested (elevated redemptions, DHPF wind-up, infra funds under review, APAC conduct findings). Stable-to-eroding. Munger box: Durable moat → PARTIAL." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 4, "read": "Levered AFFO RoE ~4.9%; cap rates (office 6.22%, industrial 5.58%) below a ~7.5% WACC (CoE ~9–10%); NTA destroyed $12.16→$8.92", "ev": "Levered AFFO return on book equity ≈ $483.9m / $9.95bn ≈ 4.9%. Unlevered cap rates: office 6.22%, industrial 5.58% — below a ~7.5% WACC for an A-/A3 REIT (CoE ~9–10%). Through-cycle value destruction: NTA fell $12.16 (FY22) → $8.92 (FY26); statutory losses FY23 (−$685m) and FY24 (−$1,579m). The funds arm earns high returns on little capital but is the minority. Munger box: Returns on capital → FAIL." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 6, "read": "Industrial strong (LFL +8.3%, releasing spreads +24.5%, rent collection 99.7%); office flat-recovering (LFL +0.3%); funds fee margins compressing", "ev": "Industrial has it: like-for-like income +8.3%, face releasing spreads +24.5% (Q1 FY27 ~36%), 8.1% under-rented, rent collections 99.7% — elite. Office flat, recovering: LFL +0.3%, over-renting reduced to 6.8%. Funds fee margins compressing (management-ops FFO −$27m). Solid, not expanding." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 10, "read": "Look-through gearing 33.4% (A-/A3), WADM 4.2yrs, 91% hedged at 3.0%, ~$2.5bn liquidity, no maturity wall — a fortress REIT balance sheet", "ev": "Look-through gearing 33.4% (34.6% incl. co-investments) — toward the low end of the 30–40% target. Ratings A-/A3. WADM 4.2 yrs, 91% hedged at 3.0%, ~$2.5bn cash + undrawn, no maturity wall, $500m subordinated notes (50% equity credit). Current ratio 0.28 is normal for a REIT rolling short-term debt against undrawn facilities. Genuinely strong, investment-grade. Munger box: Financial fortress (pt 1) → PASS · Gate G1 clear." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 7, "read": "FY26 AFFO $483.9m flattered by lumpy trading profits ($42.5m) + performance fees ($37.4m) going immaterial in FY27; forward distribution coverage thin (~96% payout)", "ev": "The flattered headline: FY26 AFFO $483.9m (45.0cps, 82.1% payout) was boosted by lumpy, non-recurring trading profits ($42.5m) and performance fees ($37.4m), immaterial in FY27 — which is why FY27 AFFO is guided down to 37.5–39.5cps. Forward coverage thin: ~38.5c midpoint vs a 37.0c distribution held flat = ~96% payout, up from 82%. Real cash generation (not a gate) but flagged. Munger box: Financial fortress (pt 2) → PARTIAL · Gate G2 clear." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 4, "read": "FY27 a down year — AFFO guided ~15% lower; a melting-ice-cube year; medium-term recovery plausible but unproven, funds franchise damaged", "ev": "FY27 is a down year — AFFO guided ~15% lower (lower trading profits & performance fees, higher finance costs, Atlassian Central completion drag, materially lower FUM-under-review contribution). Medium-term recovery plausible but unproven (office cycle turning, industrial under-rented, $12.8bn development pipeline + Boral), but the funds franchise is damaged. Scored at the maturity floor. Munger box: Runway (pt 1) → PARTIAL." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 5, "read": "Capital-light pivot; at a ~31% NTA discount the buyback (buying $1 of assets for ~69c) is the highest-return reinvestment — a value, not a compounding, runway", "ev": "The pivot is explicitly capital-light: introduce third-party capital into balance-sheet assets, release capital to repay debt / reinvest / buy back stock. At a ~31% NTA discount, the buyback is the highest-return 'reinvestment' available (buying $1 of assets for ~69c). Sound value posture, but it also signals limited high-return external reinvestment — a value runway. Munger box: Runway (pt 2) → PARTIAL." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 8, "read": "0.69× NTA (~31% discount), before any value for the $36.1bn funds franchise — SOTP says you get the funds business for free; base FV ~$7.40 (0.83× NTA)", "ev": "The value case: NTA $8.92 → price is 0.69× NTA (~31% discount), P/B 0.58 — before any value for the $36.1bn FUM fee annuity (ascribed ~zero/negative). FY27 AFFO yield ~6.2%, distribution yield ~6.0% (unfranked). Reverse read: the market prices persistent NTA erosion, funds impairment, and a possible distribution cut. Base-case FV ≈ $7.40 (0.83× NTA) · value range $6.50–7.60. Real asset-backed MoS, tempered by a years-persistent discount (value-trap risk). Reused by Part 3." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 3, "read": "Industrial structurally favoured; office structurally questioned (WFH) but prime CBD bifurcating in Dexus's favour; the rate cycle / cap rates are the swing factor; net neutral", "ev": "Industrial structurally favoured (undersupplied, logistics/e-commerce). Office structurally questioned (WFH) but prime CBD is bifurcating in Dexus's favour and the cycle is turning. Funds management competitive, Dexus a scale leader. The rate cycle / cap rates are the swing factor. Net neutral." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 2, "read": "Single-points: APAC litigation, funds redemptions, office cap-rate re-widening, a governance cluster, thin FY27 coverage — fragile to earnings/NTA/sentiment, not solvency", "ev": "Single-points-of-failure: APAC litigation, funds redemptions (DHPF wind-up, $7.3bn infra FUM under review), office cap-rate re-widening, a governance cluster (conduct findings, KPMG audit controversy, CFO departure, remuneration adjustments), thin FY27 distribution coverage. Underpinned by a fortress balance sheet and real assets — fragile to earnings/NTA/sentiment, not to solvency." }
+  ],
+  "coreGates": "Gates: none breached — G1 (balance sheet strong), G2 (cash generation real), G3 (moat eroding but ≥2 powers) all clear. Watchlist on merit (57): a fortress balance sheet + genuine asset-backed value, dragged by sub-WACC returns, a down growth year, and fragility. A textbook value/income REIT, not a compounder.",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PASS", "where": "Intake", "why": "A diversified REIT + real-estate funds manager; explains simply. Edge on infra/APAC. Circle: IN." },
+    { "box": "Durable moat", "v": "PARTIAL", "where": "CORE #1", "why": "Scale + irreplaceable trophy CBD assets, but the funds-management moat (client trust) is being tested — redemptions, DHPF wind-up, APAC. Stable-to-eroding." },
+    { "box": "Returns on capital", "v": "FAIL", "where": "CORE #2", "why": "Levered AFFO RoE ~4.9% ≈/below a ~7.5% WACC; NTA destroyed $12.16→$8.92 through the cycle." },
+    { "box": "Management", "v": "PARTIAL", "where": "APEX B", "why": "The 2023 AMP Capital deal brought the APAC mess; offset by beating the divestment target, conservative gearing and a discount buyback. Governance flag." },
+    { "box": "Financial fortress", "v": "PASS", "where": "CORE #4+#5", "why": "Look-through gearing 33.4%, A-/A3, no maturity wall, 99.7% rent collection — genuinely strong, investment-grade." },
+    { "box": "Runway", "v": "PARTIAL", "where": "CORE #6+#7", "why": "Capital-light pivot + a discount buyback (buying $1 of assets for ~69c), but FY27 a down year and the funds franchise damaged — a value, not a compounding, runway." }
+  ],
+  "invert": [
+    { "t": "The NTA isn't a floor (knockout)", "b": "Rates higher-for-longer or WFH structurally impairing office demand → the $9.8bn office book (57% of earnings) re-devalues, cap rates re-widen, and the $8.92 NTA falls below today's $6.165. The '31% discount' evaporates because the marks were too high. The classic REIT value-trap: buying below NTA only protects you if the NTA is right." },
+    { "t": "The funds franchise erodes", "b": "APAC appeal lost + more conduct fallout + accelerating redemptions (DHPF wind-up, infra funds liquidated, core outflows) permanently impair the fee annuity the entire capital-light pivot depends on. A funds manager that loses client trust loses its growth engine." },
+    { "t": "Distribution cut + de-rating", "b": "FY27 AFFO (~38.5c) barely covers the 37.0c distribution. If office/funds deteriorate the distribution is cut — as it already was FY22→FY25 (53.2c → 37.0c, −30%) — the income thesis breaks and yield holders exit into a wider discount." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 6, "max": 18, "read": "Cash Cow (high relative share, low end-market growth) — the largest diversified REIT + top funds manager in a mature, cyclical market. But the Cash-Cow bar demands a 7-year ROIC>cost-of-capital record; Dexus's returns are lumpy with outright book destruction FY23–FY24. No clean record → bottom of the band. Price in a value zone (31% below NTA, ~17% below a falling 200WMA) but the quality bar isn't met." },
+    { "p": "B · Management & Board (G4)", "score": 9, "max": 16, "read": "Capital allocation 3/5 — the 2023 AMP Capital deal brought the APAC mess, offset by beating the $2.5bn divestment target, conservative gearing, a discount buyback, cost discipline. Alignment 2/4 (small director buys, modest stakes). Board 2/4. Delivery 2/3 (FY26 guidance met). CFO Keir Barnes departs end-2026. G4 not formally breached, but a GOVERNANCE FLAG (APAC conduct findings, remuneration adjustments, KPMG audit controversy) blocks any 'Highest Conviction' framing regardless of score." },
+    { "p": "C · Bull / Base / Bear", "score": 4, "max": 6, "read": "Base ($7.40, 0.83× NTA): office cycle slowly turns, APAC resolved at manageable cost, 37c distribution held, re-rate partway to NTA. Bull ($8.90, ≈NTA): rate cuts compress cap rates, NTA rises, APAC won, funds inflows resume, re-rate + ADC data-centre optionality. Bear ($5.00): rates higher-for-longer re-devalue office, APAC lost + infra funds liquidate, redemptions accelerate, distribution cut again." }
+  ],
+  "apexTotalNote": "APEX 19/40 — Weak (<22). CORE 57 < 65, so APEX is context only and cannot promote: final tier stays Watchlist, with the governance flag and 'entry below a falling 200WMA' overlays attached.",
+  "apexCases": {
+    "base": { "fv": "~$7.40", "t": "Office cycle slowly turns, APAC resolved at manageable cost, 37c distribution held, stock re-rates partway to NTA (0.83×)." },
+    "bull": { "fv": "~$8.90", "t": "Rate cuts compress cap rates, NTA rises, APAC won, funds inflows resume, re-rate to NTA; ADC data-centre optionality crystallises." },
+    "bear": { "fv": "~$5.00", "t": "Rates higher-for-longer re-devalue office, APAC lost + infra funds liquidate, redemptions accelerate, distribution cut again, discount widens." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "$8.90", "pct": "+44%", "driver": "Rate cuts compress cap rates, NTA rises, APAC won, funds inflows resume, re-rate to NTA" },
+    { "case": "Base", "fv": "$7.40", "pct": "+20%", "driver": "Office cycle slowly turns, APAC resolved, 37c distribution held, re-rate partway to NTA" },
+    { "case": "Bear", "fv": "$5.00", "pct": "−19%", "driver": "Rates higher-for-longer re-devalue office, APAC lost, redemptions accelerate, distribution cut" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 4, "max": 5, "note": "Coherent base/bull/bear with real NTA-anchored numbers; the anchor is only as good as office cap rates." },
+    { "m": "M2 · P(+30%) — Q1", "score": 3, "max": 6, "note": "Moderate. +30% ≈ $8.02 (near NTA) needs cap-rate compression + APAC cleared; base case is only +20%. Live catalysts, but a full re-rate needs several things right." },
+    { "m": "M3 · −20% test — Q2", "score": 3, "max": 6, "note": "FAIR. At $4.93: ~0.55× NTA, ~7.5% yield — looks cheap. But the probable triggers (APAC loss, NTA write-down, distribution cut) are fundamental, so the cushion is conditional. Not a clean gift." },
+    { "m": "M4 · Payoff ratio", "score": 4, "max": 5, "note": "2.3:1 (+44% : −19%). EV leans positive (~+18%) — but the bull leg hangs on a macro rate-cut tailwind, not something Dexus controls." },
+    { "m": "M5 · Margin of safety / trap", "score": 2, "max": 3, "note": "Real asset-backed MoS (31% NTA discount, funds platform ~free), but the cheapness is partly justified by genuine deterioration — a partial trap signal." }
+  ],
+  "asymFlags": [
+    "Entry below a falling 200WMA — the Munger-patience sweet spot (value + rising support) is not present yet",
+    "−20% likely substance-driven (soft Fragile-to-Weakness) — NOT Build-to-Weakness; don't blindly average down before APAC + FY27 1H"
+  ],
+  "asymEV": "Payoff ~2.3:1, probability-weighted EV ≈ +18% — but the upside leg rides on rate cuts / cap-rate compression, a macro call, not an idiosyncratic catalyst Dexus controls. The 'discount to NTA' only protects you if the NTA marks hold.",
+  "ladder": [
+    { "rung": "Now", "price": "$6.165", "val": "0.69× NTA · 6.0% yield", "vs": "~17% below", "label": "Entry (value)", "tone": "ctx", "note": "Asset-backed value, unconfirmed by trend; APAC/FY27 caveats." },
+    { "rung": "−10%", "price": "~$5.55", "val": "0.62× NTA · 6.7%", "vs": "~25% below", "label": "Accumulation", "tone": "ctx", "note": "Deeper discount — confirm the drop is sentiment, not an APAC/NTA crack." },
+    { "rung": "−20%", "price": "~$4.93", "val": "0.55× NTA · 7.5%", "vs": "~33% below", "label": "Reassess / Watch", "tone": "ctx", "note": "Check why: APAC lost / NTA cut / distribution cut → trap; pure rate-scare → deep value." }
+  ],
+  "ladderNote": "None of the rungs coincide with a rising 200WMA — the line is falling — so the Munger-patience sweet spot (value + rising long-term support) is not present yet. A reason to wait for the trend to flatten, and past the APAC judgment and FY27 1H print (Feb 2027), before adding with conviction.",
+  "synthesis": "A genuinely cheap, asset-backed way to own Australia's largest diversified property platform — an A-/A3 balance sheet, 99.7% rent collection, trophy CBD assets, and a $36bn funds franchise the market prices at roughly zero (0.69× NTA, ~31% discount). The committee's problem isn't the price; it's the quality and the clock: Returns-on-capital FAILs (levered AFFO RoE ~4.9% ≈ WACC; NTA destroyed $12.16→$8.92 through the cycle), FY27 is a guided down-year with the distribution covered only ~96%, and a funds-manager-whose-moat-is-trust carries a live conduct/litigation overhang (APAC, appeal heard 30 Nov–2 Dec) exactly as it asks clients to trust it with more capital. CORE 57 — Watchlist; APEX 19 is Weak and flagged, Asymmetry 16 Adequate. A value/income re-rating play on two external variables — the office cap-rate cycle and the APAC outcome — not a compounder. The falling 200WMA says the market's four-year verdict hasn't turned; the discount to NTA only protects you if the marks hold. Patience on entry — toward a flattening line and past the APAC judgment and FY27 1H print — beats the quality call.",
+  "verify": [
+    { "s": "watch", "t": "APAC appeal outcome — heard 30 Nov–2 Dec 2026, judgment pending. The single biggest near-term swing for both the funds franchise and sentiment." },
+    { "s": "watch", "t": "True 200WMA + slope — currently eyeballed ~$7.40 (LOW–MED); entry timing hangs on it. Need weekly closes or a published figure." },
+    { "s": "watch", "t": "Recurring AFFO ex trading profits & performance fees — to size true FY27 distribution coverage and cut risk (headline payout ~96%)." },
+    { "s": "watch", "t": "NTA sensitivity to office cap rates — how much the $8.92 NTA falls per +50bps on the 6.22% office cap rate. Defines whether the discount is a floor." },
+    { "s": "watch", "t": "Look-through gearing post the post-June-2026 divestments; FY26 AGM remuneration vote (strike / board-spill risk); funds-management standalone value on $36.1bn FUM." },
+    { "s": "verified", "t": "FY26: AFFO $483.9m (45.0cps, 82.1% payout), NTA $8.92, look-through gearing 33.4% (A-/A3), 99.7% rent collection; FY27 AFFO guided 37.5–39.5cps (~15% down), 37.0c distribution (~96% payout); 0.69× NTA (company release / Market Index)." }
+  ],
+  "category": "Diversified REIT + funds manager · value/income",
+  "coreSub": [
+    "Watchlist 57 — no gates",
+    "Returns FAIL (~WACC)",
+    "0.69× NTA, funds for free"
+  ],
+  "apexSub": [
+    "Weak 19 — governance flag",
+    "APAC conduct + KPMG + CFO exit",
+    "FY27 a down year"
+  ],
+  "asymSub": [
+    "Adequate 16 — payoff ~2.3:1",
+    "soft Fragile-to-Weakness",
+    "base +20%, substance downside"
+  ],
+  "mungerSub": [
+    "2 PASS · 3 PARTIAL · 1 FAIL",
+    "Returns FAIL caps it",
+    "asset play, not compounder"
+  ]
 }

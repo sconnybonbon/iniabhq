@@ -3,43 +3,165 @@
   "tk": "ASX:MP1",
   "name": "Megaport",
   "sector": "Technology · NaaS",
-  "date": "9 Dec 2026 · DRAFT",
+  "date": "9 Dec 2026",
   "price": "12.09",
   "cur": "AUD",
-  "status": "draft",
+  "status": "final",
   "tier": "Watchlist",
   "tc": "watch",
   "core": 58,
   "apex": 23,
   "asym": 18,
   "wma": 10,
-  "slope": null,
-  "conf": "EST",
+  "slope": "flat",
+  "conf": "LOW",
   "thesis": "A high-margin Network-as-a-Service business pivoting hard into capital-intensive AI compute (neocloud via Latitude.sh) + SASE (Aryaka). ~A$2.3B take-or-pay AI contracts funded by equity + debt — FY27 capex A$1.78–1.88B is the crux.",
   "whyCore": [
-    "High-margin NaaS core, but the AI pivot changes the risk profile.",
-    "Earnings-quality flag: adj EBITDA A$77M vs statutory A$43M vs NPAT −A$39M.",
-    "'16–22mo payback' is EBITDA-only — GPU depreciation treadmill."
+    "Excellent high-margin NaaS core fused — with heavy leverage — onto an unproven, capital-intensive AI-compute bet.",
+    "Earnings-quality flag: adj EBITDA A$77M (44% add-backs) vs statutory A$43M vs NPAT −A$39M.",
+    "'16–22mo payback' is EBITDA-only — the GPU depreciation treadmill is the real question."
   ],
   "whyApex": [
-    "APEX 23/40 context-only.",
-    "Funding stack: ~A$1.05B equity + A$845M debt.",
-    "Covenant and dilution risk on the facility."
+    "APEX 23/40 Adequate — context only, can't promote a sub-65 CORE.",
+    "Funding stack: ~A$1.05B equity + A$845M debt + prepayments; ~48% dilution.",
+    "Competent crisis handling (9 Dec cyber), but the neocloud leg carries operational risk the network never did."
   ],
   "whyAsym": [
-    "200WMA est ~A$11; price A$12.09 after a ~14% drop (9 Dec Latitude.sh cyber incident, immaterial).",
-    "Flag shifted Entry-Range-Not-Met → Accumulation Range (watch).",
-    "My plan: patient nibble ~A$10, diagnose the trigger first."
+    "Spine A$7/A$15/A$26; payoff ~2.7:1, EV-weighted FV ~A$16 (+31% vs spot).",
+    "The 15% selloff did the −20% test's work on a sentiment/contained-ops trigger.",
+    "~+10% above a flat→rising 200WMA (~A$11); a leg to ~A$11 is the patience sweet spot."
   ],
-  "q1": "Moderate — the AI contracts must convert to cash.",
-  "q2": "Watch — below ~A$11 gets interesting, but trigger first.",
-  "knockout": "GPU residual/obsolescence + concentrated AI-customer credit + funding dilution.",
-  "payoff": "—",
-  "fv": "—",
+  "q1": "Moderate — +30% now lands ~A$15.7, essentially base-case FV; catalyst-rich (H1 FY27 result Feb-27, full ARR run-rate Q4 FY27). Still needs the compute leg to prove out.",
+  "q2": "Fair → leaning gift — the −20% test is playing out live. The trigger is sentiment + a contained cyber event (0.3% of Compute rev, network intact), not a fundamental thesis crack. Caveat: forensics incomplete.",
+  "knockout": "The debt-funded GPU fleet impairs if residual value / utilisation disappoints or a concentrated AI-compute customer defaults — levered capital permanently impaired. The classic neocloud knockout.",
+  "payoff": "~2.7:1",
+  "fv": "A$15 (bull A$26 / bear A$7)",
   "one": "A clean NaaS business betting the balance sheet on AI compute. Patience.",
   "ref": 12.09,
-  "fvspine": null,
+  "fvspine": { "bear": 7, "base": 15, "bull": 26 },
   "ts": 20261209,
   "entry": "patient",
-  "entryPrice": "~A$10 (below 200WMA)"
+  "entryPrice": "~A$10–11 (toward the 200WMA)",
+  "conviction": "WATCHLIST",
+  "flags": [
+    { "t": "Build-to-Weakness (tilt) — dips toward the 200WMA get interesting, thesis permitting", "c": "neutral" },
+    { "t": "APEX & Asymmetry context only — can't promote a sub-65 CORE", "c": "neutral" },
+    { "t": "Forensics-open (9 Dec cyber) — size for the tail", "c": "neutral" }
+  ],
+  "coreNote": "no gate · Watchlist by score (earnings-quality flag)",
+  "apexNote": "Adequate — context only",
+  "asymNote": "Adequate (top) — payoff ~2.7:1 after the selloff",
+  "munger": {
+    "pass": 2,
+    "partial": 4,
+    "fail": 0,
+    "note": "No clean FAIL, but four PARTIALs — a real Network moat and above-WACC Network returns diluted by a lower-moat, build-phase Compute layer (group ROIC negative, EBIT −A$32M). Fortress passes today; the forward leverage ramp is the watch."
+  },
+  "mktCap": "A$2.88B",
+  "netDebt": "net cash A$407M today; levers up vs A$1.78–1.88B FY27 capex (debt/EBITDA ~2.3× and rising)",
+  "circle": "EDGE (network in-circle, neocloud at the edge)",
+  "tech": {
+    "price": "A$12.09",
+    "wma": "~A$11.0",
+    "band": "chart-estimate · LOW-MED",
+    "position": "+10% above",
+    "slope": "Flat → gently rising",
+    "method": "Chart-estimate off the plotted line (T1 #2)",
+    "conf": "LOW-MED",
+    "t2": "The selloff pulled price to ~+10% above the estimated ~A$11.0 200-week line (from ~+30% six days ago) — approaching the Munger-patience confluence zone. Still below the 200-day MA (short-term downtrend) within an intact multi-year uptrend. −48% off the 52-wk high.",
+    "t3": "The chart has de-rated hard from the $23 euphoria and now sits only modestly above its long-term mean — it no longer contradicts a value entry the way it did at A$14.27. A further leg down toward ~A$11 would sit the stock on the (rising) 200WMA: the patience sweet spot, if fundamentals hold.",
+    "vendor": "200WMA ~A$11.0 chart-estimate (LOW-MED) — [to verify] with ≥200 weekly closes. Price A$12.09, −48% off the 52-wk high ($23.20), 1-yr return −5.8%."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 10, "read": "Network: switching costs + network economies, widening (NRR 116%, 73% GM); Compute weak; the 9 Dec breach dents the security-trust element", "ev": "Genuine neutral-interconnection network effect (1,138 DCs, 31 countries, connections to every major cloud), high switching costs, 73% gross margin, NRR 116%. But the Compute pivot — the growth engine and bulk of capital — carries far thinner, unproven moats. The 9 Dec breach dents the 'secure infrastructure' trust element at a delicate moment but can't move a full point. Munger box: Durable moat → PARTIAL." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 4, "read": "Group EBIT −A$32M → ROIC negative today (ROE −1.98%); Network above WACC, Compute payback a pre-depreciation target", "ev": "Group returns are value-destructive on reported numbers today (ROE −1.98%, ROA −0.90%, EBIT negative) — >A$1B of fresh capital not yet earning. Compute's 16–22-month EBITDA payback is pre-depreciation/financing/obsolescence and unproven. WACC ~10.5% assumed [to verify]. Munger box: Returns on capital → PARTIAL (build-phase)." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 6, "read": "Gross margin 73% (+2pp) and FY27 EBITDA margin guided up to 42–44%; EBIT margin negative; mix-shift risk as Compute scales", "ev": "73% gross margin and rising is strong; FY27 EBITDA margin guided up to 42–44%. Capped by negative EBIT (D&A + growth spend) and downward gross-margin mix pressure as lower-margin Compute scales." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 9, "read": "Net cash A$407M, current ratio 2.23, A$845M facility; marked down because it levers up against A$1.78–1.88B FY27 capex (debt/EBITDA ~2.3× and rising)", "ev": "Fortress today (A$435M cash, net cash A$407M, ~8× EBITDA interest cover, A$845M facility + A$150M vendor financing), marked down because it's a freshly-raised war chest about to be deployed/levered against A$1.78–1.88B FY27 capex with milestone-contingent drawdowns. Debt/EBITDA ~2.3× and rising [to verify]. Munger box: Financial fortress (pt 1) → PASS* · Gate G1 clear." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 5, "read": "Adj EBITDA A$77.1M = 44% add-backs; statutory EBITDA A$43M; after D&A A$75M → EBIT −A$32M, NPAT −A$39M; funded reinvestment, no gate, but flagged hard", "ev": "Adjusted EBITDA A$77.1M is 44% add-backs (SBC, FX, M&A, ~A$208M Latitude.sh contingent-consideration remeasurement); statutory EBITDA only A$43M. After D&A A$75M (+73% YoY, climbing as the GPU fleet depreciates) → EBIT −A$32M, NPAT −A$39M. The '16–22-month payback' is an EBITDA payback — depreciation is real and GPUs obsolesce. Cash flattered by A$322.6M prepayments. Funded reinvestment (OCF +A$82M) so no gate — but do not read adjusted EBITDA as owner earnings. Munger box: Financial fortress (pt 2) → PASS* · Gate G2 clear." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 8, "read": "Revenue +37%; Network ARR +29% cc (durable); Compute +227% since acquisition (contract-driven); group ARR inflecting toward ~A$1.1B", "ev": "Group ARR inflecting from A$395M (Jun-26) toward pro-forma ~A$1.1B. Network growth durable/organic/long-runway; Compute explosive but contract-driven (durable for the ~4-yr take-or-pay term, renewal/residual uncertainty beyond). Munger box: Runway (pt 1) → PASS." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 6, "read": "Huge TAM (US$18B SASE + AI compute); Network LTV:CAC 5.8×; Compute returns high on EBITDA basis but unproven post-D&A", "ev": "Vast runway (US$18B SASE TAM, AI-compute, DC expansion); excellent Network unit economics (LTV:CAC 5.8×). Capped because the dominant reinvestment channel — the GPU fleet — has unproven post-depreciation returns and a replacement drag. Munger box: Runway (pt 2) → PASS." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 6, "read": "At A$12.09: EV/pf-ARR ~2.2×, EV/FY27 sales ~3.2×; fair + modest upside to base FV A$13–16; still no MoS vs bear A$7", "ev": "The 15% selloff cheapens every forward multiple: EV/FY27 guided sales ~3.2× (was ~3.9×), EV/pro-forma ARR ~2.2× (was ~2.7×), EV/run-rate EBITDA ~3.8×. Moves from 'fairly valued, no MoS' to 'fair + modest upside to base' (+7% to +32% vs A$13–16). Still no margin of safety against the bear (A$7). The implied expectations haven't changed — the market still prices the pivot working — you're paying ~15% less. Base FV anchor A$13–16 ($15 spine) · reused by Part 3." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 3, "read": "Interconnection attractive/durable; AI compute explosive but brutally competitive + cyclical; SASE crowded; MP1 small among giants in the new arenas", "ev": "Network interconnection: secularly growing, MP1 a leading neutral fabric. AI compute: explosive demand but intensely competitive (hyperscalers + neoclouds), supply-constrained, capex-cycle risk. SASE crowded. MP1 small among giants in the new arenas." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 1, "read": "Fragile, high-beta, leveraged-pivot profile — multiple single points of failure; the 9 Dec breach is a live example", "ev": "Fragile, high-beta, leveraged-pivot profile — see the Invert. The cyber incident is a live validation of the operational-risk thesis (the asset-light network never had this exposure), though it can't lower an already-floored score. ~20% drawdown triggers were a soft H1 FY27 / guidance reset, a broad AI/tech de-rating, or a customer/funding wobble — and a chunk of that de-rating is now in the tape." }
+  ],
+  "coreGates": "Gates: none triggered (G1/G2/G3 clear). The deeply negative FCF is funded reinvestment (OCF +A$82M, growing), not burn, so G2 doesn't fire — but earnings quality is flagged hard: adjusted EBITDA A$77M is 44% add-backs (SBC, FX, M&A, ~A$208M Latitude.sh contingent-consideration remeasurement) vs statutory A$43M and NPAT −A$39M. Do not read adjusted EBITDA as owner earnings. Watchlist on score (58).",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PARTIAL", "where": "Intake", "why": "Network simple; the neocloud leg sits at the edge of a sensible circle." },
+    { "box": "Durable moat", "v": "PARTIAL", "where": "CORE #1", "why": "Real Network moat (NRR 116%, 73% GM) diluted by a lower-moat Compute layer; the 9 Dec breach dents the security-trust element." },
+    { "box": "Returns on capital", "v": "PARTIAL", "where": "CORE #2", "why": "Strong in Network; group ROIC negative during the build (EBIT −A$32M)." },
+    { "box": "Management", "v": "PARTIAL", "where": "APEX B", "why": "Bold but acquisition-heavy and dilutive (~48%); competent crisis handling this week." },
+    { "box": "Financial fortress", "v": "PASS", "where": "CORE #4+#5", "why": "Net cash A$407M today + A$845M facility; the forward leverage ramp is the watch (a qualified PASS*)." },
+    { "box": "Runway", "v": "PASS", "where": "CORE #6+#7", "why": "Enormous TAM, explosive ARR (group inflecting toward ~A$1.1B); the GPU treadmill is the durability caveat." }
+  ],
+  "invert": [
+    { "t": "GPU economics disappoint / AI capex cycle turns (knockout)", "b": "The A$1.8B GPU fleet is debt-+-prepayment-funded against 4-yr take-or-pay contracts. If GPUs depreciate faster than modelled, residuals collapse, or they can't be re-contracted at term-end (oversupply, next-gen obsolescence), post-depreciation returns are poor and levered capital is permanently impaired. The classic neocloud knockout." },
+    { "t": "Customer concentration / credit event on take-or-pay contracts (knockout)", "b": "85%+ of ARR is North America; a handful of undisclosed tech providers + one listed enterprise underpin ~A$2.3B TCV. If one or two fail or renege, take-or-pay revenue evaporates while debt and depreciating GPUs remain." },
+    { "t": "Funding / execution / dilution spiral", "b": "The pivot needs continuous capital (A$845M debt + A$150M vendor financing + prepayments + possibly more equity). A milestone slip, capex overrun or market freeze could force a dilutive raise at a low price (already diluted ~48%) or distressed deleveraging. The 9 Dec Latitude.sh breach is immaterial (0.3% Compute rev) but a live reminder the neocloud leg carries operational/security risk the network never did." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 9, "max": 18, "read": "Question Mark (very high end-market growth, low relative share). Two of four Star-path enablers strong (Runway, Growth). Entry improved: now −48% off the 52-wk high and only ~+10% above the 200WMA." },
+    { "p": "B · Management & Board (G4)", "score": 10, "max": 16, "read": "Capital allocation 3/5, alignment 2/4, board 3/4 (Jay Adelson, ex-Equinix), delivery 2/3. Crisis handling (9 Dec) transparent and prompt — a small credit — but an operational blemish on the 'automated, secure' narrative. Flags: ~48% dilution, roll-up integration, ~A$208M contingent consideration, heavy adjusted-EBITDA reliance. G4 not triggered." },
+    { "p": "C · Bull / Base / Bear", "score": 4, "max": 6, "read": "Base (A$15): strategic contracts deliver to ~A$1.1B ARR / >A$650M EBITDA run-rate by FY28, post-D&A returns the swing variable. Bull (A$26): neocloud economics prove durable, GPU-pool replenishment + SASE cross-sell compound, re-rates as a profitable AI-infra platform. Bear (A$7): GPU residual/credit disappoints or AI capex turns, levered asset base impairs, multiple compresses toward DCF." }
+  ],
+  "apexTotalNote": "APEX 23/40 — Adequate (22–29). CORE 58 < 65, so APEX is context only and cannot lift the tier: final conviction stays Watchlist.",
+  "apexCases": {
+    "base": { "fv": "A$15", "t": "Strategic contracts deliver to ~A$1.1B ARR / >A$650M EBITDA run-rate by FY28; post-D&A returns the swing variable." },
+    "bull": { "fv": "A$26", "t": "Neocloud economics prove durable; GPU-pool replenishment + SASE cross-sell compound; re-rates as a profitable AI-infra platform." },
+    "bear": { "fv": "A$7", "t": "GPU residual/credit disappoints or AI capex turns; levered asset base impairs; multiple compresses toward DCF." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "A$26", "pct": "+115%", "driver": "Neocloud economics prove durable; GPU replenishment + SASE cross-sell compound; re-rates" },
+    { "case": "Base", "fv": "A$15", "pct": "+24%", "driver": "Strategic contracts deliver to ~A$1.1B ARR / >A$650M EBITDA run-rate by FY28" },
+    { "case": "Bear", "fv": "A$7", "pct": "−42%", "driver": "GPU residual/credit disappoints or AI capex turns; levered asset base impairs" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 4, "max": 5, "note": "Base now sits above spot — real base-case upside exists, where at A$14.27 base ≈ spot." },
+    { "m": "M2 · P(+30%) — Q1", "score": 4, "max": 6, "note": "Moderate. +30% → ~A$15.7 ≈ base FV, more achievable. Catalysts live (Feb-27 result, Q4-FY27 run-rate)." },
+    { "m": "M3 · −20% test — Q2", "score": 4, "max": 6, "note": "Fair → gift. The test is playing out. Trigger = sentiment + a contained cyber event (0.3% rev, network intact), not a thesis crack → leans opportunity. Caveat: forensics open." },
+    { "m": "M4 · Payoff ratio", "score": 4, "max": 5, "note": "Bull:bear now ≈ 2.7:1 (was 1.6:1). EV-weighted FV ~A$16 ≈ +31% vs spot — leans clearly positive." },
+    { "m": "M5 · Margin of safety / trap", "score": 2, "max": 3, "note": "Now a real cushion to base FV; still thin vs a conservative bear (A$7) — cheapness remains conditional on the pivot working." }
+  ],
+  "asymFlags": [
+    "Build-to-Weakness (tilt) — dips toward the 200WMA get interesting, thesis permitting",
+    "Forensics-open — size for the tail (9 Dec cyber scope incomplete)"
+  ],
+  "asymEV": "30% bull / 40% base / 30% bear → EV-weighted FV ~A$16, a ~+31% premium to spot (was +11% at A$14.27). The 15% selloff did the work — the payoff from here is genuinely favourable, if you can stomach the fragility and the leverage.",
+  "ladder": [
+    { "rung": "Now", "price": "A$12.09", "val": "~2.2× EV/pf-ARR", "vs": "+10%", "label": "Accumulation Range — watch", "tone": "ctx", "note": "Modest upside to base FV; trigger is sentiment+contained-ops; watch the forensic scope." },
+    { "rung": "−10%", "price": "A$10.88", "val": "~2.0× EV/pf-ARR", "vs": "~at line", "label": "Accumulation / Reassess", "tone": "ctx", "note": "Confluence with the rising 200WMA — the Munger-patience sweet spot, if fundamentals hold." },
+    { "rung": "−20%", "price": "A$9.67", "val": "~1.7× EV/pf-ARR", "vs": "below line", "label": "Deep-Value / Reassess", "tone": "ctx", "note": "High accumulation conviction if the drop is sentiment; reassess hard if it's a thesis crack." }
+  ],
+  "ladderNote": "At the −10% rung price meets the rising 200WMA — the Munger-patience sweet spot, if fundamentals hold. A Build-to-Weakness tilt: dips toward the line get interesting, thesis permitting; but size for the open forensic tail and the leverage, and reassess hard if a lower price reflects a thesis crack (GPU residual, customer credit).",
+  "synthesis": "A genuinely excellent, high-margin Network-as-a-Service business (73% gross margin, NRR 116%, a neutral-interconnection moat across 1,138 DCs) being fused — with heavy leverage — onto an unproven, capital-intensive AI-compute 'neocloud' bet (Latitude.sh) plus SASE (Aryaka). In ~12 months: three acquisitions, ~A$2.3B of take-or-pay AI contracts, ~A$1.05B equity, an A$845M debt facility. v3 scores it Watchlist 58: Returns are value-destructive today (group EBIT −A$32M), earnings quality is flagged (adj EBITDA A$77M is 44% add-backs vs statutory A$43M vs NPAT −A$39M), and the '16–22-month payback' is EBITDA-only — the GPU depreciation treadmill is the whole question. APEX 23 can't promote. But Asymmetry sits at the top of Adequate (18/25): a 15% selloff plus a contained 9 Dec cyber incident (0.3% of Compute rev, network unaffected) pulled price to ~+10% above a flat→rising 200WMA and lifted the payoff to ~2.7:1 (EV-weighted FV ~A$16, +31%). The −20% test is largely delivering on a sentiment/contained-ops trigger, not a thesis break — so the entry read has improved while the quality call hasn't. A clean NaaS business betting the balance sheet on AI compute: patience, size for the open forensic tail and the leverage, and let dips toward the ~A$11 line do the work.",
+  "verify": [
+    { "s": "watch", "t": "HIGH — GPU fleet depreciation policy & assumed useful life / residual value (FY26 annual report); the single biggest swing factor (CORE #2, #5; Invert #1)." },
+    { "s": "watch", "t": "HIGH — strategic-contract counterparty quality & concentration: how much of the ~A$2.3B TCV rests on the top 1–2 customers (Invert #2)." },
+    { "s": "watch", "t": "HIGH — full A$845M facility terms + covenants + maturity wall + drawn balance (CORE #4 gate)." },
+    { "s": "watch", "t": "Cyber forensic conclusion — final scope of the 9 Dec Latitude.sh incident, any customer-data regulatory fallout, and restoration timeline for the isolated API/VM services." },
+    { "s": "watch", "t": "Statutory→adjusted EBITDA reconciliation — itemise the ~A$34M add-backs to size the clean run-rate (CORE #5)." },
+    { "s": "watch", "t": "A current, precise 200-week MA — the gauge here is a chart-estimate (LOW-MED); paste ≥200 weekly closes to replace it." },
+    { "s": "watch", "t": "Aryaka purchase accounting & the FY27 guidance refresh at the Feb 2027 H1 result — then re-run the final." },
+    { "s": "verified", "t": "9 Dec 2026: price A$12.09 (−14.1%), mkt cap A$2.88B; FY26 adj EBITDA A$77.1M / statutory A$43M / NPAT −A$39M, gross margin 73%, net cash A$407M, revenue +37%; 9 Dec Latitude.sh cyber incident immaterial (0.3% Compute rev, network unaffected) (ASX / company)." }
+  ],
+  "category": "NaaS + AI-compute (neocloud) pivot",
+  "coreSub": [
+    "Watchlist 58 — no gates",
+    "excellent NaaS + levered AI bet",
+    "adj EBITDA 44% add-backs"
+  ],
+  "apexSub": [
+    "Adequate 23 — context only",
+    "~48% dilution, roll-up",
+    "competent 9 Dec crisis handling"
+  ],
+  "asymSub": [
+    "Adequate (top) 18 — ~2.7:1",
+    "selloff did the −20% test",
+    "EV-wtd FV ~A$16 (+31%)"
+  ],
+  "mungerSub": [
+    "2 PASS · 4 PARTIAL",
+    "Network moat diluted by Compute",
+    "Fortress passes, leverage the watch"
+  ]
 }

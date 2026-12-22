@@ -4,7 +4,7 @@
   "name": "Macquarie Technology Group",
   "sector": "Technology · Data centre",
   "date": "Oct 2026",
-  "price": "—",
+  "price": "46.18",
   "cur": "AUD",
   "status": "final",
   "tier": "Watchlist",
@@ -12,30 +12,155 @@
   "core": 53,
   "apex": 23,
   "asym": 14,
-  "wma": null,
-  "slope": null,
-  "conf": "N/A",
-  "thesis": "A data-centre / sovereign-data thesis. Scored Watchlist — the growth optionality is real but not yet earning committee conviction.",
+  "wma": -33,
+  "slope": "flat",
+  "conf": "MED",
+  "thesis": "A real sovereign-cloud core bolted to a Tier-1 data-centre land option — priced on faith while returns sit below the cost of capital. Scored Watchlist: the growth optionality is real but unproven.",
   "whyCore": [
-    "Sovereign-data / data-centre build-out is the story.",
+    "A real sovereign-cloud core bolted to a Tier-1 data-centre land option.",
+    "Returns FAIL (ROIC ~7% < 9–10% WACC) and FCF ~−$136m; priced on faith.",
     "CORE 53 — the numbers don't yet back the narrative."
   ],
   "whyApex": [
-    "APEX 23/40 context only.",
-    "Reinvestment runway is the bull case."
+    "APEX 23/40 Adequate — context only on a sub-65 CORE.",
+    "Reinvestment runway (268MW pipeline, Sydney Tier-1 North) is the bull case.",
+    "Founders sold near the highs and aren't buying the dip — alignment flag."
   ],
   "whyAsym": [
-    "ASYM 14/25 — payoff thin at the scored price."
+    "Spine $28/$48/$78; payoff ~1.8:1, base barely above spot (+4%).",
+    "The fat upside hangs on one unsigned contract — optionality, not margin of safety.",
+    "Price ~33% below a flat/rolling 200WMA — no value+support confluence."
   ],
-  "q1": "Moderate — data-centre capex must convert.",
-  "q2": "Reassess.",
-  "knockout": "Capex cycle outrunning returns.",
-  "payoff": "—",
-  "fv": "—",
+  "q1": "Moderate — the base case alone doesn't get there; needs the IC3 SuperWest anchor customer signed and the data-centre segment to re-rate. Live and datable, but contingent.",
+  "q2": "Fair — at ~$37 it's PE ~30×, still not cheap on earnings. The most plausible −20% trigger is a thesis crack (deal slips / raise), not noise. The asset SOTP is a soft floor, not a gift.",
+  "knockout": "IC3SW fails to contract (or AI-capex cools) → 265MW of pipeline becomes stranded capital funded by expensive 8.57% hybrids, forcing dilutive asset-level funding that permanently shrinks the per-share claim.",
+  "payoff": "~1.8:1",
+  "fv": "$48 (bull $78 / bear $28)",
   "one": "Sovereign-data optionality priced ahead of the fundamentals.",
-  "ref": null,
-  "fvspine": null,
+  "ref": 46.18,
+  "fvspine": { "bear": 28, "base": 48, "bull": 78 },
   "ts": 20261018,
   "entry": "watch",
-  "entryPrice": "— (await contract)"
+  "entryPrice": "speculative — add on contract news, not price",
+  "conviction": "WATCHLIST",
+  "flags": [
+    { "t": "Entry = speculative optionality, not margin of safety", "c": "neutral" },
+    { "t": "APEX & Asymmetry context only — can't promote a sub-65 CORE", "c": "neutral" },
+    { "t": "The re-rate hinges on one unsigned anchor contract", "c": "neutral" }
+  ],
+  "coreNote": "no gate · Watchlist by score",
+  "apexNote": "Adequate — context only",
+  "asymNote": "Adequate — optionality, not MoS",
+  "munger": {
+    "pass": 2,
+    "partial": 3,
+    "fail": 1,
+    "note": "One FAIL — Returns on Capital (ROIC ~7% below a ~9–10% WACC today); the whole bet is that incremental DC MW earn far more. Runway PASSes (268MW pipeline), but it's unproven until the anchor contracts."
+  },
+  "mktCap": "~A$1.19bn",
+  "netDebt": "reported ~1.1× ND/EBITDA, but hybrids load it to ~1.9–2.8×; cash just $4.9m, current ratio 0.69",
+  "circle": "IN (edge on DC valuation)",
+  "tech": {
+    "price": "$46.18",
+    "wma": "~$69",
+    "band": "plotted line · MED",
+    "position": "~33% below",
+    "slope": "Flat → rolling over",
+    "method": "Read off CommSec weekly SMA(200) — eyeballed (T1 #2)",
+    "conf": "MED",
+    "t2": "Price ~33% below a 200-week line reading ~$69 that rose steeply through 2022–24, flattened across 2025–26, and is just beginning to roll over. Price peaked ~$92 (2024), bounced to ~$78 (early 2026), then fell to $46 — a downtrend that hasn't based.",
+    "t3": "The chart contradicts a clean 'value' story. Price far below a flat/rolling 200WMA is a downtrend, not rising long-term support — a show-me situation, not a de-risked entry. The market's 200-week verdict corroborates the fundamentals.",
+    "vendor": "200WMA ~$69 read off CommSec weekly SMA(200), eyeballed (MED) — [to verify] with ≥200 weekly closes. 52-wk range $43.01–$78.77; ~41% below the high."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 8, "read": "Cornered resource (only cloud+DC provider certified 'strategic' by Home Affairs, 42% of Federal agencies) + switching costs (95% contracted recurring); sub-scale in merchant DC, Telecom eroding; stable", "ev": "Cornered resource — the only provider with both cloud & data centre certified 'strategic' by Home Affairs; 42% of Federal agencies; AGSVA-cleared staff; banked land in Sydney's Tier-1 North. Switching costs via Essential 8 / Azure Expert MSP, 95% contracted recurring revenue. But sub-scale in DC vs NextDC/AirTrunk/Equinix, and Telecom eroding. Two clear powers, stable. Munger box: Durable moat → PARTIAL." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 4, "read": "ROIC ~6.96%, ROE 5.18% vs ~9–10% WACC — below cost of capital today; bull defence is capital parked in not-yet-earning IC3SW ($186m spent, zero revenue)", "ev": "ROIC ~6.96%, ROE 5.18%, ROA 4.69% [Morningstar / Market Index] against an assumed ~9–10% WACC. Below cost of capital today. The bull defence — capital parked in not-yet-earning IC3SW ($186m spent, zero revenue) — is fair, so not floored. But on realised returns this is value-neutral-to-destructive. Munger box: Returns on capital → FAIL." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 6, "read": "Group EBITDA margin 29.7%, NPAT margin 8.3%; DC 46% (expanding), CS&G 23.7%, Telecom 19% (falling); strong sovereign pricing, Telecom drag", "ev": "Group EBITDA margin 29.7%, but NPAT margin only 8.3%. Segment split: DC 46% (expanding), CS&G 23.7% (stable), Telecom 19% (falling). Strong pricing in sovereign/gov; weak in Telecom (NBN pass-through). Solid and stable, dragged by the Telecom melt and a thin bottom-line margin." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 6, "read": "Reported ND/EBITDA ~1.1×, cover 5.3× — but current ratio 0.69, cash $4.9m, and $200m hybrids are debt-like (8.57%); load them in and leverage is ~1.9–2.8×", "ev": "Reported net debt/EBITDA ~1.1×, interest cover 5.3×. But: current ratio 0.69 (was 2.0 in FY24), cash just $4.9m, and the $200m hybrids are debt-like (8.57% effective, dividend stopper, step-ups) despite equity accounting — load them in and leverage is ~1.9–2.8×. Backstopped by $496.5m undrawn facility + $100m hybrid. Manageable, trending stretched. Munger box: Financial fortress (pt 1) → PARTIAL · Gate G1 clear." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 7, "read": "EBITDA $115.9m → NPAT $32.1m → FCF ~−$136m; operationally clean (108% conversion) so reinvestment not burn, but the gap is enormous and the return unproven", "ev": "The Munger gap: EBITDA $115.9m → NPAT $32.1m → FCF ≈ −$136m (OCF $94.6m less $230.5m capex). Operationally clean (108% cash conversion, OCF/NI 2.9×) — so not gated as burn; this is reinvestment, not a leaking bucket. But the gap is enormous and the reinvestment return is unproven (anchor unsigned), bridged by hybrids + facilities. FY27 group capex guided $485–506m — negative FCF for years. Munger box: Financial fortress (pt 2) → PARTIAL · Gate G2 clear." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 6, "read": "3yr CAGR DC +10.5%, CS&G +7.1%, Telecom −3.8%, group +4.2%; quality growth real but EPS fell 8% FY26 as D&A + interest from the build hit first", "ev": "3yr CAGR: DC rev +10.5%, CS&G +7.1%, Telecom −3.8%; group +4.2%. The quality growth (DC/CS&G) is real and organic with a long AI/sovereign runway — but EPS fell 8% in FY26 as D&A + interest from the build hit before the revenue. Good engines, blended by a melting Telecom leg and a near-term earnings air-pocket. Munger box: Runway (pt 1) → PASS." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 6, "read": "The strongest attribute — ~268MW pipeline (21MW live + 47MW IC3SW + ~200MW METC), 265MW in Sydney Tier-1 North; high incremental DC ROIC if contracted", "ev": "The strongest attribute: ~268MW total capacity pipeline (21MW live + 47MW IC3SW + ~200MW METC), 265MW in Sydney Tier-1 North. Incremental DC ROIC should be high — if contracted. Long runway, unambiguous; high-potential-but-unproven returns + funding/execution risk keep it off full marks. Munger box: Runway (pt 2) → PASS." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 5, "read": "PE ~37× on EPS $1.246, P/B 2.0×, no dividend; priced for a large future inflection while EPS declines; SOTP leaves the 200MW METC option cheap; base FV $44–52", "ev": "PE ~37× on EPS $1.246, earnings yield 2.4%, P/B 2.0×, no dividend. On owner earnings: not cheap — priced for a large future inflection while EPS declines. Reverse-multiple: $46 needs EPS to roughly double as IC3SW+METC contract — possible, not a margin of safety. SOTP (context/HEDGE): core + near-term DC roughly covers today's ~$1.5bn EV, leaving the 200MW METC option cheap. Base FV anchor $44–52 ($48 spine) · reused by Part 3." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 4, "read": "DC / sovereign-cloud / Essential-8 demand durable and structurally growing — the one genuine megatrend; offset by high competitive intensity + power/grid constraints + poor Telecom structure", "ev": "DC / sovereign-cloud / Essential-8 demand is durable and structurally growing — the one genuine megatrend tailwind. Offset by high competitive intensity (NextDC, AirTrunk/Blackstone, Equinix, hyperscaler self-build), power/grid constraints, and the poor Telecom structure." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 1, "read": "Multiple single-points: key-person (dual-founder), binary anchor-customer risk, funding/dilution risk on negative FCF + $4.9m cash, hybrid step-ups, customer concentration — a fragile, binary setup", "ev": "Multiple single-points-of-failure: key-person (Tudehope dual-founder concentration), binary anchor-customer risk, funding/dilution risk on negative FCF + $4.9m cash, hybrid step-ups, customer concentration (2 of 3 hyperscalers + gov), AI-capex cyclicality. A fragile, binary-outcome setup." }
+  ],
+  "coreGates": "Gates: none breached — G1/G2 components scored 6 & 7 (above the ≤2 trip). The −$136m FCF is reinvestment, not burn (108% cash conversion, OCF/NI 2.9×), so it doesn't gate — but the gap is enormous and the reinvestment return is unproven until the anchor contracts. Watchlist on score (53).",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PASS", "where": "Intake", "why": "Three plain businesses — sovereign cloud/gov, data centres, declining telecom. Edge only on valuing an unbuilt ~200MW development pipeline." },
+    { "box": "Durable moat", "v": "PARTIAL", "where": "CORE #1", "why": "Real sovereign cornered-resource / switching powers (Home Affairs 'strategic' dual-cert), but sub-scale in merchant DC and Telecom eroding. Stable." },
+    { "box": "Returns on capital", "v": "FAIL", "where": "CORE #2", "why": "ROIC ~7% below ~9–10% WACC today; the whole bet is that incremental DC MW earn far more." },
+    { "box": "Management", "v": "PARTIAL", "where": "APEX B", "why": "Visionary builders, but the Tudehopes sold near the highs (~$28m each @ $80) and aren't buying this dip." },
+    { "box": "Financial fortress", "v": "PARTIAL", "where": "CORE #4+#5", "why": "Clean operating cash, but 0.69 current ratio, $4.9m cash, deeply negative FCF, expensive 8.57% hybrids." },
+    { "box": "Runway", "v": "PASS", "where": "CORE #6+#7", "why": "268MW pipeline in the best zone in the country (Sydney Tier-1 North) — the genuine attraction." }
+  ],
+  "invert": [
+    { "t": "IC3 SuperWest never secures an economic anchor — or AI-capex cools (the knockout)", "b": "The 47MW + 200MW pipeline becomes stranded capital funded by 8.57% hybrids and drawn facilities. Management flags 'project finance and new infrastructure investors' for METC — read: asset-level dilution that permanently shrinks the per-share claim. The contract has been 'well-progressed' for months without closing." },
+    { "t": "Capital-structure stress forces a raise at the bottom", "b": "Sustained negative FCF ($485–506m FY27 capex) against $4.9m cash and a 0.69 current ratio. If the facility fills or credit tightens as the build peaks, the fix is an equity raise at a depressed price — permanent dilution when the stock is weakest." },
+    { "t": "The core melts faster than the DC ramps", "b": "Telecom decline accelerates and CS&G margin compresses under hyperscaler/competitive pressure. The 'safe' cash engine that funds the build shrinks, widening the funding gap and undermining the SOTP floor the whole value case leans on." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 10, "max": 18, "read": "Question Mark — high end-market growth, low relative DC share. Scores well only on a credible Star path: Reinvestment runway strong, Industry structure strong, Competitive power stable (not widening), Growth durability solid but EPS declining. Two of four strong + a ~41% pullback from the high. Star path credible but unproven." },
+    { "p": "B · Management & Board (G4)", "score": 9, "max": 16, "read": "Capital allocation 3/5 — bold, non-dilutive NRFC capital + early land-banking, but spending into negative FCF on unsigned contracts. Alignment 2/4 — the Tudehopes each sold 350k @ $80 (~$28m) May 2024, no founder buying this sell-off. Board 2/4 — refreshed, but dual-founder concentration limits challenge. Delivery 2/3 — 12yrs EBITDA growth, IC3SW on time/budget, but EPS guidance slipping and the anchor still open. G4 not triggered." },
+    { "p": "C · Bull / Base / Bear", "score": 4, "max": 6, "read": "Base ($48): core cash funds the build, IC3SW contracts in FY27 but EPS stays suppressed by D&A/interest, market waits for proof. Bull ($78): anchor hyperscaler signs IC3SW at strong per-MW economics, METC progresses, DC re-rates on its 265MW pipeline. Bear ($28): anchor slips or AI-capex cools, negative FCF forces a dilutive raise/asset JV, Telecom melt accelerates. Base hinges on a single variable (the contract)." }
+  ],
+  "apexTotalNote": "APEX 23/40 — Adequate (22–29). CORE 53 is below 65, so APEX cannot lift the tier: final conviction stays Watchlist. A wonderful option is not a wonderful business yet — the upside lives entirely in an event (the anchor contract) that hasn't happened.",
+  "apexCases": {
+    "base": { "fv": "$48", "t": "Core cash funds the build; IC3SW contracts in FY27 but EPS stays suppressed by D&A/interest; market waits for proof." },
+    "bull": { "fv": "$78", "t": "Anchor hyperscaler signs IC3SW at strong per-MW economics; METC progresses; DC segment re-rates on its 265MW Tier-1 pipeline." },
+    "bear": { "fv": "$28", "t": "Anchor slips or AI-capex cools; negative FCF forces a dilutive raise / asset JV at a depressed price; Telecom melt accelerates." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "$78", "pct": "+69%", "driver": "Anchor signs IC3SW at strong per-MW economics; METC progresses; DC re-rates" },
+    { "case": "Base", "fv": "$48", "pct": "+4%", "driver": "Core cash funds the build; IC3SW contracts FY27 but EPS stays suppressed; market waits" },
+    { "case": "Bear", "fv": "$28", "pct": "−39%", "driver": "Anchor slips / AI-capex cools; negative FCF forces a dilutive raise; Telecom melt accelerates" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 4, "max": 5, "note": "Coherent, real numbers — but base barely above spot and a huge base→bull gap = high dispersion / low confidence." },
+    { "m": "M2 · P(+30%) — Q1", "score": 3, "max": 6, "note": "Moderate. Base FV doesn't imply +30%; needs the bull leg (contract + re-rate). Live catalyst, but below-WACC returns + no earnings support keep base-rate humility in." },
+    { "m": "M3 · −20% test — Q2", "score": 3, "max": 6, "note": "Fair. At ~$37 → PE ~30×, still not cheap on earnings. Most likely drivers (deal slip / raise) are thesis cracks — the market learning, not a clean gift. Asset SOTP a soft floor." },
+    { "m": "M4 · Payoff ratio", "score": 3, "max": 5, "note": "≈1.8:1 (+69% : −39%). EV leans mildly positive once weighted — but the fat upside rides on an unsigned contract. A good-looking ratio hanging off the bull leg is closer to a lottery ticket than an edge." },
+    { "m": "M5 · Margin of safety / trap", "score": 1, "max": 3, "note": "Thin. A conservative core-only SOTP underpins ~$30–38 — some asset floor below spot, but the de-rate reflects real EPS decline + negative FCF, not pure sentiment. One caution." }
+  ],
+  "asymFlags": [
+    "Asymmetry Adequate — payoff is contingent on the anchor catalyst; optionality, not margin of safety",
+    "Trigger to accumulate is contract news, not a lower price — a deal-slip/raise dip is a thesis crack"
+  ],
+  "asymEV": "Payoff ~1.8:1 leans mildly positive once weighted, but the fat upside rides on an unsigned anchor contract — a good-looking ratio hanging off the bull leg is closer to a lottery ticket than an edge. The base barely clears spot (+4%); you're financing the wait at an 8.57% hybrid cost.",
+  "ladder": [
+    { "rung": "Now", "price": "$46.18", "val": "~37× PE", "vs": "~33% below", "label": "Entry — speculative / partial", "tone": "ctx", "note": "Asset optionality is real, but below-WACC returns + negative FCF + binary catalyst say size small." },
+    { "rung": "−10%", "price": "$41.56", "val": "~33× PE", "vs": "~40% below", "label": "Watch — thesis-intact only", "tone": "ctx", "note": "Add on confirmed contract progress, not on price alone." },
+    { "rung": "−20%", "price": "$36.94", "val": "~30× PE", "vs": "~46% below", "label": "Reassess", "tone": "ctx", "note": "Trigger decides: deal-slip/raise = thesis crack, don't average; broad sector de-rate with anchor progressing = closer to value." }
+  ],
+  "ladderNote": "No rung coincides with a rising 200-week line — the line is flat/rolling — so there's no Munger-patience technical-support confluence. That absence is the caution: the trigger to accumulate is contract news, not a lower price.",
+  "synthesis": "A real sovereign-cloud core (the only provider with both cloud & data centre certified 'strategic' by Home Affairs, 42% of Federal agencies, 95% contracted recurring revenue) bolted to a Tier-1 data-centre land option (268MW pipeline, 265MW in Sydney's power-constrained Tier-1 North). But v3 scores what's realised: ROIC ~7% below a ~9–10% WACC (Returns FAIL), FCF ~−$136m, a thin balance sheet (0.69 current ratio, $4.9m cash, 8.57% hybrids), and EPS down 8% in FY26. CORE 53 — Watchlist. APEX 23 and Asymmetry 14 are context only: the spine is $28/$48/$78, but the base barely clears spot (+4%) and the whole re-rate hangs on one unsigned IC3 SuperWest anchor contract. A wonderful option is not a wonderful business yet — size it as an option on execution where the trigger to add is contract news, not a lower price. Watch the anchor-customer status and H1 FY27 (~Feb 2027).",
+  "verify": [
+    { "s": "watch", "t": "IC3 SuperWest anchor-customer status — any binding contract, MW committed, or per-MW rate. This single item swings the whole thesis and the +30% probability." },
+    { "s": "watch", "t": "A proper sum-of-parts — per-MW value for 21MW operating + 47MW IC3SW, core CS&G/Telecom multiples, METC land at cost — to pressure-test the $44–52 base and the $78 bull." },
+    { "s": "watch", "t": "Exact 200-week MA value (eyeballed ~$69, MED confidence) — pull ≥200 weekly closes or a published figure." },
+    { "s": "watch", "t": "FY27 METC funding path — equity vs project finance vs 'new infrastructure investors,' and the implied per-share dilution of each." },
+    { "s": "watch", "t": "Hybrid Series 2 ($100m) drawdown timing and whether FY27 capex forces an equity raise on top of the $496.5m facility." },
+    { "s": "watch", "t": "Current Tudehope shareholding % and any director buying into the 2026 sell-off (none seen so far — alignment flag)." },
+    { "s": "verified", "t": "FY26: ROIC ~6.96%, ROE 5.18%, group EBITDA margin 29.7%, NPAT margin 8.3%, FCF ~−$136m (OCF $94.6m − capex $230.5m), net debt ~$124m, 0.69 current ratio, EPS −8% (Morningstar / Market Index / CommSec)." }
+  ],
+  "category": "Sovereign cloud + data-centre optionality",
+  "coreSub": [
+    "Watchlist 53 — no gates",
+    "ROIC ~7% < WACC (Returns FAIL)",
+    "priced on faith, FCF ~−$136m"
+  ],
+  "apexSub": [
+    "Adequate 23 — context only",
+    "268MW pipeline the bull",
+    "founders sold near highs"
+  ],
+  "asymSub": [
+    "Adequate 14 — optionality not MoS",
+    "spine $28/$48/$78, base +4%",
+    "upside on an unsigned contract"
+  ],
+  "mungerSub": [
+    "2 PASS · 3 PARTIAL · 1 FAIL",
+    "Returns FAIL (~WACC)",
+    "Runway PASS (268MW)"
+  ]
 }

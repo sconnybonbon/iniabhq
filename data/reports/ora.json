@@ -4,7 +4,7 @@
   "name": "Orora",
   "sector": "Materials · Packaging",
   "date": "Oct 2026",
-  "price": "—",
+  "price": "1.365",
   "cur": "AUD",
   "status": "final",
   "tier": "Watchlist",
@@ -12,31 +12,155 @@
   "core": 55,
   "apex": 22,
   "asym": 17,
-  "wma": null,
-  "slope": null,
-  "conf": "N/A",
-  "thesis": "A value / special-situation play — cheap, asset-backed, with an activist catalyst — rather than a compounder.",
+  "wma": -41,
+  "slope": "falling",
+  "conf": "MED",
+  "thesis": "A value / special-situation play — cheap, asset-backed, with an activist catalyst — rather than a compounder. A good business (Cans) shackled to a value-destroying one (Saverglass).",
   "whyCore": [
-    "Asset-backed packaging franchise trading cheap.",
-    "Returns and growth are the question, not the balance sheet."
+    "A good business (Cans, ANZ duopoly, +7% EBIT) shackled to a value-destroyer (Saverglass).",
+    "Returns FAIL (ROIC ~7% < WACC) + Management FAIL (capital allocation); fortress balance sheet.",
+    "Cheap on assets (0.88× book, ≈NTA) — the discount is the Glass drag made explicit."
   ],
   "whyApex": [
-    "APEX 22/40 — context only on a sub-65 CORE.",
-    "Activist pressure is the swing factor on capital allocation."
+    "APEX 22/40 Adequate — context only on a sub-65 CORE.",
+    "Activist live: Allan Gray 23.27% & adding, Sandon ~1%, a first strike and a spill vote.",
+    "Capital allocation 2/5 (the Saverglass 'black mark'); the re-rate isn't in the shareholder's gift."
   ],
   "whyAsym": [
-    "ASYM 17/25 — the payoff is the activist/value re-rate.",
-    "Catalyst-dependent."
+    "Spine $1.00/$1.60/$2.10; payoff ~2.0:1, base +17%.",
+    "Asset floor (NTA $1.07) cushions the downside — a better-shaped −20% than most.",
+    "Re-rate is catalyst-dependent (activist + Glass fix); MoS in the assets, optionality in the catalyst."
   ],
-  "q1": "Moderate — hinges on the activist outcome.",
-  "q2": "Reassess on the trigger.",
-  "knockout": "Value-trap if the activist case stalls.",
-  "payoff": "—",
-  "fv": "—",
+  "q1": "Moderate — +30% ≈ $1.77, above base FV but below bull; gets there on a real asset re-rate plus a live, dated catalyst (the spill vote, the activist, or a forced Glass separation), not on earnings alone.",
+  "q2": "Fair → Gift — at ~$1.09 you'd buy at ≈NTA ($1.07), Cans alone worth more and Glass thrown in free. A gift if the drop is sentiment; a warning if the trigger is another Glass write-down or a dividend cut.",
+  "knockout": "Saverglass is structurally (not cyclically) impaired → further write-downs turn the ~A$2.16bn deal into a permanent ~A$1.2bn+ loss with no recovery. Already half-realised: goodwill cut $766m → $19m.",
+  "payoff": "~2.0:1",
+  "fv": "$1.60 (bull $2.10 / bear $1.00)",
   "one": "Cheap and asset-backed; the catalyst is the thesis.",
-  "ref": null,
-  "fvspine": null,
+  "ref": 1.365,
+  "fvspine": { "bear": 1.00, "base": 1.60, "bull": 2.10 },
   "ts": 20261015,
   "entry": "watch",
-  "entryPrice": "— (catalyst-led)"
+  "entryPrice": "value entry; add on catalyst progress",
+  "conviction": "WATCHLIST",
+  "flags": [
+    { "t": "Value + catalyst special-situation, not a compounder", "c": "neutral" },
+    { "t": "APEX & Asymmetry context only — can't promote a sub-65 CORE", "c": "neutral" },
+    { "t": "Asset floor (NTA $1.07) under a falling 200WMA", "c": "neutral" }
+  ],
+  "coreNote": "no gate · Watchlist by score",
+  "apexNote": "Adequate — context only",
+  "asymNote": "Adequate — asset floor, catalyst-dependent re-rate",
+  "munger": {
+    "pass": 2,
+    "partial": 2,
+    "fail": 2,
+    "note": "Two FAILs — Returns on Capital (ROIC ~7% < ~8.5–9% WACC, a €450m impairment made it explicit) and Management (the ~A$2.16bn Saverglass black mark + buybacks above intrinsic). Cans passes; the group is dragged by the weaker leg."
+  },
+  "mktCap": "~A$1.67bn (EV ~A$2.34bn)",
+  "netDebt": "1.2× net debt/EBITDA (net debt ~A$481m)",
+  "circle": "IN (edge on Glass terminal value)",
+  "tech": {
+    "price": "$1.365",
+    "wma": "~$2.30",
+    "band": "plotted line · MED",
+    "position": "~41% below",
+    "slope": "Falling (since 2021)",
+    "method": "Read off the plotted CommSec weekly SMA(200) — eyeballed (T1 #2)",
+    "conf": "MED",
+    "t2": "Price ~41% below a 200-week line reading ~$2.30 that has fallen steadily since 2021 (from ~$3.60), tracking a share price that has more than halved. A multi-year downtrend that has not based.",
+    "t3": "Price far below a falling 200WMA is the market's multi-year verdict — capital destruction, priced in. No rising-line confluence, so the Munger-patience sweet spot is absent. What separates this from a bottomless chart is real asset backing (NTA $1.07, book $1.58): the line is a caution, not a death sentence.",
+    "vendor": "200WMA ~$2.30 read off the plotted CommSec weekly SMA(200), eyeballed (MED) — [to verify] with ≥200 weekly closes. Fallen from ~$3.60 since 2021. 52-wk range $1.21–$2.43; ~44% below the high."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 8, "read": "Cans: regional scale + take-or-pay contracts + switching costs, stable-to-widening; Glass power eroding with its luxury end-market; group a weighted average", "ev": "Cans: regional scale economies (ANZ aluminium-can duopoly with Visy), long-dated take-or-pay contracts, switching costs via embedded supply, a substrate tailwind — two clear powers, stable-to-widening. Glass/Saverglass: a premium-brand niche whose power erodes with its luxury spirits/wine end-market. The group moat is a weighted average dragged down by the heavier, weaker leg. Munger box: Durable moat → PARTIAL." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 5, "read": "Underlying ROE 7.36%, est. ROIC ~7% vs ~8.5–9% WACC — below cost of capital; a €449.7m Saverglass impairment made it explicit", "ev": "Underlying ROE 7.36%, ROA 4.34% [Market Index FY26]; est. ROIC ~7% against an assumed ~8.5–9% WACC — below cost of capital. FY26 made it explicit: a €449.7m / $742.8m Saverglass impairment, goodwill cut $766m → $19m. Earned 20–25% ROE pre-Saverglass (FY20–23). Munger box: Returns on capital → FAIL." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 5, "read": "Underlying NPAT margin 6.39%, group EBITDA margin 18.9%; Cans EBIT ~12.7% and expanding, Glass compressed; solid but thin and Glass-dragged", "ev": "Underlying NPAT margin 6.39%; group EBITDA margin 18.9% ($420.3m / $2,225.9m revenue). Cans EBIT margin ~12.7% and expanding (+7.3% EBIT); Glass compressed by price/mix and the Saverglass downturn. Strong pass-through pricing in Cans, weak in Glass." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 8, "read": "Net debt $481m, leverage 1.2× EBITDA, current ratio 1.92, ~$986m liquidity, nothing to refinance until FY33; interest cover tightened to ~2.1× gross", "ev": "Net debt $481.1m, leverage 1.2× EBITDA (below the 1.5–2.5× target), current ratio 1.92, ~$986m liquidity, nothing to refinance until FY33. One amber: interest cover fell to ~2.1× on gross interest ($119.1m) as Saverglass debt bit (~4× net of capitalised interest). Munger box: Financial fortress (pt 1) → PASS · Gate G1 clear." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 8, "read": "EBITDA $420.3m → NPAT $142.2m → FCF ~+$96m; wide but honest gap (real D&A + interest), 98.3% cash realisation — the €450m impairment is a valuation lesson, not a quality one", "ev": "The Munger gap: EBITDA $420.3m → underlying NPAT $142.2m → FCF ≈ +$96m (OCF $290.7m less ~$194m capex). Wide but honest — real D&A ($172.1m) and real interest ($119.1m), not aggressive add-backs. Cash realisation 98.3%. The €450m impairment is the lesson: Saverglass was bought on an EBITDA multiple that never became returns. Munger box: Financial fortress (pt 2) → PASS · Gate G2 clear." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 4, "read": "Group underlying EBIT −5.3%, NPAT −5.9%; Cans grows (+7.3% EBIT), Glass is the melting ice cube and FY27 Saverglass EBIT guided down again", "ev": "Group underlying EBIT −5.3%, NPAT −5.9%, EPS flat at 11.4c. Cans grows (volume +4–6%, EBIT +7.3%, Rocklea third line); Glass is the melting ice cube — FY27 Saverglass € EBIT guided down again. You're buying a shrinking group for the growing half inside it. Munger box: Runway (pt 1) → PARTIAL." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 4, "read": "Split — Cans a real ~15% incremental-ROIC runway (Rocklea third line); Glass reinvestment poor-to-negative; growth capex rolling off lifts FCF", "ev": "Split. Cans: a real runway — the capacity program (Rocklea third line) at ~15% incremental ROIC, riding the substrate shift. Glass: reinvestment returns poor-to-negative. Growth capex rolling off ($108m → ~$50m; total capex $194m → $140–145m FY27), which lifts FCF. Munger box: Runway (pt 2) → PARTIAL." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 8, "read": "PE ~12×, P/B 0.88×, ~1.27× NTA ($1.07), 6.5% yield; SOTP says Cans covers most of the EV with Glass a free option; base FV $1.55–$1.70", "ev": "PE ~12× underlying, P/B 0.88×, P/CF 4.9×, ~1.27× NTA ($1.07), 6.5% yield (unfranked). Cheap on assets and earnings with a genuinely good Cans business to re-rate — the open question is whether Glass is a value trap. SOTP (context): Cans standalone arguably covers most of the EV, leaving Glass a cheap/negative option. Base FV anchor $1.55–$1.70 ($1.60 spine) · reused by Part 3." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 3, "read": "Cans: structurally growing, rational ANZ duopoly; Glass: cyclically weak + structurally pressured (declining alcohol consumption). Net neutral", "ev": "Cans: aluminium beverage packaging structurally growing (sustainability + substrate shift), ANZ a rational duopoly — attractive and durable. Glass: premium spirits/wine cyclically weak (Middle East conflict, US tariffs, cost-of-living) and structurally pressured by declining alcohol consumption in younger cohorts. Net neutral — a tale of two end-markets." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 2, "read": "Several single-points: further Saverglass impairment, Glass terminal decline, €/A$ FX, RAK plant risk, Cans concentration, dividend sustainability (79% payout); asset floor caps the tail", "ev": "Several single-points-of-failure: further Saverglass impairment, Glass terminal decline, €/A$ FX translation, RAK (Middle East) plant disruption, Cans customer concentration, governance/activist disruption, and dividend sustainability (79% payout, unfranked). Manageable — the asset floor (NTA $1.07) caps the tail — but the Glass overhang is unresolved." }
+  ],
+  "coreGates": "Gates: none breached — G1 solvency and G2 earnings-quality both scored 8 (well above the ≤2 trip). Watchlist on score (55). The Munger gap is wide but honest (real D&A + interest, 98.3% cash realisation) — the €450m impairment is a valuation lesson, not an earnings-quality one.",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PASS", "where": "Intake", "why": "Two plain businesses — aluminium cans (good) and premium glass bottles (broken). Edge only on judging Saverglass's terminal value." },
+    { "box": "Durable moat", "v": "PARTIAL", "where": "CORE #1", "why": "Cans has real regional scale + switching power, stable; Glass power erodes with its luxury end-market." },
+    { "box": "Returns on capital", "v": "FAIL", "where": "CORE #2", "why": "ROIC ~7% below ~8.5–9% WACC, and a €450m Saverglass impairment made the destruction explicit." },
+    { "box": "Management", "v": "FAIL", "where": "APEX B", "why": "The ~A$2.16bn Saverglass 'black mark' + buybacks above intrinsic + a first strike. (Partial credit for public accountability.)" },
+    { "box": "Financial fortress", "v": "PASS", "where": "CORE #4+#5", "why": "1.2× leverage, 1.92 current ratio, ~$986m liquidity, nothing to refinance until FY33, +$96m FCF." },
+    { "box": "Runway", "v": "PARTIAL", "where": "CORE #6+#7", "why": "Real high-ROIC runway in Cans (Rocklea third line, ~15% incremental ROIC); poor-to-negative reinvestment in Glass." }
+  ],
+  "invert": [
+    { "t": "Saverglass structurally (not cyclically) impaired — the knockout", "b": "Premium spirits/wine demand keeps falling, the Middle East/US-tariff drag persists, further write-downs follow — turning the ~A$2.16bn deal into a permanent ~A$1.2bn+ destruction. Already half-realised (goodwill $766m → $19m). If the '€30m EBIT improvement by FY30' is a hope not a plan, the capital is gone." },
+    { "t": "Board entrenchment — the discount to book becomes permanent", "b": "The spill is defeated, the activist rebuffed, no Glass separation happens. Capital keeps being misallocated (more buybacks at the wrong price, or another deal) and the stock trades below book for years. A 23% holder averaging down does not force a fix." },
+    { "t": "The good half cracks before the bad half is fixed", "b": "Cans loses a major brewer to insourcing, or Visy takes share on a renewal, or input/energy costs can't be passed through fast enough. The cash engine that underpins the SOTP floor shrinks while Glass is still bleeding, and the whole value case loses its anchor." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 10, "max": 18, "read": "Cash Cow (mature ANZ packaging, decent share) trending toward Dog via the Glass leg. Had the ROIC>WACC record pre-Saverglass (ROE 20–25% FY20–23), now broken/lumpy (FY25 5.2%, FY26 7.4%). Entry ~44% below the 52-wk high ($2.43), below book, 6.5% yield + ~$118m FY26 buyback. Deep-value entry + fortress BS lift it to mid-band." },
+    { "p": "B · Management & Board (G4)", "score": 8, "max": 16, "read": "Capital allocation 2/5 — the ~A$2.16bn Saverglass deal destroyed ~€1bn+ (the chair's own 'black mark'); ~$118m FY26 buybacks at ~$2 now worth $1.36. Alignment 2/4 — modest director stakes, Lowe sold @ $2.09, no director buying the sell-off. Board 3/4 (experienced, but oversaw and defended the deal). Delivery 1/3 — Cans delivered, Saverglass badly missed, FY27 EBIT guided lower. G4 not triggered; partial offset: no STI paid, FY24 LTI didn't vest, chair owned the failure." },
+    { "p": "C · Bull / Base / Bear", "score": 4, "max": 6, "read": "Base ($1.60): Cans compounds, Glass stabilises at a lower base, the discount to book narrows slowly. Bull ($2.10): activist forces a Glass separation/sale, Cans re-rated standalone, Saverglass hits its €30m EBIT target by FY30. Bear ($1.00): further Glass impairment, premium spirits stay depressed, dividend cut, value-trap de-rate below book. The bull leg hinges on governance change, not in the shareholder's gift." }
+  ],
+  "apexTotalNote": "APEX 22/40 — Adequate (22–29). CORE 55 is below 65, so APEX cannot lift the tier: final conviction stays Watchlist. The margin of safety is in the assets; the catalyst is in the spill vote.",
+  "apexCases": {
+    "base": { "fv": "$1.60", "t": "Cans compounds, Glass stabilises at a lower base; the discount to book narrows slowly as the Saverglass drag annualises." },
+    "bull": { "fv": "$2.10", "t": "Activist forces a Glass separation/sale; Cans re-rated standalone; Saverglass hits its €30m EBIT-improvement target by FY30." },
+    "bear": { "fv": "$1.00", "t": "Further Glass impairment; premium spirits stay depressed; dividend cut; value-trap de-rate below book." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "$2.10", "pct": "+54%", "driver": "Activist forces a Glass separation; Cans re-rated standalone; Saverglass €30m EBIT target" },
+    { "case": "Base", "fv": "$1.60", "pct": "+17%", "driver": "Cans compounds, Glass stabilises lower, discount to book narrows slowly" },
+    { "case": "Bear", "fv": "$1.00", "pct": "−27%", "driver": "Further Glass impairment, premium spirits depressed, dividend cut, de-rate below book" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 4, "max": 5, "note": "Coherent, anchored to real balance-sheet numbers — NTA $1.07 and book $1.58 give the bear a genuine floor, Cans standalone underpins the base. Lower dispersion than a story stock." },
+    { "m": "M2 · P(+30%) — Q1", "score": 4, "max": 6, "note": "Moderate. +30% ≈ $1.77, above base FV but below bull — needs an asset re-rate plus the catalyst (spill/separation or Glass stabilising). Live and dated, but below-WACC returns + shrinking EBIT keep base-rate humility in." },
+    { "m": "M3 · −20% test — Q2", "score": 4, "max": 6, "note": "Fair, leaning Gift. At ~$1.09 → ≈NTA ($1.07), ~0.69× book, ~9.6× PE — Cans cheaply with Glass free. A gift if sentiment; a warning if another Glass write-down or a dividend cut. The asset floor makes this a better −20% than most." },
+    { "m": "M4 · Payoff ratio", "score": 3, "max": 5, "note": "≈2.0:1 (+54% : −27%). Probability-weighted leans mildly positive because the asset floor caps the downside — but the fat upside rides on governance change (Glass separation), so contingent, not banked." },
+    { "m": "M5 · Margin of safety / trap", "score": 2, "max": 3, "note": "Real asset MoS — 0.88× book, ≈NTA, 6.5% yield. Trap check: cheapness partly justified by Glass deterioration, but SOTP says Cans alone is worth most of the EV, so not a pure trap. One live caution (Glass)." }
+  ],
+  "asymFlags": [
+    "Asymmetry Adequate — asset floor (NTA $1.07), but the re-rate is catalyst-dependent (activist + Glass fix)",
+    "Margin of safety in the assets, optionality in the catalyst — neither Build- nor Fragile-to-Weakness"
+  ],
+  "asymEV": "Payoff ~2.0:1 leaning mildly positive because the asset floor caps the downside — but the fat upside rides on governance change (a Glass separation) that isn't in the shareholder's gift. Margin of safety in the assets, optionality in the catalyst.",
+  "ladder": [
+    { "rung": "Now", "price": "$1.365", "val": "~12× · 0.88× book", "vs": "~41% below", "label": "Entry — value + catalyst", "tone": "ctx", "note": "Asset-backed and activist-live, but earnings shrinking — size as a value/special-sit sleeve, not a core compounder." },
+    { "rung": "−10%", "price": "$1.23", "val": "~11× · ~1.15× NTA", "vs": "~47% below", "label": "Accumulation — thesis-intact", "tone": "ctx", "note": "Approaching NTA. Add on spill/separation progress or evidence Glass has based — not on another write-down." },
+    { "rung": "−20%", "price": "$1.09", "val": "~9.6× · ≈NTA", "vs": "~53% below", "label": "Deep-Value / Reassess", "tone": "ctx", "note": "At tangible book you get Glass free — a gift if sentiment, Reassess if impairment or a dividend cut." }
+  ],
+  "ladderNote": "No rung coincides with a rising 200-week line — the line is falling — so there's no Munger-patience technical-support confluence. What stands in for it is the asset floor: at the −20% rung you're buying at tangible book, the structural support a falling chart can't give.",
+  "synthesis": "A genuinely good business (Cans — an ANZ aluminium-can duopoly, +7% EBIT, a third line coming) shackled to a value-destroying one (Saverglass — premium glass, structurally weak), trading below book with two sophisticated value buyers and an activist circling the AGM. A textbook special-situation — but v3 scores it Watchlist 55: the group is shrinking (FY27 EBIT guided down), Returns on Capital FAILs (ROIC ~7% < WACC) and Management FAILs (the ~A$2.16bn Saverglass 'black mark', a €450m impairment that cut goodwill $766m → $19m). APEX 22 and Asymmetry 17 are context only on a sub-65 CORE. The payoff is ~2.0:1 with a real asset floor (NTA $1.07, book $1.58), but the fat upside rides on governance change — a Glass separation that isn't in the shareholder's gift. Own it as a deliberate value sleeve sized for the Path-1 knockout (Saverglass structurally impaired), not as a compounder and not on the chart. The decisive unknown: did the 14 Oct AGM deliver a second strike and did the spill carry?",
+  "verify": [
+    { "s": "watch", "t": "The 14 Oct 2026 AGM outcome — did the rem report take a second strike (≥25% against) and did the board-spill resolution carry? Swings the whole thesis and the +30% probability. (FY25 first strike confirmed: 51.62% for ≈ 48% against.)" },
+    { "s": "watch", "t": "A proper Cans-vs-Glass sum-of-parts — Cans on an EBIT/EV multiple vs listed can peers, Saverglass on a distressed multiple / recovery DCF — to pressure-test the $1.60 base and $2.10 bull." },
+    { "s": "watch", "t": "Exact 200-week MA value (eyeballed ~$2.30 off the plotted line, MED) — pull ≥200 weekly closes or a published figure." },
+    { "s": "watch", "t": "FY27 Glass/Saverglass EBIT guidance + the path to the €30m improvement by FY30 — how much is cost-out vs a demand recovery that may not come." },
+    { "s": "watch", "t": "Dividend sustainability — FY27 payout intent given 79% payout, unfranked, and group EBIT guided lower; and whether the buyback continues." },
+    { "s": "watch", "t": "Allan Gray's (23.27%) and Sandon's stated intentions — is the anchor holder supporting the board or the activist? Determines whether a spill/separation is achievable." },
+    { "s": "verified", "t": "FY26: underlying ROE 7.36%, NPAT margin 6.39%, net debt $481m (1.2× EBITDA), current ratio 1.92, FCF ~+$96m (98.3% cash realisation), €449.7m/$742.8m Saverglass impairment (goodwill $766m → $19m), 6.5% yield unfranked (Market Index FY26 / AGM pack)." }
+  ],
+  "category": "Packaging value / special-situation · activist catalyst",
+  "coreSub": [
+    "Watchlist 55 — no gates",
+    "good Cans + broken Glass",
+    "cheap, ≈NTA, activist-live"
+  ],
+  "apexSub": [
+    "Adequate 22 — context only",
+    "capital allocation 2/5",
+    "activist is the swing"
+  ],
+  "asymSub": [
+    "Adequate 17 — asset floor",
+    "payoff ~2.0:1, base +17%",
+    "re-rate catalyst-dependent"
+  ],
+  "mungerSub": [
+    "2 PASS · 2 PARTIAL · 2 FAIL",
+    "Returns + Management FAIL",
+    "Cans passes, group dragged"
+  ]
 }
