@@ -35,11 +35,130 @@
   "q2": "TRAP — a further fall prices in refi/dilution, not a sentiment wobble.",
   "knockout": "A $220M preferred compounding at 13%+ sits ahead of a $30M common and can zero it regardless of ops.",
   "payoff": "~3:1",
-  "fv": "~$1.50",
+  "fv": "~$1.50 (bull ~$3.50 / bear ~$0.10)",
   "one": "A good business as a levered stub under a compounding senior claim it doesn't control.",
   "ref": 0.95,
-  "fvspine": null,
+  "fvspine": { "bear": 0.10, "base": 1.50, "bull": 3.50 },
   "ts": 20261210,
   "entry": "caution",
-  "entryPrice": "— (trap)"
+  "entryPrice": "trap — don't average down",
+  "conviction": "SCREENED OUT",
+  "flags": [
+    { "t": "Screened Out — G1 solvency gate breached (levered stub)", "c": "neutral" },
+    { "t": "Fragile-to-Weakness — −20% reads TRAP, don't average down", "c": "neutral" },
+    { "t": "Governance conflict — sponsor controls the preferred + board seats", "c": "neutral" }
+  ],
+  "coreNote": "G1 gate breached · Screened Out (40)",
+  "apexNote": "Weak — context only",
+  "asymNote": "Weak — Fragile-to-Weakness / TRAP",
+  "munger": {
+    "pass": 0,
+    "partial": 4,
+    "fail": 2,
+    "note": "Returns on Capital and Financial Fortress FAIL — ~2.4% ROIC vs 10–12% WACC, negative equity, 0.5× EBIT interest cover, a $220M accreting preferred. The restaurants (Benihana 18.7% margins) are genuinely good; the security is the problem."
+  },
+  "mktCap": "$30.3M (EV ~$600M: ~$339M debt + $220M+ preferred)",
+  "netDebt": "net debt ~$339M (5.4× unadj. EBITDA) + $220M preferred compounding at 13%+ (→8.9×); negative equity −$118M, $4M cash; G1 breached",
+  "circle": "business IN · security at EDGE",
+  "tech": {
+    "price": "$0.95",
+    "wma": "~$3.85",
+    "band": "plotted line · MED",
+    "position": "−75% below",
+    "slope": "Steeply falling",
+    "method": "Read off the plotted ma(200) line (T1 #2)",
+    "conf": "MED",
+    "t2": "Price ~75% below a steeply falling 200WMA (the line has declined from ~$7.5 toward ~$3.85). This is not 'support' — price far below a falling line is a textbook downtrend / value-trap-in-the-making, not a quality name on a dip.",
+    "t3": "Corroborates the caution, not the cheapness. The market's 200-week verdict agrees with the fundamental read: the equity has been de-rating relentlessly as the preferred overhang and refi cliff come into view. No divergence to exploit — chart and structure point the same way (down).",
+    "vendor": "200WMA ~$3.85 read off the plotted ma(200) line (MED) — [to verify] with ≥200 weekly closes (the legend's 7.14 is a cursor reading at early-2024, not the terminal value). 52-wk range $0.92–$2.65; ~75% below the line."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 8, "read": "Benihana = real Branding power (widening via Express licensing); STK moderate; Grill brands eroding (being converted); one–two clear powers, mixed direction", "ev": "Benihana = real Branding power (widening via Express licensing); STK moderate; Grill brands eroding (being converted). One–two clear powers, mixed direction. Munger box: Durable moat → PARTIAL." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 2, "read": "NOPAT ~$18M on ~$762M invested capital ≈ ~2.4% ROIC << 10–12% WACC; stores earn fine, the price paid for Benihana destroys enterprise returns", "ev": "NOPAT ~$18M on ~$762M invested capital ≈ ~2.4% ROIC << 10–12% WACC. Stores earn fine; the price paid for Benihana (goodwill+intangibles $285M) destroys enterprise returns. Munger box: Returns on capital → FAIL." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 6, "read": "Cost of sales 21.1%→19.5%; restaurant op. margin 16.4% (+160bps); but comps ~flat (+0.5% 9m, −0.4% Q3) = thin pricing/traffic power", "ev": "Cost of sales 21.1%→19.5%; restaurant op. margin 16.4% (+160bps). But comps ~flat (+0.5% 9m, −0.4% Q3) = thin pricing/traffic power." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 2, "read": "Net debt ~$339M (5.4× unadj. EBITDA) + $220M accreting preferred (→8.9×); EBIT ~$19M vs interest ~$39M = 0.5× cover; negative equity −$118M, $4M cash — G1 BREACHED", "ev": "Net debt ~$339M (5.4× unadj. EBITDA) + $220M accreting preferred (→8.9×). EBIT ~$19M vs interest ~$39M = 0.5× cover. Negative equity (−$118M), $4M cash. Only the no-covenant facility prevents imminent default. G1 breached → caps tier at Watchlist. Munger box: Financial fortress (pt 1) → FAIL." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 5, "read": "Operating cash is real (CFO 9m $41.8M) — not a burn gate; but the EBITDA→NPAT→common gap is enormous (Adj EBITDA ~$100M → net loss to common −$45M)", "ev": "Operating cash is real (CFO 9m $41.8M) — not a burn gate. But the EBITDA→NPAT→common gap is enormous: Adj EBITDA ~$100M → net loss to common −$45M. Adj-EBITDA-dependence flagged loudly. Munger box: Financial fortress (pt 2) → FAIL · Gate G2 not tripped." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 5, "read": "Headline growth was acquired (Benihana); organic comps flat; not a melting ice cube (margins improving) but not organic compounding; Express licensing unproven", "ev": "Headline growth was acquired (Benihana); organic comps flat. Not a melting ice cube (margins improving), but not organic compounding. Express licensing = unproven optionality. Munger box: Runway (pt 1) → PARTIAL." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 5, "read": "Attractive incrementals (conversions ~$1.0–1.5M, ~1-yr payback; Express low build-out) + asset-light pivot — but the balance sheet constrains funding ($4M cash)", "ev": "Attractive incrementals (conversions ~$1.0–1.5M, ~1-yr payback; Express low build-out) + a right-minded asset-light pivot — but the balance sheet constrains funding ($4M cash, must self-fund). Munger box: Runway (pt 2) → PARTIAL." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 4, "read": "Enterprise ~5.9× Adj EBITDA (modestly cheap on EV) — but that cheapness IS the leverage/preferred the EV already captures; common = levered stub; base FV ~$1.50 (range $0.80–$2.50)", "ev": "Enterprise ~5.9× Adj EBITDA (modestly cheap on EV) — but that cheapness is the leverage/preferred the EV already captures. Common = levered stub; base FV ~$1.50 (range $0.80–$2.50). Reused by Part 3." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 2, "read": "Restaurants: low barriers, labor/food-cost & tariff/immigration pressure, discretionary cyclicality; durable demand, tough structure", "ev": "Restaurants: low barriers, labor/food-cost & tariff/immigration pressure (their own risk factors), discretionary cyclicality. Durable demand, tough structure." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 1, "read": "Multiple single points of failure: leverage, refi wall '28–'29, negative equity, floating-rate debt, brand concentration (Benihana 58% rev / 67% profit), key-person", "ev": "Multiple single points of failure: leverage, refi wall '28–'29, negative equity, floating-rate debt, brand concentration (Benihana 58% rev / 67% profit), key-person. Knockout flagged — see the Invert." }
+  ],
+  "coreGates": "Gate: G1 solvency BREACHED — net debt ~$339M + a $220M accreting preferred, EBIT ~$19M vs interest ~$39M (0.5× cover), negative equity −$118M, $4M cash; only the no-covenant facility prevents imminent default. G1 caps the tier at Watchlist; the raw score (40) independently screens it out. G2 not tripped (CFO is real, $41.8M 9m), but the Adj-EBITDA→common gap is enormous ($100M Adj EBITDA → −$45M to common).",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PARTIAL", "where": "Intake", "why": "Restaurants = simple. The security (a subordinated stub under a compounding preferred) is not simple — the edge of competence." },
+    { "box": "Durable moat", "v": "PARTIAL", "where": "CORE #1", "why": "Benihana brand is genuinely durable; portfolio diluted by weaker Grill concepts being converted." },
+    { "box": "Returns on capital", "v": "FAIL", "where": "CORE #2", "why": "~2.4% ROIC vs 10–12% WACC. Store-level returns are fine; enterprise returns are value-destructive after the acquisition price." },
+    { "box": "Management", "v": "PARTIAL", "where": "APEX B", "why": "Able operator; but financed growth with a punishing preferred that advantages the sponsor over public common." },
+    { "box": "Financial fortress", "v": "FAIL", "where": "CORE #4+#5", "why": "Negative equity, 0.5× EBIT interest cover, $4M cash, $220M accreting preferred. The opposite of a fortress." },
+    { "box": "Runway", "v": "PARTIAL", "where": "CORE #6+#7", "why": "Real asset-light optionality (Express licensing) and good unit economics — but funding-constrained." }
+  ],
+  "invert": [
+    { "t": "The preferred compounds the common to zero (knockout)", "b": "The $220M Series A preferred accretes at 13%+ (rising at specified intervals), reaching a $247.4M redemption value in 2027 and higher thereafter, entirely ahead of the $30M common. ~$35–40M of enterprise value transfers from common to preferred every year. If EV doesn't grow faster than preferred-accretion + debt, the equity is squeezed toward zero even with healthy restaurants. Structural, not operational — the dominant risk." },
+    { "t": "The 2028–29 refinancing / redemption cliff at a bad moment", "b": "Revolver matures Nov-2028, term loan Apr-2029; preferred holders can force redemption after May-2029 (~$247M+). With $4M cash, sub-1× EBIT interest cover and 10.3% debt, a refi in a tight credit market could force a heavily dilutive equity raise (wiping out common) or a restructuring. The controlling preferred holder (Hill Path) also holds board seats — restructuring terms need not favor public common." },
+    { "t": "A consumer-discretionary recession meets the leverage", "b": "Upscale 'vibe dining' (STK) and experiential Benihana are discretionary. Comps −5% to −10% could take Adj EBITDA from ~$100M to ~$70–75M — which pushes EV below the debt+preferred stack at any reasonable multiple, i.e. common worthless. Leverage converts a normal cyclical dip into equity annihilation." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 3, "max": 18, "read": "BCG: mature end-market × sub-scale relative share = Dog (provisional), with a Question-Mark sleeve for Benihana Express. The Dog bar rewards deep-value only when backed by discount-to-tangible-value + capital returned + a fortress balance sheet. STKS has the opposite: negative tangible value (−$173M), no capital returns (buybacks halted, preferred consumes cash), no fortress. Price 64% below its 52-wk high and ~75% below a falling 200WMA — distress, not a Star pullback. Entry Range Not Met (falling-knife variant)." },
+    { "p": "B · Management & Board (G4)", "score": 9, "max": 16, "read": "Capital allocation 2.5/5 — able operator (margins up, conversions accretive), but financed Benihana with expensive debt + a 13%+ accreting preferred that subordinates the common. Alignment 2/4 — founder Segal tenured, but the controlling capital (Hill Path + HPS) holds the senior preferred, aligning the deciders with the preferred, not common. Board 2.5/4 — strong bench, but two Hill Path principals represent the preferred holder (structural conflict). Delivery 2/3 — margins improving, pivot executing. G4 not tripped (an EPS restatement to include penny warrants was an immaterial denominator fix; the preferred was disclosed, arm's-length) — but the governance conflict is noted." },
+    { "p": "C · Bull / Base / Bear", "score": 2, "max": 6, "read": "Bull (~$3.50): Benihana Express licensing scales into a royalty engine, Adj EBITDA >$105M, enterprise re-rates to ~6.75×, preferred retired at/near par. Base (~$1.50): restaurants in-line, Adj EBITDA ~$95–105M, enterprise holds ~6.0–6.25×, preferred keeps accreting, common grinds. Bear (~$0.10): consumer recession, comps negative, Adj EBITDA ~$70–75M, 2028–29 refi forces dilution/restructuring, common impaired. Falsifiable but downside-skewed to a wipeout." }
+  ],
+  "apexTotalNote": "APEX 14/40 — Weak (<22). CORE < 65, so APEX cannot promote: final tier = Screened Out, with Entry Range Not Met + governance-conflict overlays. A wonderful brand at the bottom of a punishing stack is still a wonderful brand and a poor security.",
+  "apexCases": {
+    "base": { "fv": "~$1.50", "t": "Restaurants in-line, Adj EBITDA ~$95–105M, enterprise holds ~6.0–6.25×, preferred keeps accreting, common grinds as deleveraging races preferred compounding. Hinges on the multiple holding ≥6×." },
+    "bull": { "fv": "~$3.50", "t": "Benihana Express licensing scales into a real royalty engine, Adj EBITDA >$105M, enterprise re-rates to ~6.75×, preferred retired at/near par before the rate steps up." },
+    "bear": { "fv": "~$0.10", "t": "Consumer recession, comps negative, Adj EBITDA ~$70–75M, 2028–29 refi forces dilution/restructuring, common impaired." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "$3.50", "pct": "+269%", "driver": "Benihana Express licensing scales, Adj EBITDA >$105M, re-rate to ~6.75×, preferred retired" },
+    { "case": "Base", "fv": "$1.50", "pct": "+58%", "driver": "Restaurants in-line, Adj EBITDA ~$95–105M, enterprise holds ~6.0–6.25×, common grinds" },
+    { "case": "Bear", "fv": "$0.10", "pct": "−89%", "driver": "Consumer recession, Adj EBITDA ~$70–75M, 2028–29 refi forces dilution/restructuring" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 3, "max": 5, "note": "Base/bull/bear defined with real numbers, but the anchor (EV/EBITDA − debt − preferred) is exquisitely sensitive — a near-circular read given the leverage." },
+    { "m": "M2 · P(+30%) — Q1", "score": 4, "max": 6, "note": "MODERATE. Base FV already implies +58%; a ~2% enterprise re-rate or small EBITDA beat moves the stub +30% (leverage). Live catalysts, offset by the downtrend + micro-cap base rates." },
+    { "m": "M3 · −20% test — Q2", "score": 1, "max": 6, "note": "TRAP. At $0.76 → still ~5.8× Adj EBITDA. Already a relentless downtrend near all-time lows; a further drop prices in refi / dilution / preferred risk — the market learning, not a sentiment wobble. Do not average down." },
+    { "m": "M4 · Payoff ratio", "score": 3, "max": 5, "note": "Magnitude ~3:1 (bull +269% : bear −89%). But it rides on an option-like, low-probability bull against a real zero. EV roughly neutral-to-slightly-positive — lottery-ticket shaped, not margin-of-safety." },
+    { "m": "M5 · Margin of safety / trap", "score": 0, "max": 3, "note": "Conservative FV (tangible −$173M; normalized owner earnings to common negative) ⇒ no margin of safety in the common. Cheapness is justified by structural subordination. Trap-flagged." }
+  ],
+  "asymFlags": [
+    "Fragile-to-Weakness — M3 = TRAP; a lower price is a warning (refi/dilution), not a gift — do not average down",
+    "Asymmetry Caution / Entry Range Not Met — cheap on EV but a structurally poor claim; the optionality is lottery-shaped"
+  ],
+  "asymEV": "Magnitude ~3:1 (bull +269% : bear −89%), but it rides on an option-like, low-probability bull against a real zero (tangible value −$173M, no MoS in the common). EV is roughly neutral-to-slightly-positive — a lottery ticket, not a margin of safety. The cheapness on EV is justified by structural subordination.",
+  "ladder": [
+    { "rung": "Now", "price": "$0.95", "val": "~5.9× Adj EBITDA; stub behind ~$559M debt+pref", "vs": "−75% · falling", "label": "Entry Range Not Met", "tone": "ctx", "note": "Falling knife; preferred compounding." },
+    { "rung": "−10%", "price": "$0.85", "val": "~5.8× Adj EBITDA", "vs": "−78% · falling", "label": "Watch", "tone": "ctx", "note": "Lower price ≠ safer — same subordination." },
+    { "rung": "−20%", "price": "$0.76", "val": "~5.8× Adj EBITDA", "vs": "−80% · falling", "label": "Reassess", "tone": "ctx", "note": "Likely a warning (refi/dilution), not a gift." }
+  ],
+  "ladderNote": "There is no Munger-patience sweet spot here: the lower rungs do not coincide with a rising 200WMA (the line is steeply falling). The confluence of fundamental value + long-term technical support that would make patience pay simply does not exist — a lower price is the same subordinated claim at a worse moment, not a cheaper quality name.",
+  "synthesis": "A genuinely good restaurant business (Benihana ~18.7% restaurant-EBITDA margins, STK 17.6%, 155 venues) wearing a predatory capital structure — the common is a thin, deeply-subordinated levered equity stub, not the business. Above the ~$30M common sit ~$339M of 10.3% floating-rate debt and a $220M Series A preferred compounding at 13%+ (accreting toward a $247.4M 2027 redemption). On the company's Adjusted EBITDA the enterprise looks cheap at ~5.9×; on cash-realistic earnings the common rounds toward zero — EBIT (~$19M) doesn't cover cash interest (~$39M), equity is negative (−$118M), cash is $4M, and a 2028–29 refi/redemption cliff looms. CORE 40 — Screened Out, with the G1 solvency gate breached; Munger boxes 0 PASS / 4 PARTIAL / 2 FAIL (Returns + Fortress FAIL); APEX 14 Weak; Asymmetry 11 Weak (TRAP on the −20% test, no MoS). The Munger value-trap par excellence: cheap on EV, but the cheapness IS the structural subordination. ~$35–40M of enterprise value transfers from common to preferred every year — the equity can be squeezed to zero even if the restaurants perform fine. The Benihana Express licensing optionality is real but lottery-shaped, not a floor. A good business as a levered stub under a compounding senior claim it doesn't control.",
+  "verify": [
+    { "s": "watch", "t": "FY2026 actual Adjusted EBITDA (and Q4) + any updated / FY27 guidance — the $95–105M guide is from Aug-26; 9-mo Adj EBITDA is only $60.4M, implying a very back-loaded ~$35–45M Q4. Everything in the valuation and Part 3 pivots on this." },
+    { "s": "watch", "t": "Exact Series A preferred terms — the dividend step-up schedule beyond 13%, the full accretion trajectory past the $247.4M 2027 figure, and the precise redemption triggers. Drives the knockout risk and the carrying-vs-redemption FV fork." },
+    { "s": "watch", "t": "Precise 200WMA (≥200 weekly closes); current peer EV/EBITDA comp set (BLMN, EAT, CAKE, DIN, PLAY) to firm CORE #8; latest liquidity & covenant confirmation (revolver availability, that the facility still carries no financial covenants)." },
+    { "s": "watch", "t": "Insider / founder ownership (Segal's stake) + recent transactions; the reason for the −8.8% move on 9-Dec (likely micro-cap illiquidity / tax-loss selling — confirm no adverse disclosure)." },
+    { "s": "verified", "t": "Q3-FY26: 155 venues; restaurant op. margin 16.4% (+160bps), Benihana 18.7% / STK 17.6% / Grill 4.5%; net debt ~$339M (5.4× unadj. EBITDA) + $220M preferred (13%+, →$247.4M 2027 redemption); EBIT ~$19M vs interest ~$39M; negative equity −$118M, $4M cash; net loss to common −$45M, EPS −$1.33 (9m) (Q3-FY26 10-Q)." }
+  ],
+  "category": "Restaurants (Benihana/STK) · levered equity stub",
+  "coreSub": [
+    "Screened Out 40 — G1 breached",
+    "EBIT ~$19M < interest ~$39M",
+    "common = levered stub"
+  ],
+  "apexSub": [
+    "Weak 14 — context only",
+    "sponsor controls the preferred",
+    "Entry Range Not Met (falling knife)"
+  ],
+  "asymSub": [
+    "Weak 11 — Fragile-to-Weakness",
+    "−20% reads TRAP",
+    "~3:1 but lottery vs a real zero"
+  ],
+  "mungerSub": [
+    "0 PASS · 4 PARTIAL · 2 FAIL",
+    "Returns + Fortress FAIL",
+    "good business, poor security"
+  ]
 }

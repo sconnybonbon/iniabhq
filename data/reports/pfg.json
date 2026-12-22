@@ -3,41 +3,163 @@
   "tk": "ASX:PFG",
   "name": "Prime Financial Group",
   "sector": "Financials · Advice",
-  "date": "2026",
-  "price": "—",
+  "date": "Dec 2026",
+  "price": "0.17",
   "cur": "AUD",
   "status": "final",
   "tier": "Screened Out",
   "tc": "out",
-  "core": 47,
-  "apex": 21,
-  "asym": 10,
-  "wma": null,
-  "slope": null,
-  "conf": "N/A",
-  "thesis": "An advice/accounting/funds roll-up (where I'm an account manager). Screened Out — a cheap value/income trap, not a compounder. FY26 revenue +22% but NPAT −15% / EPS −20%.",
+  "core": 40,
+  "apex": 16,
+  "asym": 6,
+  "wma": -23,
+  "slope": "flat",
+  "conf": "LOW",
+  "thesis": "An advice/accounting/SMSF roll-up (where I'm an account manager). Screened Out — a cheap value/income trap, not a compounder. FY26 revenue +22% but NPAT −15% / EPS −20%.",
   "whyCore": [
-    "Only 28% of underlying EBITDA reaches NPAT.",
-    "Dividend ~98% of operating cash on negative tangible equity.",
-    "G2 earnings-quality gate breached — caps the tier."
+    "Only 28% of underlying EBITDA reaches NPAT; ~8% reaches owner FCF.",
+    "Dividend ~3.8× owner FCF ($4.2M vs ~$1.1M), funded by $4.3M of new borrowings.",
+    "Negative tangible equity; a live Dec-2026 goodwill-impairment trigger (mkt cap ~25% below book)."
   ],
   "whyApex": [
-    "APEX 21/40 context only — cannot lift a screened-out name.",
-    "Roll-up accounting obscures the economics."
+    "APEX 16/40 Weak — context only, cannot lift a screened-out name.",
+    "Strongest card: owner-operator alignment (Madder ~14%, 25-yr founder).",
+    "But capital allocation ≈ WACC and MD = Chairman (weak independence)."
   ],
   "whyAsym": [
-    "ASYM 10/25 Weak.",
-    "−20% reads TRAP / Fragile-to-Weakness — do not average down."
+    "Spine $0.10/$0.16/$0.24; base ≈ spot, no base-case upside.",
+    "−20% reads TRAP / Fragile-to-Weakness — a fall prices impairment/cut, not sentiment.",
+    "Payoff ~1:1 but the bear leg is the more probable — EV negative-to-flat."
   ],
-  "q1": "Low.",
-  "q2": "TRAP — a fall is the market learning something.",
-  "knockout": "Dividend cut.",
-  "payoff": "—",
-  "fv": "—",
+  "q1": "Low — no catalyst; needs the operating leverage FY26 just disproved (rev +22%, NPAT −15%).",
+  "q2": "TRAP / WARNING — a fall from here is a goodwill write-down or dividend cut, not a sentiment dip.",
+  "knockout": "Goodwill impairment — mkt cap ($46M) ~25% below book ($61.2M), a live Dec-2026 test; a write-down craters already-negative tangible equity → covenant & dividend cascade.",
+  "payoff": "~1:1",
+  "fv": "~$0.16 (bull $0.24 / bear $0.10)",
   "one": "Revenue growth masking a dividend funded on borrowed time.",
-  "ref": null,
-  "fvspine": null,
-  "ts": 20260915,
+  "ref": 0.17,
+  "fvspine": { "bear": 0.10, "base": 0.16, "bull": 0.24 },
+  "ts": 20261203,
   "entry": "caution",
-  "entryPrice": "— (trap)"
+  "entryPrice": "trap — don't average down",
+  "conviction": "SCREENED OUT",
+  "flags": [
+    { "t": "Screened Out — cheap-looking income/value trap", "c": "neutral" },
+    { "t": "Knockout live — Dec-2026 goodwill impairment test (mkt cap ~25% below book)", "c": "neutral" },
+    { "t": "Fragile-to-Weakness — −20% reads TRAP, don't average down", "c": "neutral" }
+  ],
+  "coreNote": "Screened Out (40) · G2 soft, not fired",
+  "apexNote": "Weak — context only",
+  "asymNote": "Weak — Fragile-to-Weakness / TRAP",
+  "munger": {
+    "pass": 1,
+    "partial": 3,
+    "fail": 2,
+    "note": "Returns on Capital and Financial Fortress FAIL — ROIC ≈ or below WACC (the roll-up barely covers its cost of capital) and negative tangible equity with a debt-funded dividend. Owner-operator alignment (Madder ~14%, 25-yr founder) is the one real strength, but it sits in APEX and can't offset the economics."
+  },
+  "mktCap": "$45.98M",
+  "netDebt": "net debt ~$20.6M ex-lease (1.5× underlying EBITDA, ~3.8× cover); negative tangible equity −$7.1M, $1.0M cash; dividend funded by rising debt",
+  "circle": "IN (edge + endowment bias — principal is PFG's account manager)",
+  "tech": {
+    "price": "$0.17",
+    "wma": "~$0.22",
+    "band": "estimate · LOW",
+    "position": "~23% below",
+    "slope": "Flat / rolling over",
+    "method": "Eyeballed off the chart image; no line plotted (T1 #3)",
+    "conf": "LOW",
+    "t2": "Price well below a flat 200WMA — the dangerous quadrant, not the opportunity one. The line has gone sideways between ~$0.20–0.26 since 2022: the market has already decided PFG doesn't compound. A cheap chart under a flat-to-falling line is a business whose price has created no trending value in ~5 years and is now breaking lower.",
+    "t3": "The technical read corroborates CORE #8. Price breaking below a flat long-term average lines up with falling NPAT/EPS, a debt-funded dividend and a live impairment trigger. No divergence to exploit and no rising-support confluence — the Munger-patience sweet spot does not exist here.",
+    "vendor": "200WMA ~$0.22 eyeballed off the chart image, no line plotted (LOW) — [to verify] with ≥200 weekly closes. Flat between ~$0.20–0.26 since 2022. Near the 52-wk low ($0.16–0.275); 1-yr return −26%."
+  },
+  "coreComponents": [
+    { "n": 1, "name": "Competitive Power — 7 Powers", "max": 15, "score": 7, "read": "Modest switching costs (85% recurring, client inertia) + a minor Stock Doctor brand; sub-scale in a fragmented, commoditising market; ~stable — one clear-ish power, modest", "ev": "Modest switching costs (85% recurring, client inertia) + a minor Stock Doctor brand; but sub-scale in a fragmented, commoditising market. Direction ~stable. One clear-ish power, modest. Munger box: Durable moat → PARTIAL." },
+    { "n": 2, "name": "Returns on Capital — ROIC vs WACC", "max": 12, "score": 4, "read": "ROIC ~7.5–9% vs WACC ~10–11% → at or just below WACC; ~$80M+ of capital (mostly goodwill) for ~$6–7M NOPAT — the roll-up barely covers its cost of capital", "ev": "ROIC ~7.5–9% vs WACC ~10–11% → at or just below WACC. ~$80M+ of capital (mostly goodwill) for ~$6–7M NOPAT. The roll-up barely covers its cost of capital. Munger box: Returns on capital → FAIL." },
+    { "n": 3, "name": "Profitability & Pricing Power", "max": 10, "score": 5, "read": "Underlying EBITDA margin 24% (stable) but net margin thin 6.5%; labour % worsened to 57%; limited pricing power — stable, not expanding", "ev": "Underlying EBITDA margin 24% (stable) but net margin thin 6.5%; labour % worsened to 57%. Limited pricing power in professional services. Stable, not expanding." },
+    { "n": 4, "name": "Balance Sheet & Solvency — GATE", "max": 12, "score": 5, "read": "Leverage moderate (1.5× ND/EBITDA, ~3.8× cover) — no G1 breach; but balance-sheet quality is poor: negative tangible equity, $1.0M cash, debt rising to fund the dividend", "ev": "Leverage moderate (1.5× ND/EBITDA, ~3.8× cover) — no G1 breach. But balance-sheet quality is poor: negative tangible equity, $1.0M cash, debt rising to fund the dividend, impairment-driven fragility. Munger box: Financial fortress (pt 1) → FAIL · Gate G1 clear." },
+    { "n": 5, "name": "Cash Generation & Earnings Quality — GATE", "max": 12, "score": 3, "read": "Wide EBITDA→NPAT→FCF gap; OCF flattered by a $1.8M one-off; underlying OCF/NI ~0.55; owner FCF a fraction of the dividend — borderline G2 (soft, not fired)", "ev": "Wide EBITDA→NPAT→FCF gap; OCF flattered by a $1.8M one-off; underlying OCF/NI ~0.55; owner FCF a fraction of the dividend. Borderline G2 (soft, not fired) — routed to the Invert (the dividend knockout). Munger box: Financial fortress (pt 2) → FAIL · Gate G2 soft." },
+    { "n": 6, "name": "Growth — Quality & Durability", "max": 10, "score": 4, "read": "Revenue +22% but largely acquired (Lincoln); NPAT −15%, EPS −20% — growth not reaching shareholders; recurring-revenue durability improving (85%)", "ev": "Revenue +22% but largely acquired (Lincoln); NPAT −15%, EPS −20% — growth not reaching shareholders. Offsetting: recurring-revenue durability improving (85%). Munger box: Runway (pt 1) → PARTIAL." },
+    { "n": 7, "name": "Reinvestment Runway & Unit Economics", "max": 8, "score": 3, "read": "Runway exists (fragmented market, $100M target, acqui-hire) but low incremental returns (ROIC≈WACC) and simultaneously returns capital via a debt-funded dividend", "ev": "Runway exists (fragmented market, $100M target, acqui-hire) but low incremental returns (ROIC≈WACC) and simultaneously returns capital via a debt-funded dividend. Munger box: Runway (pt 2) → PARTIAL." },
+    { "n": 8, "name": "Valuation vs Expectations", "max": 12, "score": 5, "read": "Cheap on paper — 11x PE, ~5x EV/EBITDA, 0.75x book, 10% yield — but a probable value/income trap: falling EPS, dividend at risk, impairment overhang; base FV ~$0.15–0.17 ≈ spot", "ev": "Cheap on paper — 11x PE, ~5x EV/EBITDA, 0.75x book, 10% yield — but a probable value/income trap: falling EPS, dividend at risk, impairment overhang. Base FV ~$0.15–0.17 ≈ spot. Reused by Part 3." },
+    { "n": 9, "name": "Industry Structure & Demand", "max": 5, "score": 3, "read": "Demand durable/growing (advice gap, SMSF, wealth transfer) but structure fragmented, competitive, regulation-heavy — good demand, tough structure", "ev": "Demand durable/growing (advice gap, SMSF, wealth transfer) but structure fragmented, competitive, regulation-heavy. Good demand, tough structure." },
+    { "n": 10, "name": "Fragility & Downside — Bear seat", "max": 4, "score": 1, "read": "Multiple single points of failure: goodwill impairment, debt-funded dividend cut, negative tangible equity, key-person (Madder MD+Chair+14%), NCI complexity, micro-cap illiquidity", "ev": "Multiple single points of failure: goodwill impairment, debt-funded dividend cut, negative tangible equity, key-person (Madder MD+Chair+14%), NCI complexity, micro-cap illiquidity." }
+  ],
+  "coreGates": "Gates: G1 solvency not breached (1.5× ND/EBITDA, ~3.8× cover), G2 earnings-quality soft/borderline (reported OCF is positive and >NPAT, so no hard burn-gate — but underlying OCF/NI ~0.55 and owner FCF is a fraction of the dividend), G3 moat not breached. The quality weakness is routed into the Invert (the dividend knockout) rather than a mechanical cap — CORE is already below the Watchlist line (40) regardless. Down from the prior 47: same FY26 numbers, better primary source (the Appendix 4E exposed the impairment indicator, the debt-funded dividend, and the one-off-flattered OCF/revenue).",
+  "mungerBoxes": [
+    { "box": "Understandable", "v": "PASS", "where": "Intake", "why": "Simple advice-accounting-SMSF roll-up; the principal is PFG's account manager (an edge and an endowment bias). Circle: IN." },
+    { "box": "Durable moat", "v": "PARTIAL", "where": "CORE #1", "why": "Modest switching costs + Stock Doctor brand + 85% recurring, but sub-scale/fragmented." },
+    { "box": "Returns on capital", "v": "FAIL", "where": "CORE #2", "why": "ROIC ≈ or below WACC — the roll-up isn't creating clear economic value." },
+    { "box": "Management", "v": "PARTIAL", "where": "APEX B", "why": "Strong alignment (Madder ~14%, full-recourse loan shares, 25-yr founder); but weak board independence (MD = Chairman) and capital allocation ≈ WACC." },
+    { "box": "Financial fortress", "v": "FAIL", "where": "CORE #4+#5", "why": "Negative tangible equity, debt-funded dividend, $1.0M cash, a live impairment trigger." },
+    { "box": "Runway", "v": "PARTIAL", "where": "CORE #6+#7", "why": "Runway exists but low-return reinvestment; EPS falling." }
+  ],
+  "invert": [
+    { "t": "Goodwill impairment cascade (knockout, dated)", "b": "$54.2M goodwill (89% of equity) carried on management's value-in-use DCF. Market cap is ~25% below book and falling; the Dec-2026 half-year impairment test is imminent. A write-down → deeper negative tangible equity → potential Westpac covenant pressure → forced dividend cut → the income bid that holds the price collapses." },
+    { "t": "Debt-funded dividend breaks", "b": "Owner FCF ~$1.1M vs dividends ~$4.2M, the gap plugged by $4.3M of fresh borrowings while net debt climbs $14.9M→$20.6M. With only $1.0M cash, the dividend is cut (10% yield → de-rate) or debt keeps rising into the facility ceiling. Either way the equity story breaks." },
+    { "t": "Roll-up stalls at ROIC ≈ WACC", "b": "Revenue +22% delivered NPAT −15% and EPS −20%. Capital deployed at ~cost of capital doesn't compound per share. If acquisitions slow (balance sheet tapped) or organic execution disappoints as Lincoln laps, per-share erosion continues and a sub-scale consolidator re-rates toward distress." }
+  ],
+  "apexPillars": [
+    { "p": "A · Quadrant & Entry", "score": 4, "max": 18, "read": "Question Mark — high-ish end-market growth, low relative share (sub-scale micro-cap). A Question Mark scores well only when CORE evidences a credible Star path (strong/widening moat, high-return reinvestment, durable organic growth); at most one of those is strong (demand durability). Not evidenced." },
+    { "p": "B · Management & Board (G4)", "score": 10, "max": 16, "read": "Capital allocation 2/5 — serial M&A at ROIC≈WACC + a debt-funded dividend. Alignment 4/4 — Madder owns ~38.2M shares (~14%) + full-recourse loan shares, 25-yr founder (genuine owner-operator). Board independence 2/4 — Madder is both MD & Chairman, only one independent NED. Delivery 2/3 — hit revenue/integration, missed on NPAT/EPS. Say-on-pay 84.2% FOR, no strike; G4 not triggered (clean EY audit, no restatement); minor flag: related-party loans to P Madder (~$0.6M)." },
+    { "p": "C · Bull / Base / Bear", "score": 2, "max": 6, "read": "Base (~$0.16): grinds toward $100M rev via bolt-ons, conversion stays poor, dividend trimmed, range-bound. Bull (~$0.24): OneConnected cross-sell lifts organic growth + margin, conversion improves, dividend held, re-rates to ~15x — needs the operating leverage FY26 failed to show. Bear (~$0.10): Dec-26 impairment + dividend cut + covenant pressure → distress multiple. Plausible base but downside-skewed; bull depends on the one thing FY26 disproved." }
+  ],
+  "apexTotalNote": "APEX 16/40 — Weak (<22). CORE Screened Out (40) + APEX Weak: APEX cannot promote a sub-65 name, so final conviction stays Screened Out. The strongest card is owner-operator alignment; it can't offset returns that barely cover the cost of capital.",
+  "apexCases": {
+    "base": { "fv": "~$0.16", "t": "Grinds toward $100M rev via bolt-ons, conversion stays poor, dividend trimmed, range-bound. Hinges on the impairment-test outcome." },
+    "bull": { "fv": "~$0.24", "t": "OneConnected cross-sell lifts organic growth + margin, conversion improves, dividend held, re-rates to ~15x. Needs the operating leverage FY26 failed to show." },
+    "bear": { "fv": "~$0.10", "t": "Dec-26 impairment + dividend cut + covenant pressure → distress multiple." }
+  },
+  "asymSpine": [
+    { "case": "Bull", "fv": "$0.24", "pct": "+41%", "driver": "OneConnected cross-sell lifts organic growth + margin, conversion improves, dividend held, re-rate to ~15x" },
+    { "case": "Base", "fv": "$0.16", "pct": "−6%", "driver": "Grinds toward $100M rev via bolt-ons, conversion stays poor, dividend trimmed, range-bound" },
+    { "case": "Bear", "fv": "$0.10", "pct": "−41%", "driver": "Dec-26 impairment + dividend cut + covenant pressure → distress multiple" }
+  ],
+  "asymM": [
+    { "m": "M1 · Fair-value spine", "score": 3, "max": 5, "note": "Real numbers, but base FV ≈ spot and the anchor is impairment-dependent/binary." },
+    { "m": "M2 · P(+30%) — Q1", "score": 1, "max": 6, "note": "LOW. No catalyst (the AGM gave no FY27 guidance); needs conversion to improve against FY26 evidence." },
+    { "m": "M3 · −20% test — Q2", "score": 1, "max": 6, "note": "TRAP. A −20% move is the market pricing impairment/cut, not sentiment; a falling knife on a non-compounder." },
+    { "m": "M4 · Payoff ratio", "score": 1, "max": 5, "note": "Bull +41% : bear −41% ≈ 1:1, but the bear is the more probable leg → EV leans negative." },
+    { "m": "M5 · Margin of safety / trap", "score": 0, "max": 3, "note": "None. Conservative/bear FV ($0.11–0.14) sits below spot; cheapness justified by real deterioration." }
+  ],
+  "asymFlags": [
+    "Fragile-to-Weakness — M3 = TRAP; a fall is more likely a warning than an opportunity, do not average down",
+    "Asymmetry Caution — M4 ≤1; payoff from here is thin and probability-weighted negative"
+  ],
+  "asymEV": "The symmetric 41/41 payoff hides an asymmetric probability — impairment/cut is likelier than the operating-leverage bull — so expected value is negative-to-flat. The optical cheapness is a lottery ticket on the exact lever FY26 proved doesn't pull (operating leverage: rev +22%, NPAT −15%).",
+  "ladder": [
+    { "rung": "Now", "price": "$0.17", "val": "11x PE · ~5x EV/EBITDA · 10% gross yld", "vs": "~23% below", "label": "Entry Range Not Met", "tone": "ctx", "note": "Flat 200WMA, impairment overhang — no margin of safety." },
+    { "rung": "−10%", "price": "$0.153", "val": "~9.5x PE · ~11% yld", "vs": "~30% below", "label": "Watch", "tone": "ctx", "note": "Cheaper, but the trigger likely is deterioration, not sentiment." },
+    { "rung": "−20%", "price": "$0.136", "val": "~9x PE · ~12.6% yld", "vs": "~38% below", "label": "Reassess — don't average down", "tone": "ctx", "note": "A −20% here prices impairment/dividend cut; falling knife." }
+  ],
+  "ladderNote": "The 200WMA is flat/rolling, not rising — so lower rungs do not coincide with rising long-term support. There is no fundamental-value-meets-technical-support confluence here; cheaper prices more likely reflect deterioration than a gift. Do not plan to average down.",
+  "synthesis": "A sub-scale advice/accounting/SMSF roll-up (the principal is PFG's account manager — an edge and an endowment bias the committee exists to check) with negative tangible equity paying a debt-funded dividend (owner FCF ~$1.1M vs dividends ~$4.2M, the gap plugged by $4.3M of new borrowings) at ROIC ≈ WACC — optically cheap (11x PE, ~5x EV/EBITDA, 10% yield), structurally fragile, not a compounder. FY26 revenue +22% but NPAT −15% / EPS −20% — the operating leverage the bull case needs, disproved. CORE 40 — Screened Out (down from a prior 47: same numbers, better primary source); only 28% of underlying EBITDA reaches NPAT, ~8% reaches owner FCF. Munger boxes 1 PASS / 3 PARTIAL / 2 FAIL (Returns + Fortress fail); APEX 16 Weak (owner-operator alignment the one real strength); Asymmetry 6 Weak (base FV ≈ spot, −20% reads TRAP, no MoS). The knockout is live and dated: market cap ($46M) ~25% below book ($61.2M), with the Dec-2026 goodwill-impairment test imminent → write-down → covenant & dividend cascade. Revenue growth masking a dividend funded on borrowed time.",
+  "verify": [
+    { "s": "watch", "t": "200WMA (LOW confidence) — eyeballed off the chart image, no line plotted; paste ≥200 weekly closes or a published 200WMA so the gauge is precise rather than ~$0.22." },
+    { "s": "watch", "t": "Current market cap vs book (the knockout) — confirm live price & shares; the impairment case turns on exactly how far mkt cap ($46M) sits below book ($61.2M)." },
+    { "s": "watch", "t": "Organic vs acquired growth split — how much of Wealth +37% is Lincoln (acquired May-25) vs genuine organic? FY27 durability depends on this once Lincoln laps." },
+    { "s": "watch", "t": "Westpac covenant terms (leverage / interest-cover / tangible-net-worth) on the $42.6M facility — an impairment's second-order risk is a covenant trip, currently unquantified." },
+    { "s": "watch", "t": "WACC (~10–11% assumed) across CORE #8 and Part 3; and normalised owner earnings (~$3.5M sustainable NPAT, stripping the $0.75M FV gain and normalising the 39% tax rate)." },
+    { "s": "verified", "t": "FY26: revenue $60.5M (+22%, largely acquired), underlying EBITDA $13.9M, NPAT $3.9M (−15%), EPS 1.49c (−20%); recurring revenue 70%→85%; negative tangible equity −$7.1M, goodwill $54.2M (89% of equity), net debt $20.6M (1.5×), $1.0M cash; dividends ~$4.2M vs owner FCF ~$1.1M (funded by $4.3M new borrowings); mkt cap $45.98M vs book $61.2M (FY26 Appendix 4E, EY-audited / AGM 27 Nov 2026)." }
+  ],
+  "category": "Advice / accounting / SMSF roll-up · income trap",
+  "coreSub": [
+    "Screened Out 40 — down from 47",
+    "28% of EBITDA reaches NPAT",
+    "debt-funded dividend, −ve tangible equity"
+  ],
+  "apexSub": [
+    "Weak 16 — context only",
+    "owner-operator aligned (Madder ~14%)",
+    "MD = Chairman, cap-alloc ≈ WACC"
+  ],
+  "asymSub": [
+    "Weak 6 — Fragile-to-Weakness",
+    "base ≈ spot, −20% TRAP",
+    "EV negative-to-flat"
+  ],
+  "mungerSub": [
+    "1 PASS · 3 PARTIAL · 2 FAIL",
+    "Returns + Fortress FAIL",
+    "alignment the one strength"
+  ]
 }
