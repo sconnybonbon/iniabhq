@@ -13,20 +13,25 @@ const sym=cur=>cur==='USD'?'$':cur==='GBP'?'£':'A$';
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v);}catch(e){return d;}},
           set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
 let stars=new Set(LS.get('iniab_stars',[]));
-let state={f:'all',q:'',sector:'all',exch:'all',minCore:0,
-  sort:LS.get('iniab_sort',{key:'core',dir:-1}),density:LS.get('iniab_density','comfortable')};
+let state={f:'all',q:'',sector:'all',exch:'all',minCore:0,verified:false,
+  sort:LS.get('iniab_sort2',{key:'tier',dir:-1}),density:LS.get('iniab_density','comfortable')};
 
 function wmaChip(r){
   if(r.wma===null||r.wma===undefined) return '<span class="chip dimchip mono">—</span>';
-  const below=r.wma<=0, big=r.wma>15;
-  const col=below?'var(--good)':(big?'var(--bad)':'var(--mid)');
-  return `<span class="chip mono" style="color:${col};border-color:color-mix(in srgb,${col} 40%,transparent)">${below?'▼':'▲'} ${r.wma>0?'+':''}${r.wma}%</span>`;
+  const w=r.wma, screened=(r.tc==='out');
+  let col;
+  if(screened||w<-40) col='#B91C1C';            /* distress — muted crimson */
+  else if(w>=-35&&w<=-5) col='var(--good)';      /* sweet spot — emerald */
+  else if(w>5) col='#92400E';                    /* extended / above — ochre */
+  else col='var(--muted)';                       /* neutral slate */
+  const arrow=w<=0?'▼':'▲';
+  return `<span class="chip mono wchip" style="color:${col};border-color:color-mix(in srgb,${col} 32%,transparent);background:color-mix(in srgb,${col} 7%,transparent)">${arrow} ${w>0?'+':''}${w}%</span>`;
 }
 
 /* ---------- table cells ---------- */
 function scoreCell(v,max){
   if(v===null||v===undefined)return '<span class="dash mono">—</span>';
-  return `<div class="scorecell"><span class="scorenum mono">${v}<i>/${max}</i></span><span class="scorebar"><b style="width:${v/max*100}%;background:${bandColor(v,max)}"></b></span></div>`;
+  return `<div class="scorecell"><span class="scorenum mono">${v}<i>/${max}</i></span><span class="scorebar"><b style="width:${v/max*100}%;background:var(--brand-ink)"></b></span></div>`;
 }
 function refCell(r){
   if(r.ref===null||r.ref===undefined)return '<span class="dash mono">—</span>';
@@ -46,7 +51,7 @@ function fvCell(r){
   return `<div class="fvwrap"><div class="fvbar"><span class="fvmark" style="left:${pos}%"></span></div><span class="fvlab mono ${cls}">${label} ${pct}</span></div>`;
 }
 function shortDate(r){return r.date?r.date.replace(' · DRAFT',''):'—';}
-function entryCell(r){const e=entryMeta[r.entry];if(!e)return '<span class="dash mono">—</span>';const wait=r.entryPrice?`<div class="entrywait mono">${esc(r.entryPrice)}</div>`:'';return `<div class="entrywrap"><span class="entrypill ${e.c}" title="${esc(e.note)}">${e.t}</span>${wait}</div>`;}
+function entryCell(r){const e=entryMeta[r.entry];if(!e)return '<span class="dash mono">—</span>';const wait=r.entryPrice?`<div class="entrywait mono" title="${esc(r.entryPrice)}">${esc(r.entryPrice)}</div>`:'';return `<div class="entrywrap"><span class="entrypill ${e.c}" title="${esc(e.note)}">${e.t}</span>${wait}</div>`;}
 
 /* ---------- filters / sort ---------- */
 const FILTERS={all:r=>true,hi:r=>r.tc==='hi'||r.tc==='high',below:r=>r.wma!==null&&r.wma<0,
@@ -56,7 +61,7 @@ const COLS=[{k:'name',label:'Company',a:'l'},{k:'tier',label:'Verdict',a:'l'},
   {k:'ref',label:'Ref',a:'r'},{k:'fv',label:'FV position',a:'l'},{k:'wma',label:'vs 200WMA',a:'r'},{k:'entry',label:'Entry',a:'l'},{k:'ts',label:'Date',a:'r'}];
 function sortVal(r,k){
   if(k==='name')return r.name.toLowerCase();
-  if(k==='tier')return tierRank[r.tc];
+  if(k==='tier')return (tierRank[r.tc]||0)*1000+(r.core||0);
   if(k==='fv')return (r.fvspine&&r.fvspine.base!=null&&r.ref!=null)?(r.fvspine.base-r.ref)/r.ref:null;
   if(k==='entry')return r.entry?entryRank[r.entry]:null;
   if(k==='ref')return r.ref; if(k==='wma')return r.wma; if(k==='ts')return r.ts;
@@ -76,28 +81,34 @@ function sortRows(list){
 /* ---------- library ---------- */
 function statTiles(){
   const scored=REPORTS.filter(r=>r.core!==null);
+  const n=scored.length||1;
   const hi=scored.filter(r=>r.tc==='hi'||r.tc==='high').length;
   const below=scored.filter(r=>r.wma!==null&&r.wma<0).length;
   const avg=scored.length?Math.round(scored.reduce((a,r)=>a+r.core,0)/scored.length):0;
-  return [['Coverage',scored.length],['High+ conviction',hi],['Below 200WMA',below],['Avg CORE',avg+'<i> /100</i>']]
-   .map(([l,v])=>`<div class="tile"><div class="tlab">${l}</div><div class="tval mono">${v}</div></div>`).join('');
+  const tiles=[
+    {l:'Coverage',v:scored.length,c:'Active universe',f:'all'},
+    {l:'High+ conviction',v:hi,c:Math.round(hi/n*100)+'% of coverage',f:'hi',feat:true},
+    {l:'Below 200WMA',v:below,c:'Entry zone',f:'below'},
+    {l:'Avg CORE',v:avg+'<i> /100</i>',c:'Across coverage',f:'core60'}
+  ];
+  return tiles.map(t=>`<button class="tile${t.feat?' tile-feat':''}${state.f===t.f?' on':''}" data-f="${t.f}"><div class="tlab">${t.l}</div><div class="tval mono">${t.v}</div><div class="tctx">· ${t.c}</div></button>`).join('');
 }
 function companyCell(r){
   const starred=stars.has(r.id);
   const thesis=state.density==='comfortable'?`<div class="co-thesis">${esc(r.thesis)}</div>`:'';
+  const draft=r.status==='draft'?'<span class="drafttag mono">DRAFT</span>':'';
   return `<td class="co">
     <button class="star ${starred?'on':''}" data-star="${r.id}" aria-label="Star">${starred?'★':'☆'}</button>
     <div class="co-main">
-      <div class="co-top"><span class="tkbadge mono">${esc(r.tk)}</span>${r.status==='draft'?'<span class="drafttag mono">DRAFT</span>':''}</div>
       <div class="co-name">${esc(r.name)}</div>
-      <div class="co-meta mono">${esc(r.sector)}</div>
+      <div class="co-meta"><span class="tkbadge mono">${esc(r.tk)}</span>${draft}<span class="co-sector">${esc(r.sector)}</span></div>
       ${thesis}
     </div></td>`;
 }
 function row(r){
-  return `<tr class="rrow" data-id="${r.id}">
+  return `<tr class="rrow${r.tc==='out'?' muted':''}" data-id="${r.id}">
     ${companyCell(r)}
-    <td class="vcell"><span class="tierpill mono" style="--c:${tierDot[r.tc]}">${esc(r.tier)}</span></td>
+    <td class="vcell"><span class="tierpill mono tp-${r.tc}" style="--c:${tierDot[r.tc]}">${esc(r.tier)}</span></td>
     <td class="num">${scoreCell(r.core,100)}</td>
     <td class="num">${scoreCell(r.apex,40)}</td>
     <td class="num">${scoreCell(r.asym,25)}</td>
@@ -105,7 +116,7 @@ function row(r){
     <td class="fvtd">${fvCell(r)}</td>
     <td class="num">${wmaChip(r)}</td>
     <td class="entrytd">${entryCell(r)}</td>
-    <td class="num datecell"><span class="dt mono">${esc(shortDate(r))}</span><span class="rowarrow">→</span></td>
+    <td class="num datecell"><span class="dt mono">${esc(shortDate(r))}</span><span class="rowarrow">›</span></td>
   </tr>`;
 }
 function headerRow(){
@@ -121,11 +132,12 @@ function renderLibrary(){
   let list=REPORTS.filter(FILTERS[state.f])
     .filter(r=>state.sector==='all'||r.sector===state.sector)
     .filter(r=>state.exch==='all'||r.tk.split(':')[0]===state.exch)
-    .filter(r=>r.core===null?state.minCore===0:r.core>=state.minCore)
+    .filter(r=>!state.verified||r.status==='final')
     .filter(r=>{if(!state.q)return true;const h=(r.tk+' '+r.name+' '+r.sector+' '+r.thesis).toLowerCase();return h.includes(state.q.toLowerCase());});
   list=sortRows(list);
-  const chips=[['all','All reports'],['hi','High+ conviction'],['below','Below 200WMA'],['asym','High asymmetry ≥18'],['core60','CORE ≥ 60'],['stars','Watchlist ★']]
-    .map(([k,l])=>`<button class="chip fchip ${state.f===k?'on':''}" data-f="${k}">${l}</button>`).join('');
+  const cnt=k=>REPORTS.filter(FILTERS[k]).length;
+  const chips=[['all','All reports'],['hi','High+ conviction'],['below','Below 200WMA'],['asym','High asym ≥18'],['core60','CORE ≥ 60'],['stars','Watchlist ★']]
+    .map(([k,l])=>`<button class="chip fchip ${state.f===k?'on':''}" data-f="${k}">${l} <i class="fcount">${cnt(k)}</i></button>`).join('');
   $('#app').innerHTML=`
    <section class="lib wrap">
      <div class="libhead">
@@ -145,7 +157,7 @@ function renderLibrary(){
          <div class="searchwrap"><span class="searchico">⌕</span><input id="q" class="search" placeholder="Search ticker, company, sector or thesis" value="${esc(state.q)}"><span class="slashhint mono">/</span></div>
          <select id="exch" class="sel mono"><option value="all">All exchanges</option>${exchanges.map(x=>`<option ${state.exch===x?'selected':''}>${esc(x)}</option>`).join('')}</select>
          <select id="sector" class="sel mono"><option value="all">All sectors</option>${sectors.map(s=>`<option ${state.sector===s?'selected':''}>${esc(s)}</option>`).join('')}</select>
-         <label class="slider mono">CORE ≥ <input type="range" id="minc" min="0" max="100" value="${state.minCore}"><b id="mincv">${state.minCore}</b></label>
+         <label class="vtoggle mono"><input type="checkbox" id="verif" ${state.verified?'checked':''}><span class="vtrack"><span class="vknob"></span></span>Verified only</label>
        </div>
      </div>
      <div class="tablewrap ${state.density}">
@@ -156,16 +168,16 @@ function renderLibrary(){
 }
 function bindLibrary(){
   const app=$('#app');
-  app.querySelectorAll('.fchip').forEach(b=>b.onclick=()=>{state.f=b.dataset.f;renderLibrary();});
+  app.querySelectorAll('.fchip,.tile[data-f]').forEach(b=>b.onclick=()=>{state.f=b.dataset.f;renderLibrary();});
   app.querySelectorAll('.dbtn').forEach(b=>b.onclick=()=>{state.density=b.dataset.d;LS.set('iniab_density',state.density);renderLibrary();});
   app.querySelectorAll('th[data-sort]').forEach(th=>th.onclick=()=>{
     const k=th.dataset.sort;
     if(state.sort.key===k)state.sort.dir*=-1; else state.sort={key:k,dir:(k==='name')?1:-1};
-    LS.set('iniab_sort',state.sort);renderLibrary();});
+    LS.set('iniab_sort2',state.sort);renderLibrary();});
   const q=$('#q');if(q)q.oninput=()=>{state.q=q.value;const p=q.selectionStart;renderLibrary();const n=$('#q');n.focus();n.setSelectionRange(p,p);};
   const ex=$('#exch');if(ex)ex.onchange=e=>{state.exch=e.target.value;renderLibrary();};
   const sc=$('#sector');if(sc)sc.onchange=e=>{state.sector=e.target.value;renderLibrary();};
-  const mc=$('#minc');if(mc){mc.oninput=()=>{state.minCore=+mc.value;$('#mincv').textContent=mc.value;};mc.onchange=()=>renderLibrary();}
+  const vf=$('#verif');if(vf)vf.onchange=()=>{state.verified=vf.checked;renderLibrary();};
   app.querySelectorAll('.star').forEach(b=>b.onclick=e=>{e.stopPropagation();const id=b.dataset.star;stars.has(id)?stars.delete(id):stars.add(id);LS.set('iniab_stars',[...stars]);renderLibrary();});
   app.querySelectorAll('.rrow').forEach(tr=>tr.onclick=()=>{location.hash='r-'+tr.dataset.id;});
 }
