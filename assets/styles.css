@@ -1,11 +1,14 @@
 /* INIAB — "Ledger": a warm value-investing broadsheet. Light, paper, editorial. */
 :root{
-  --bg:#F8F9FA; --panel:#FFFFFF; --panel2:#F1F5F9; --line:#E2E8F0; --line2:#CBD5E1;
-  --ink:#090D16; --muted:#475569; --dim:#94A3B8;
-  --good:#10B981; --good-soft:#D1FAE5; --mid:#F59E0B; --mid-soft:#FEF3C7; --bad:#EF4444; --bad-soft:#FEE2E2;
-  --gold:#D4A017; --accent:#090D16; --accent-soft:#E2E8F0; --cyan:#06B6D4;
-  --apex:#4F46E5; --volt:#C6FF00;
-  --brand:#090D16;
+  --bg:#F7F7F4; --panel:#FFFFFF; --panel2:#F0F0EB; --line:#E4E4DC; --line2:#D4D4C9;
+  --ink:#0C0F14; --muted:#4B5563; --dim:#6B7280;
+  --good:#0F9D68; --good-soft:#ECFDF5; --mid:#F59E0B; --mid-soft:#FEF3C7; --bad:#DC2626; --bad-soft:#FEF2F2;
+  --gold:#D4A017; --accent:#0C0F14; --accent-soft:#E4E4DC; --cyan:#0E7C86;
+  --apex:#1B3B6F; --volt:#C6FF00; --brand-ink:#0C0F14; --gauge-track:#EAEAE4;
+  --pass-text:#065F46; --pass-bg:#ECFDF5; --pass-border:#A7F3D0;
+  --partial-text:#92400E; --partial-bg:#FEF3C7; --partial-border:#FDE68A;
+  --fail-text:#991B1B; --fail-bg:#FEF2F2; --fail-border:#FECACA; --risk-spine:#DC2626;
+  --brand:#0C0F14;
   --t-sage:#ECFDF5; --t-sage-b:#C7F0DF; --t-butter:#FEF9EC; --t-butter-b:#FDE9B5;
   --t-sky:#ECFEFF; --t-sky-b:#CBF1F7; --t-clay:#EEF2FF; --t-clay-b:#DADFFB;
   --mono:'IBM Plex Mono',ui-monospace,"SF Mono",Menlo,monospace;
@@ -184,7 +187,7 @@ td.co{display:flex;gap:11px;align-items:flex-start;max-width:360px}
 .scap span{display:block;color:var(--muted);font-size:11px;margin-top:4px;line-height:1.45}
 .gauge{position:relative;width:118px;height:118px}
 .gauge svg{width:118px;height:118px}
-.gtrack{fill:none;stroke:#E2E8F0;stroke-width:7}
+.gtrack{fill:none;stroke:var(--gauge-track);stroke-width:6.5}
 .gnum{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .gnum b{font-family:var(--display);font-size:34px;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
 .gnum span{font-family:var(--mono);font-size:11px;color:var(--muted)}
@@ -326,16 +329,16 @@ header.top{background:#fff;border-bottom:1px solid var(--line)}
 /* report hero: open, hairline divider */
 .rhead{border-bottom:1px solid var(--line);padding-bottom:22px}
 
-/* score tiles: pure white + cool engine caps */
-.scorecards .scard{border-top:4px solid}
+/* score tiles: pure white + flat 2px cool engine caps */
+.scorecards .scard{border-top:2px solid}
 .scorecards .scard:nth-child(1){background:#fff;border-color:var(--line);border-top-color:var(--good)}
 .scorecards .scard:nth-child(2){background:#fff;border-color:var(--line);border-top-color:var(--apex)}
 .scorecards .scard:nth-child(3){background:#fff;border-color:var(--line);border-top-color:var(--cyan)}
 .scorecards .scard:nth-child(4){background:#fff;border-color:var(--line);border-top-color:var(--mid)}
-.scorecards .gtrack{stroke:var(--line)}
+.scorecards .gtrack{stroke:var(--gauge-track)}
 
-/* library stat tiles: pure white + cool caps */
-.tiles .tile{border-top:4px solid}
+/* library stat tiles: pure white + flat 2px caps */
+.tiles .tile{border-top:2px solid}
 .tiles .tile:nth-child(1){background:#fff;border-color:var(--line);border-top-color:var(--good)}
 .tiles .tile:nth-child(2){background:#fff;border-color:var(--line);border-top-color:var(--apex)}
 .tiles .tile:nth-child(3){background:#fff;border-color:var(--line);border-top-color:var(--cyan)}
@@ -358,3 +361,41 @@ header.top{background:#fff;border-bottom:1px solid var(--line)}
 .gnum b{font-weight:800;letter-spacing:-.03em}
 .tval{font-weight:800}
 .phval{font-weight:700}
+
+/* ===== REFINEMENT LAYER — volt anchors · semantic badges · editorial cards ===== */
+/* semantic status badges — WCAG AA contrast */
+.sb.s-hi,.mpill.pass,.mpill.hc,.vtag.verified{color:var(--pass-text);background:var(--pass-bg);border-color:var(--pass-border)}
+.sb.s-md,.mpill.partial,.vtag.watch{color:var(--partial-text);background:var(--partial-bg);border-color:var(--partial-border)}
+.sb.s-lo,.mpill.fail{color:var(--fail-text);background:var(--fail-bg);border-color:var(--fail-border)}
+
+/* volt data-layer anchors (always volt on dark ink) */
+.voltpill,.voltchip{background:var(--brand-ink);color:var(--volt);border:1px solid var(--brand-ink);border-radius:6px;padding:3px 9px;font-family:var(--mono);font-weight:600;font-size:12px;white-space:nowrap;letter-spacing:.01em}
+.demo{background:var(--brand-ink)!important;color:var(--volt)!important;border:0!important}
+/* active nav + active report tab → ink+volt pill */
+header.top nav a.active{background:var(--brand-ink);color:var(--volt)}
+.rtab.on{background:var(--brand-ink);color:var(--volt);border-radius:8px;border-bottom-color:transparent;padding:8px 14px}
+
+/* section-header pillar spines */
+.rp-head h3.rh{border-left:3px solid var(--line2);padding-left:12px}
+.rp-head h3.rh-core{border-left-color:var(--good)}
+.rp-head h3.rh-apex{border-left-color:var(--apex)}
+.rp-head h3.rh-asym{border-left-color:var(--cyan)}
+
+/* quiet secondary hero pills so the conviction badge dominates */
+.catchip{color:var(--muted);border:1px solid var(--line);background:#fff}
+.rhead .flag{background:#fff;border:1px solid var(--line);color:var(--muted)}
+.rhead .flag.good{border-left:3px solid var(--good)}
+.rhead .flag.bad{border-left:3px solid var(--bad)}
+
+/* scenario cards → white editorial cards with semantic left spines */
+.casebox{background:#fff;border:1px solid var(--line);border-left:3px solid var(--line2)}
+.casebox p{color:var(--ink)}
+.casebox.base{background:#fff;border-left-color:#D97706}.casebox.base .caseh{color:#D97706}
+.casebox.bull{background:#fff;border-left-color:var(--good)}.casebox.bull .caseh{color:var(--good)}
+.casebox.bear{background:#fff;border-left-color:var(--bad)}.casebox.bear .caseh{color:var(--bad)}
+
+/* knockout → white card, crimson spine (red reserved for downside) */
+.hitem.knock{background:#fff;border:1px solid var(--line);border-left:4px solid var(--risk-spine)}
+.hitem.knock .eyebrow{color:var(--risk-spine)}
+.hitem.knock .knsub{color:var(--muted)}
+.hitem.knock p{color:var(--ink)}

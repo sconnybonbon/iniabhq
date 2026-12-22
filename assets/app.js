@@ -172,11 +172,12 @@ function bindLibrary(){
 
 /* ---------- report ---------- */
 function gauge(v,max,color){
-  if(v===null){return `<div class="gauge"><svg viewBox="0 0 120 120"><circle class="gtrack" cx="60" cy="60" r="50"/></svg><div class="gnum"><span class="mono" style="color:var(--dim)">—</span></div></div>`;}
-  const C=2*Math.PI*50, pct=Math.max(0,Math.min(1,v/max)), rot=135;
-  return `<div class="gauge"><svg viewBox="0 0 120 120">
-    <circle class="gtrack" cx="60" cy="60" r="50" transform="rotate(${rot} 60 60)" stroke-dasharray="${C*0.75} ${C}"/>
-    <circle cx="60" cy="60" r="50" transform="rotate(${rot} 60 60)" fill="none" stroke="${color}" stroke-width="7" stroke-linecap="round" stroke-dasharray="${C*0.75} ${C}" stroke-dashoffset="${C-C*0.75*pct}"/>
+  const R=46,C=2*Math.PI*R;
+  if(v===null){return `<div class="gauge"><svg viewBox="0 0 112 112"><circle class="gtrack" cx="56" cy="56" r="46"/></svg><div class="gnum"><span class="mono" style="color:var(--dim)">—</span></div></div>`;}
+  const pct=Math.max(0,Math.min(1,v/max));
+  return `<div class="gauge"><svg viewBox="0 0 112 112">
+    <circle class="gtrack" cx="56" cy="56" r="46"/>
+    <circle cx="56" cy="56" r="46" fill="none" stroke="${color}" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="${C.toFixed(2)}" stroke-dashoffset="${(C*(1-pct)).toFixed(2)}" transform="rotate(-90 56 56)"/>
     </svg><div class="gnum"><b>${v}</b><span class="mono">/ ${max}</span></div></div>`;
 }
 function whyPanel(title,score,max,bullets,color){
@@ -223,9 +224,9 @@ function coreTab(r){
   const rows=r.coreComponents.map(c=>`
     <tr class="ctr" data-ev="ev-${c.n}"><td class="mono cnum">${c.n}</td><td class="cname">${esc(c.name)}</td><td class="num">${scoreBadge(c.score,c.max)}</td><td class="cread">${esc(c.read)}</td></tr>
     <tr class="cev" id="ev-${c.n}"><td></td><td colspan="3">${esc(c.ev)}</td></tr>`).join('');
-  return `<div class="rpanel" id="p-core"><div class="rp-head"><h3>CORE · ${r.core}/100</h3><span class="ctxnote">Click a row for the evidence</span></div>
+  return `<div class="rpanel" id="p-core"><div class="rp-head"><h3 class="rh rh-core">CORE · ${r.core}/100</h3><span class="ctxnote">Click a row for the evidence</span></div>
     <table class="ctable"><thead><tr><th>#</th><th>Component</th><th class="num">Score</th><th>One-line read</th></tr></thead><tbody>${rows}</tbody>
-    <tfoot><tr><td></td><td class="cname"><b>RAW TOTAL</b></td><td class="num">${scoreBadge(r.core,100)}</td><td class="cread"><b>${esc(r.conviction||r.tier)}</b></td></tr></tfoot></table>
+    <tfoot><tr><td></td><td class="cname"><b>RAW TOTAL</b></td><td class="num"><span class="voltpill">${r.core}/100</span></td><td class="cread"><b>${esc(r.conviction||r.tier)}</b></td></tr></tfoot></table>
     ${r.coreGates?`<div class="tnote">${esc(r.coreGates)}</div>`:''}</div>`;
 }
 function mungerTab(r){
@@ -248,7 +249,7 @@ function apexTab(r){
     <div class="casebox base"><div class="caseh">BASE → FV ${esc(c.base.fv)}</div><p>${esc(c.base.t)}</p></div>
     <div class="casebox bull"><div class="caseh">BULL → FV ${esc(c.bull.fv)}</div><p>${esc(c.bull.t)}</p></div>
     <div class="casebox bear"><div class="caseh">BEAR → FV ${esc(c.bear.fv)}</div><p>${esc(c.bear.t)}</p></div></div>`:'';
-  return `<div class="rpanel" id="p-apex"><div class="rp-head"><h3>APEX · ${r.apex}/40</h3><span class="ctxnote">Conviction overlay — only a CORE ≥ 65 can be promoted</span></div>
+  return `<div class="rpanel" id="p-apex"><div class="rp-head"><h3 class="rh rh-apex">APEX · ${r.apex}/40</h3><span class="ctxnote">Conviction overlay — only a CORE ≥ 65 can be promoted</span></div>
     <table class="ctable"><thead><tr><th>Pillar</th><th class="num">Score</th><th>Read</th></tr></thead><tbody>${rows}</tbody></table>
     ${r.apexTotalNote?`<div class="tnote">${esc(r.apexTotalNote)}</div>`:''}${cases}</div>`;
 }
@@ -257,7 +258,7 @@ function asymTab(r){
   const spine=r.asymSpine?`<table class="ctable spine"><thead><tr><th>Case</th><th class="num">FV</th><th class="num">vs spot</th><th>Driver</th></tr></thead><tbody>${r.asymSpine.map(s=>`<tr><td>${esc(s.case)}</td><td class="num mono">${esc(s.fv)}</td><td class="num mono ${s.pct.indexOf('−')>-1?'neg':'pos'}">${esc(s.pct)}</td><td class="cread">${esc(s.driver)}</td></tr>`).join('')}</tbody></table>`:'';
   const ms=r.asymM.map(m=>`<tr><td class="cname">${esc(m.m)}</td><td class="num">${scoreBadge(m.score,m.max)}</td><td class="cread">${esc(m.note)}</td></tr>`).join('');
   const flags=r.asymFlags?`<div class="flags sm">${r.asymFlags.map(f=>`<span class="flag neutral">${esc(f)}</span>`).join('')}</div>`:'';
-  return `<div class="rpanel" id="p-asym"><div class="rp-head"><h3>ASYMMETRY · ${r.asym}/25</h3><span class="ctxnote">Re-expresses CORE/APEX as a forward payoff — never adds to the score</span></div>
+  return `<div class="rpanel" id="p-asym"><div class="rp-head"><h3 class="rh rh-asym">ASYMMETRY · ${r.asym}/25</h3><span class="ctxnote">Re-expresses CORE/APEX as a forward payoff — never adds to the score</span></div>
     ${spine}<table class="ctable" style="margin-top:12px"><tbody>${ms}</tbody></table>${flags}
     ${r.asymEV?`<div class="tnote"><b>EV note.</b> ${esc(r.asymEV)}</div>`:''}</div>`;
 }
@@ -299,7 +300,7 @@ function renderReport(id){
      ${r.mktCap?`<span><i>Mkt cap</i> ${esc(r.mktCap)}</span>`:''}
      ${r.netDebt?`<span><i>Net debt</i> ${esc(r.netDebt)}</span>`:''}
      <span><i>200WMA</i> ${wmaChip(r)} ${r.slope?`<span class="mut">${esc(r.slope)} · ${esc(r.conf||'')}</span>`:''}</span>
-     ${r.payoff&&r.payoff!=='—'?`<span><i>Payoff</i> ${esc(r.payoff)}</span>`:''}
+     ${r.payoff&&r.payoff!=='—'?`<span><i>Payoff</i> <span class="voltchip">${esc(r.payoff)}</span></span>`:''}
      ${r.fv&&r.fv!=='—'?`<span><i>Base FV</i> ${esc(r.fv)}</span>`:''}
      ${r.circle?`<span><i>Circle</i> ${esc(r.circle)}</span>`:''}
    </div>`:'';
